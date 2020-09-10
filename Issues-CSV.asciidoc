@@ -1,0 +1,1064 @@
+__group__,ticket,summary,component,status,resolution,version,type,priority,owner,modified,_time,_reporter
+Obi RC3,314,Validation error due to comma  in folder name,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-17T19:12:28Z,09:23:51Z,test_team_in
+Obi RC3,129,Multiple copies of the same custom role in the context menu,Application,closed,fixed,,defect,minor,julien-quint,2008-11-17T18:33:35Z,18:12:54Z,julien-quint
+Obi RC3,332,Custom role does not get deleted after removing it from Edit roles window.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-17T18:33:35Z,11:36:07Z,rachana-singh
+Obi RC3,333,Kind of page does not get updated after assigning as Special page,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-17T13:39:04Z,11:50:07Z,rachana-singh
+Obi RC3,326,Obi could not create the directory manually.,Application,closed,fixed,,defect,critical,avneesh-singh,2008-11-17T05:24:06Z,16:17:06Z,test_team_in
+Obi RC3,330,"For custom role,Heading and Page label colour does not get updated on Undo.",Application,closed,fixed,,defect,trivial,avneesh-singh,2008-11-15T16:10:42Z,08:51:48Z,rachana-singh
+Obi RC3,329,Playback dosent stop when we clik on Help submenus.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-15T08:15:28Z,07:47:01Z,rachana-singh
+Obi RC3,219,Metadata view is shown even if it is unchecked in view menu,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-15T07:39:44Z,11:28:37Z,chhavi-negi
+Obi RC3,251,Front page disappears and used become unsed automatically after assigning a phrase as TODO and Silence,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-15T07:03:46Z,04:51:23Z,rachana-singh
+Obi RC3,234,Audio Selection Should be Disabled while cliking on a phrase.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-15T06:05:14Z,08:22:00Z,rachana-singh
+Obi RC3,320,Pressing preview upto after preview from plays the complete phrase,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-14T18:34:50Z,10:00:00Z,chhavi-negi
+Obi RC3,324,files deleted,Application,closed,fixed,2.0,defect,major,avneesh-singh,2008-11-14T18:32:40Z,15:39:07Z,dittmer@blindenbuecherei.de
+Obi RC3,327,"Problem in pre-view ""X or v"" key",Application,closed,fixed,,defect,blocker,avneesh-singh,2008-11-14T17:30:00Z,16:23:43Z,test_team_in
+Obi RC3,325,During play all if we click at waveform of a silent phrase audio pauses,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-14T14:18:58Z,11:47:33Z,chhavi-negi
+Obi RC3,323,Audio monitoring cursor and marker not in synchro,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-14T07:27:38Z,07:24:40Z,chhavi-negi
+Obi RC3,322,Crop audio not working properly when the audio is playing in some other phrase and the marker is on other,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-13T08:07:17Z,06:24:35Z,chhavi-negi
+Obi RC3,268,After assigning silent phrase as a plain phrase its status should changed to be as used.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-12T15:12:18Z,10:33:21Z,chhavi-negi
+Obi RC3,272,While playing a phrase recording should be disabled in main menu,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-12T14:27:45Z,11:42:07Z,chhavi-negi
+Obi RC3,321,Fast Play is hidden during playback,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-12T14:16:24Z,10:11:07Z,rachana-singh
+Obi RC3,244,"On cliking TODO phrase waveform ""Phrase is TODO"" dosent get checked.",Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-12T09:33:17Z,10:53:43Z,rachana-singh
+Obi RC3,279,Front Page is not created in begining of a section when TODO phrase is there,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-12T09:22:33Z,10:08:22Z,rachana-singh
+Obi RC3,237,Assign better rules for merging,Application,closed,fixed,,task,minor,avneesh-singh,2008-11-12T07:51:13Z,09:43:46Z,chhavi-negi
+Obi RC3,313,Can not delete the role in custom role which has added through custom role option.,Application,closed,fixed,,defect,critical,avneesh-singh,2008-11-12T07:46:29Z,09:19:15Z,test_team_in
+Obi RC3,177,Some of the Transport bar keys do not work while playing the selected section,Application,closed,fixed,,defect,trivial,avneesh-singh,2008-11-12T07:19:15Z,11:23:04Z,rachana-singh
+Obi RC3,281,In Play All Scrolling dosent happen,Application,closed,fixed,,defect,minor,julien-quint,2008-11-12T07:06:45Z,10:11:00Z,rachana-singh
+Obi RC3,319,Exception raised on trying to merge the last phrase through TODO silence phrase while playback.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-11T17:25:06Z,10:27:38Z,rachana-singh
+Obi RC3,262,Regarding project lock,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-11T12:07:26Z,06:11:08Z,chhavi-negi
+Obi RC3,159,when play on navigate invokes playb transport bar buttons are sometimes not updated,Application,closed,fixed,,defect,major,somebody,2008-11-11T11:32:42Z,18:45:52Z,test_team_in
+Obi RC3,271,Transport bar buttons not working,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-11T11:21:52Z,11:15:05Z,chhavi-negi
+Obi RC3,304,"Successve preview upto and preview from a phrase and then playing another phrase, results in crash",Application,closed,fixed,,defect,major,avneesh-singh,2008-11-11T11:17:30Z,12:46:12Z,chhavi-negi
+Obi RC3,288,Content view display behaving strangely,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-11T11:13:43Z,05:09:37Z,chhavi-negi
+Obi RC3,275,Change of Drive in Location of Save as raises Directory not found Exception,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-10T12:47:13Z,14:20:31Z,rachana-singh
+Obi RC3,311,previewupto command selects wave form,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-10T12:44:42Z,08:48:23Z,pr_verma@hotmail.com
+Obi RC3,298,Preference window should not get closed on Invalid path,Application,closed,fixed,,defect,trivial,avneesh-singh,2008-11-10T12:43:19Z,08:47:43Z,rachana-singh
+Obi RC3,273,"After splitting a phrase that is a heading, the second part of the phrase can't be reassigned as heading",Application,closed,invalid,,defect,minor,avneesh-singh,2008-11-07T11:30:02Z,11:50:11Z,chhavi-negi
+Obi RC3,282,CTRL+SHIFT+E makes a phrase Silence as well as Unused,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-06T06:46:25Z,10:15:07Z,rachana-singh
+Obi RC3,297,Press split section when complete phrase is selectd throws an exception,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-05T06:29:28Z,14:32:28Z,chhavi-negi
+Obi RC3,312,"During audio export, the Obi main window should be unavailable.",Application,closed,fixed,,enhancement,trivial,avneesh-singh,2008-11-04T18:21:51Z,08:54:24Z,pr_verma@hotmail.com
+Obi RC3,316,Writing a character in time in time tolerance raises an exception,Application,closed,fixed,,defect,minor,avneesh-singh,2008-11-04T18:21:51Z,12:02:40Z,chhavi-negi
+Obi RC2,253,duplicate entries in metadata view,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-21T16:48:45Z,07:21:20Z,test_team_in
+Obi RC2,305,Problem in export to DAISY 3,Application,closed,invalid,,defect,critical,avneesh-singh,2008-10-31T18:49:04Z,17:32:38Z,test_team_in
+Obi RC2,228,Cannot split after preview without selection,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-31T18:48:19Z,07:23:57Z,julien-quint
+Obi RC2,306,Validation failed if change the default file name,Application,closed,invalid,,defect,critical,julien-quint,2008-10-31T16:05:24Z,17:46:03Z,test_team_in
+Obi RC2,307,Make preview zero and then  preview a phrase,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-31T10:53:47Z,10:39:26Z,chhavi-negi
+Obi RC2,269,Abnormal behaviour of two different phrases while recording  and playing the audio,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-31T08:17:40Z,10:40:41Z,rachana-singh
+Obi RC2,303,Use delete key in the find dialogue box.,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-30T19:47:22Z,12:41:14Z,test_team_in
+Obi RC2,179,Navigation key (ALT+Down) misses the section with same name.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-30T15:31:11Z,11:34:07Z,rachana-singh
+Obi RC2,299,Exception thrown when previewing  a silent phrase,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-30T13:40:52Z,12:11:32Z,chhavi-negi
+Obi RC2,300,"Press C after selecting  silent phrase, exception thrown",Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-30T13:40:52Z,12:15:25Z,chhavi-negi
+Obi RC2,207,Some submenu items not required while opening Obi with no Project.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-30T11:37:22Z,06:37:49Z,rachana-singh
+Obi RC2,85,Transport bar icon redesign,Application,closed,fixed,,defect,critical,julien-quint,2008-10-30T10:39:02Z,07:39:17Z,julien-quint
+Obi RC2,260,Disallow clicking on checkboxes in metadata view,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-30T07:11:41Z,13:45:33Z,julien-quint
+Obi RC2,295,Recording while the overwrite is checked throws an exception,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-29T19:04:44Z,14:26:43Z,chhavi-negi
+Obi RC2,184,Problem in Undo and Redo,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-29T14:47:37Z,07:02:55Z,chhavi-negi
+Obi RC2,294,Cannot merge empty section with next,Application,closed,fixed,,defect,major,julien-quint,2008-10-29T13:57:19Z,13:35:14Z,julien-quint
+Obi RC2,270,Exception thrown when create a  new project after giving an invalid location,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-29T13:45:14Z,10:54:56Z,chhavi-negi
+Obi RC2,247,Saving project while recording is on throws an exception,Application,closed,fixed,,defect,major,julien-quint,2008-10-29T13:19:39Z,12:33:25Z,chhavi-negi
+Obi RC2,70,Scroll control into view sometimes hides the current selection,Application,closed,wontfix,,defect,major,julien-quint,2008-10-29T13:15:01Z,08:27:53Z,julien-quint
+Obi RC2,293,Defect inMetadata view:,Application,closed,duplicate,,defect,major,avneesh-singh,2008-10-29T11:51:10Z,06:35:02Z,test_team_in
+Obi RC2,286,Clicking on an empty phrase that has no recording throws an exception,Application,closed,fixed,,defect,critical,julien-quint,2008-10-29T10:54:02Z,10:04:45Z,chhavi-negi
+Obi RC2,283,MethodParameterIsOutOfBounds Exception occured when UNDO of Unused page takes place,Application,closed,worksforme,,defect,minor,avneesh-singh,2008-10-29T08:05:38Z,12:08:16Z,rachana-singh
+Obi RC2,266,Silent phrase should not get deleted when we delete unused phrase.,Application,closed,fixed,,enhancement,minor,julien-quint,2008-10-28T19:02:43Z,10:31:02Z,chhavi-negi
+Obi RC2,258,adding a section while the focus is on phrase makes it a subsection,Application,closed,fixed,,defect,trivial,avneesh-singh,2008-10-28T12:49:06Z,11:09:53Z,chhavi-negi
+Obi RC2,285,"Press record button twice and then press pause, result crash",Application,closed,fixed,,defect,major,avneesh-singh,2008-10-28T10:25:26Z,09:45:17Z,chhavi-negi
+Obi RC2,284,On undoing Insert section exception raised,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-28T06:35:30Z,12:55:38Z,chhavi-negi
+Obi RC2,289,Headings shouldn't be unused,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-27T14:54:53Z,14:39:33Z,julien-quint
+Obi RC2,256,"Invalid Operation Exception raised on splitting and cropping the TODO,Unused phrase.",Application,closed,worksforme,,defect,critical,julien-quint,2008-10-27T14:38:46Z,11:01:26Z,rachana-singh
+Obi RC2,267,Invalid Operation Exception raised  on Project Save as,Application,closed,fixed,,defect,critical,julien-quint,2008-10-27T14:14:24Z,10:32:43Z,rachana-singh
+Obi RC2,197,Custom layout/scrolling for content view,Application,closed,fixed,,task,blocker,julien-quint,2008-10-27T13:22:27Z,11:50:58Z,julien-quint
+Obi RC2,250,Phrase detection undo/redo,Application,closed,fixed,,defect,major,julien-quint,2008-10-27T13:19:22Z,01:45:14Z,julien-quint
+Obi RC1,145,Installation instructions for Pipeline Light,Application,closed,fixed,,defect,major,somebody,2008-10-24T19:30:09Z,16:10:32Z,marisa-demeglio
+Obi RC1,227,Split after preview keeps the old split position,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-24T10:22:07Z,07:21:38Z,julien-quint
+Obi RC1,280,Front Page is not created in begining of a section when TODO phrase is there,Application,closed,duplicate,,defect,minor,avneesh-singh,2008-10-24T10:19:37Z,10:08:25Z,rachana-singh
+Obi RC1,259,Make custom item name directly editable,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-23T20:11:27Z,13:44:50Z,julien-quint
+Obi RC1,276,Undo after phase split  while playback raises an Exception,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-23T19:41:27Z,14:24:28Z,rachana-singh
+Obi RC1,278,resuming recording when nothing is selected crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-23T19:02:56Z,19:00:31Z,test_team_in
+Obi RC1,274,Merging of Page and Heading Crashes raises an Exception,Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-23T16:17:11Z,14:13:29Z,rachana-singh
+Obi RC1,264,URiFormatException Occured after entering a Location in the Create New Project Window,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-23T15:49:04Z,09:09:56Z,rachana-singh
+Obi RC1,236,No changes on Cliking waveform and pressing split section.,Application,closed,fixed,,defect,major,julien-quint,2008-10-23T15:29:32Z,09:40:51Z,rachana-singh
+Obi RC1,277,Heading becomes Plain phrase after Cut and paste.,Application,closed,invalid,,defect,major,avneesh-singh,2008-10-23T14:28:22Z,14:26:57Z,rachana-singh
+Obi RC1,265,Audio dosent stop while Pressing CTRL+SHIFT+B for entering empty pages.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-23T09:43:38Z,09:16:06Z,rachana-singh
+Obi RC1,249,An extension to metadata view bug,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-22T12:34:00Z,12:55:42Z,chhavi-negi
+Obi RC1,255,Unused Section should have Unused Phases and vice versa,Application,closed,invalid,,defect,minor,julien-quint,2008-10-22T11:11:48Z,10:53:54Z,rachana-singh
+Obi RC1,226,Cursor do not move while rewinding / Forwarding in paused state,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-22T10:56:58Z,07:10:09Z,rachana-singh
+Obi RC1,254,Reassign a silence phrase as a plain phrase and it becomes unused.,Application,closed,invalid,,defect,minor,avneesh-singh,2008-10-22T10:39:04Z,10:19:29Z,chhavi-negi
+Obi RC1,167,Saving a project without a .obi extension,Application,closed,fixed,,defect,major,julien-quint,2008-10-22T00:53:44Z,10:11:56Z,chhavi-negi
+Obi RC1,25,menus show page scrolling behaviour,Application,closed,wontfix,,defect,minor,somebody,2008-10-22T00:20:54Z,09:25:33Z,avneesh-singh
+Obi RC1,248,Exception thrown when saving project without .obi extension,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-22T00:11:47Z,12:47:51Z,chhavi-negi
+Obi RC1,243,"""Section is Used"" in view, hidden whenever section is Used/Unused in Content view.",Application,closed,fixed,,defect,minor,julien-quint,2008-10-22T00:00:19Z,06:55:02Z,rachana-singh
+Obi RC1,164,Exception when saving as an existing name,Application,closed,fixed,,defect,minor,julien-quint,2008-10-21T23:07:20Z,09:35:12Z,chhavi-negi
+Obi RC1,171,The obi window opens separately each time we open the same project,Application,closed,fixed,,defect,minor,julien-quint,2008-10-21T21:08:44Z,10:53:11Z,chhavi-negi
+Obi RC1,242,CTRL+Z (UNDO) DO NOT WORK IN CREATING  SECTION.,Application,closed,invalid,,defect,minor,avneesh-singh,2008-10-21T07:41:03Z,15:29:20Z,rachana-singh
+Obi RC1,203,Multiple Undo and Redo while Phrase Detection Throws an exception,Application,closed,invalid,,defect,major,avneesh-singh,2008-10-21T07:00:11Z,06:02:44Z,chhavi-negi
+Obi RC1,173,Medata Name and Content updated with empty textboxes,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-21T06:45:35Z,11:00:45Z,rachana-singh
+Obi RC1,240,CTRL+Q split phrase raises an exception,Application,closed,invalid,,defect,minor,avneesh-singh,2008-10-20T13:03:05Z,11:10:41Z,rachana-singh
+Obi RC1,210,Occasional exception while doing phrase detection and merging successively,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-20T12:23:05Z,07:07:14Z,chhavi-negi
+Obi RC1,233,Merging a sub section with its subsection is not taking place,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-20T08:30:30Z,08:15:49Z,chhavi-negi
+Obi RC1,230,Argument out of range Exception raised with strip cursor,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-20T07:06:59Z,07:45:17Z,rachana-singh
+Obi RC1,241,Entering a long Integer value raises an Overflow Exception,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-19T07:28:46Z,12:04:11Z,rachana-singh
+Obi RC1,170,Unable to find the Directory given in  Preference,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-19T07:26:26Z,10:39:01Z,rachana-singh
+Obi RC1,130,Setting the same role marks the project as changed,Application,closed,fixed,,defect,minor,julien-quint,2008-10-19T07:23:33Z,18:14:03Z,julien-quint
+Obi RC1,231,Focus on transport bar is not working,Application,closed,invalid,,defect,major,avneesh-singh,2008-10-19T07:22:30Z,07:58:20Z,chhavi-negi
+Obi RC1,35,delay in copying section containing high quantity of audio,Application,closed,fixed,,defect,major,julien-quint,2008-10-19T07:16:54Z,05:42:07Z,avneesh-singh
+Obi RC1,232,Heading changes into phrase after Phase Detection.,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-19T07:08:11Z,08:10:45Z,rachana-singh
+Obi RC1,215,Phase Detection pops up without opening a preceding silence phase window.,Application,closed,invalid,,defect,minor,avneesh-singh,2008-10-18T11:01:32Z,09:55:43Z,rachana-singh
+Obi RC1,222,Null Reference Exception Occured while Preview CTRL+P,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-18T09:37:20Z,05:46:24Z,rachana-singh
+Obi RC1,174,Pipeline Error in DTB Audio Encoder.,Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-10-18T07:51:47Z,11:04:41Z,rachana-singh
+Obi RC1,209,Create multiple Headings in a Section,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-18T07:39:51Z,06:59:57Z,rachana-singh
+Obi RC1,208,Creating Heading on Empty Page/phrase in a Section,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-18T07:37:07Z,06:46:40Z,rachana-singh
+Obi RC1,229,Strip shows underscore in label instead of &,Application,closed,fixed,,defect,major,julien-quint,2008-10-18T07:31:03Z,07:28:55Z,julien-quint
+Obi RC1,223,On playing Normal speed with Elapse back Null Reference Exception occured,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-18T06:04:43Z,06:01:30Z,rachana-singh
+Obi RC1,178,The wrong section is gettin displayed,Application,closed,invalid,,defect,minor,avneesh-singh,2008-10-18T04:59:13Z,11:24:15Z,chhavi-negi
+Obi RC1,211,Copy of TODO phrase becomes a normal phrase.,Application,closed,fixed,,defect,minor,julien-quint,2008-10-18T04:56:57Z,08:25:53Z,rachana-singh
+Obi RC1,217,Silence phrase does not split into two silence phrases,Application,closed,fixed,,defect,minor,julien-quint,2008-10-18T04:56:57Z,10:19:27Z,rachana-singh
+Obi RC1,172,Previous Find is not working in Find Bar,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-17T16:57:03Z,10:57:23Z,rachana-singh
+Obi RC1,216,Phrase detection not working properly,Application,closed,invalid,,defect,major,avneesh-singh,2008-10-17T16:55:11Z,09:58:22Z,chhavi-negi
+Obi RC1,206,Remove deselect menu item from Audio selection submenu.,Application,closed,fixed,,task,minor,julien-quint,2008-10-17T13:26:18Z,06:16:29Z,rachana-singh
+Obi RC1,165,exceptions in Save as,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T13:15:55Z,09:43:40Z,chhavi-negi
+Obi RC1,198,Save as should show progress bar,Application,closed,fixed,,defect,major,julien-quint,2008-10-17T13:11:13Z,12:01:30Z,julien-quint
+Obi RC1,205,Apply phrase detection on a phrase thats preceded by a silent but empty phrase throws exception,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T13:10:29Z,06:12:19Z,chhavi-negi
+Obi RC1,220,Adding a section while the focus is on strip cursor between two phrases crashes Obi,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T12:22:06Z,11:44:51Z,chhavi-negi
+Obi RC1,214,Issues with resuming recording,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T12:12:26Z,09:40:02Z,julien-quint
+Obi RC1,212,Undo labels during recording,Application,closed,fixed,,defect,major,julien-quint,2008-10-17T11:39:11Z,09:24:15Z,julien-quint
+Obi RC1,213,Phase Detection on cliking waveform raises an  Argument out of Range Exception,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T11:33:25Z,09:38:56Z,rachana-singh
+Obi RC1,202,TODO button in transport bar is not working,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T10:21:25Z,05:07:04Z,chhavi-negi
+Obi RC1,154,deleting custom entry from Metadata list twice crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-17T09:18:54Z,05:45:08Z,test_team_in
+Obi RC1,201,Project URI problem during save as,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-17T09:00:16Z,05:05:53Z,julien-quint
+Obi RC1,196,"Remove ""Show only selected section""",Application,closed,fixed,,task,blocker,julien-quint,2008-10-17T07:08:04Z,11:48:08Z,julien-quint
+Obi RC1,148,Find is finding only first occurance.,Application,closed,duplicate,,defect,blocker,somebody,2008-10-17T06:59:55Z,13:11:12Z,test_team_in
+Obi RC1,157,In search bar press next button do not find next occurance of search text,Application,closed,fixed,,defect,major,somebody,2008-10-17T03:58:09Z,18:38:41Z,test_team_in
+Obi RC1,150,Pages are not renumbered while inserting empty pages,Application,closed,fixed,,defect,major,julien-quint,2008-10-16T13:39:49Z,15:13:25Z,test_team_in
+Obi RC1,169,Better check for directories to save to,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-16T13:01:19Z,10:23:40Z,julien-quint
+Obi RC1,166,Bug in Export as Daisy,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-10-16T12:56:19Z,10:06:08Z,rachana-singh
+Obi RC1,182,XUKString breaks export,Application,closed,invalid,,defect,blocker,julien-quint,2008-10-16T12:18:34Z,06:07:47Z,julien-quint
+Obi RC1,199,Going to normal size twice interrupts waveform redrawing.,Application,closed,fixed,,defect,major,julien-quint,2008-10-16T12:16:37Z,12:03:39Z,julien-quint
+Obi RC1,193,Clean unreferenced audio not working properly,Application,closed,wontfix,,defect,major,avneesh-singh,2008-10-16T11:30:39Z,10:25:25Z,chhavi-negi
+Obi RC1,195,Record new section makes section name editable in TOC View,Application,closed,wontfix,,defect,minor,avneesh-singh,2008-10-16T11:27:47Z,11:14:45Z,julien-quint
+Obi RC1,194,Exception thrown when the limit for preview is exceeded,Application,closed,invalid,,defect,major,avneesh-singh,2008-10-16T11:27:14Z,10:43:08Z,chhavi-negi
+Obi RC1,186,"When we import a project that is not of XHTML format, it doesnot save changes to already opened and closes it and deletes the already opened project.obi file",Application,closed,fixed,,defect,critical,julien-quint,2008-10-16T10:31:15Z,11:50:49Z,chhavi-negi
+Obi RC1,187,An exception thrown in the working of Obi is not reflected in the Obi-Microsoft Visual Studio in my machine,Application,closed,invalid,,defect,minor,avneesh-singh,2008-10-16T10:12:01Z,06:07:58Z,chhavi-negi
+Obi RC1,188,Renaming a section and then clicking on a phrase generates an exception,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-16T10:12:01Z,06:16:41Z,chhavi-negi
+Obi RC1,191,Wrong section is marked as TODO,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-16T10:02:04Z,07:54:34Z,chhavi-negi
+Obi RC1,192,Changing the default value of preview does not changes the time duration of preview,Application,closed,invalid,,defect,major,julien-quint,2008-10-16T09:22:53Z,08:09:13Z,chhavi-negi
+Obi RC1,190,"select the complete audio and crop it, exception thrown",Application,closed,fixed,,defect,minor,julien-quint,2008-10-16T09:15:02Z,07:48:16Z,chhavi-negi
+Obi RC1,143,DTBAudioEncoder has no default output directory,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-16T08:00:15Z,15:00:02Z,julien-quint
+Obi RC1,176,Import Audio do not work in Empty Phrase,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-16T07:42:21Z,11:10:23Z,rachana-singh
+Obi RC1,142,Improve the name of pipeline scripts in the tools menu,Application,closed,fixed,,defect,major,julien-quint,2008-10-16T07:00:45Z,14:52:21Z,julien-quint
+Obi RC1,183,Phrase is not getting assigned as pages in the menu of context view.,Application,closed,invalid,,defect,major,avneesh-singh,2008-10-16T06:59:54Z,06:36:38Z,chhavi-negi
+Obi RC1,185,After monitoring if we press space bar it starts recording,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-15T12:03:35Z,07:32:18Z,chhavi-negi
+Obi RC1,181,Waveform display problem,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-15T11:19:20Z,06:05:16Z,julien-quint
+Obi RC1,175,Recording while Phase is playing,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-15T10:58:56Z,11:07:27Z,rachana-singh
+Obi RC1,127,Not renaming new strip when children are moved,Application,closed,fixed,,defect,major,julien-quint,2008-10-15T09:34:19Z,10:48:21Z,julien-quint
+Obi RC1,131,Playback cursor and selection cursor only show a vertical bar,Application,closed,fixed,,defect,critical,julien-quint,2008-10-15T05:31:00Z,18:43:07Z,julien-quint
+Obi RC1,168,Close the project while section label is being edited crashes,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-14T10:33:15Z,10:18:28Z,chhavi-negi
+Obi RC1,158,silence phrase is not marked using context menu,Application,closed,fixed,,defect,major,julien-quint,2008-10-14T10:05:01Z,18:42:17Z,test_team_in
+Obi RC1,161,Phrase detection on silent phrase,Application,closed,fixed,,defect,major,julien-quint,2008-10-14T09:31:43Z,06:55:29Z,chhavi-negi
+Obi RC1,124,Move to SDK 1.1,Application,closed,fixed,,task,blocker,julien-quint,2008-10-14T08:53:58Z,13:54:26Z,julien-quint
+Obi RC1,138,Specify improved navigation,Application,closed,fixed,,task,blocker,julien-quint,2008-10-14T05:11:06Z,08:26:10Z,julien-quint
+Obi RC1,156,"If .obi file is double clicked, welcome dialog appears?",Application,closed,fixed,,defect,major,avneesh-singh,2008-10-13T10:51:02Z,10:47:10Z,test_team_in
+Obi RC1,140,Overwrite recording on selected audio in phrase do not work,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-12T06:22:44Z,08:25:18Z,test_team_in
+Obi RC1,147,"When focus on phrase, Ctrl+Alt+H ocasionally crash",Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-11T18:40:27Z,13:04:49Z,test_team_in
+Obi RC1,153,Values in phrase detector textboxes should have some limit.,Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-11T18:25:26Z,15:27:19Z,test_team_in
+Obi RC1,149,"If playback is going on, using open, new project do not stop the playback",Application,closed,fixed,,defect,minor,avneesh-singh,2008-10-11T14:59:39Z,15:08:14Z,test_team_in
+Obi RC1,152,To do mark button on transport bar is always disabled,Application,closed,fixed,,defect,major,somebody,2008-10-11T14:16:00Z,15:24:50Z,test_team_in
+Obi RC1,151,Create new project window appears after using ctrl+F4 on welcom dialog.,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-11T14:01:22Z,15:16:05Z,test_team_in
+Obi RC1,155,Using ctrl+F9 when no project is open crash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-11T13:55:13Z,13:13:14Z,test_team_in
+Obi RC1,139,Readd clear role in the phrases menu,Application,closed,fixed,,enhancement,blocker,julien-quint,2008-10-11T09:49:39Z,08:32:49Z,julien-quint
+Obi RC1,146,"Crash at stop, play, pause",Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-10T12:52:27Z,16:21:17Z,test_team_in
+Obi RC1,141,Exception thrown when fields of dialog boxes are empty,Application,closed,fixed,,defect,major,avneesh-singh,2008-10-09T11:11:28Z,10:00:15Z,avneesh-singh
+Obi RC1,137,Pausing playback while in TOC view crash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-08T08:40:39Z,16:02:09Z,test_team_in
+Obi RC1,136,feeding value above 1000 in leading silence in Phrase detector crash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-08T07:18:39Z,15:54:39Z,test_team_in
+Obi RC1,135,"in edit custom role, rng a custom role from empty list crash",Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-08T06:51:43Z,15:44:45Z,test_team_in
+Obi RC1,134,"If level is changed while renaming a section in tree view, crash is triggered",Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-08T06:43:19Z,15:35:31Z,test_team_in
+Obi RC1,133,typing value in level combo in section properties crash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-10-08T06:28:07Z,14:50:23Z,avneesh-singh
+Obi RC1,125,Update Obi for updated pipeline-lite,Application,closed,fixed,,task,blocker,avneesh-singh,2008-10-06T09:29:20Z,04:36:50Z,avneesh-singh
+Obi RC1,102,Context menus,Application,closed,fixed,,enhancement,blocker,julien-quint,2008-10-05T19:00:17Z,10:26:00Z,julien-quint
+Obi RC1,128,Crash when moving to first block of strip,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-03T13:08:52Z,13:00:02Z,julien-quint
+Obi RC1,114,The welcome dialog should be displayed in the empty project view,Application,closed,invalid,,enhancement,blocker,somebody,2008-09-16T12:49:47Z,08:39:21Z,julien-quint
+Obi Beta3,74,Screenreaders have stopped indicating strip cursors.,Application,closed,fixed,,defect,critical,julien-quint,2008-10-01T22:09:51Z,04:40:10Z,avneesh-singh
+Obi Beta3,73,Magnification in transport bar,Application,closed,wontfix,,defect,critical,julien-quint,2008-10-01T21:39:33Z,04:34:17Z,avneesh-singh
+Obi Beta3,83,Wrapping in content view,Application,closed,fixed,,defect,blocker,julien-quint,2008-10-01T21:37:34Z,07:34:17Z,julien-quint
+Obi Beta3,57,See already defined custom roles in the phrase property dialog,Application,closed,fixed,,defect,minor,avneesh-singh,2008-09-30T17:12:29Z,14:32:56Z,julien-quint
+Obi Beta3,105,improve edit custom role dialog,Application,closed,fixed,,defect,critical,somebody,2008-09-30T17:11:50Z,13:20:37Z,avneesh-singh
+Obi Beta3,120,preview do not works on Master playlist,Application,closed,fixed,,defect,major,avneesh-singh,2008-09-29T06:00:38Z,13:40:28Z,avneesh-singh
+Obi Beta3,123,"Pressing control+R three times, triggers crash on stopping recording",Application,closed,fixed,,defect,major,avneesh-singh,2008-09-29T04:14:09Z,03:59:46Z,test_team_in
+Obi Beta3,122,crash on adding undefined phrase role  in Phrase properties dialog,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-09-29T02:13:17Z,02:09:56Z,test_team_in
+Obi Beta3,121,using remove in edit custom role dialog dcrash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-09-21T15:08:08Z,14:00:30Z,avneesh-singh
+Obi Beta3,94,Preview plays the wrong phrase,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-09-20T11:17:46Z,06:27:43Z,julien-quint
+Obi Beta3,82,Improve low amplitude indication,Application,closed,fixed,,defect,major,avneesh-singh,2008-09-20T06:33:00Z,07:31:54Z,avneesh-singh
+Obi Beta3,117,Autoscrolling during playback,Application,closed,fixed,,defect,blocker,julien-quint,2008-09-17T20:41:34Z,13:25:01Z,julien-quint
+Obi Beta3,101,Pausing in play all creates an audio selection,Application,closed,invalid,,defect,major,avneesh-singh,2008-09-17T13:00:24Z,10:16:39Z,julien-quint
+Obi Beta3,2,Better accessible description of empty project,Application,closed,fixed,,defect,minor,somebody,2008-09-17T11:05:55Z,05:18:01Z,avneesh-singh
+Obi Beta3,86,Progress bar for long operations,Application,closed,fixed,,defect,blocker,julien-quint,2008-09-16T12:56:01Z,08:04:04Z,julien-quint
+Obi Beta3,112,Move to next section fails when first phrase of section is unused,Application,closed,fixed,,defect,major,avneesh-singh,2008-09-16T08:09:47Z,08:24:17Z,julien-quint
+Obi Beta3,56,Localization of phrase roles,Application,closed,fixed,,defect,major,julien-quint,2008-09-15T06:26:37Z,14:31:44Z,julien-quint
+Obi Beta3,119,using delete key during renaming in TOC view crash,Application,closed,fixed,,defect,critical,somebody,2008-09-14T10:34:40Z,10:22:11Z,test_team_in
+Obi Beta3,19,Change of level causes redraw,Application,closed,fixed,,defect,major,julien-quint,2008-09-14T08:48:40Z,08:53:36Z,avneesh-singh
+Obi Beta3,20,Status bar display info need improvement,Application,closed,invalid,,defect,major,somebody,2008-09-12T13:49:33Z,09:47:51Z,avneesh-singh
+Obi Beta3,116,"On showing Graphical  peak meter, size of Obi window is decreased",Application,closed,fixed,,defect,major,somebody,2008-09-12T09:59:38Z,09:23:15Z,test_team_in
+Obi Beta3,115,"After splitting section, the new section has the same name!",Application,closed,fixed,,defect,major,somebody,2008-09-12T09:47:07Z,09:18:06Z,test_team_in
+Obi Beta3,113,setting page role in phrase properties crash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-09-11T08:41:06Z,08:30:11Z,test_team_in
+Obi Beta3,72,Missing menu item for node information,Application,closed,fixed,,defect,major,julien-quint,2008-09-10T13:38:07Z,12:43:46Z,julien-quint
+Obi Beta3,108,Confusing error handling in pipeline interface,Application,closed,fixed,,defect,major,avneesh-singh,2008-09-10T11:38:08Z,11:26:51Z,julien-quint
+Obi Beta3,4,Crash when importing very large sized XHTML file,Application,closed,worksforme,,defect,major,julien-quint,2008-09-08T08:06:40Z,05:35:48Z,avneesh-singh
+Obi Beta3,10,stop/pause button icons while recording,Application,closed,fixed,,defect,major,julien-quint,2008-09-08T08:04:39Z,06:11:00Z,avneesh-singh
+Obi Beta3,104,Warn when not exporting sections,Application,closed,fixed,,defect,blocker,julien-quint,2008-09-08T05:56:09Z,11:42:34Z,julien-quint
+Obi Beta3,107,Pipeline interface should check for the presence of the export directory,Application,closed,fixed,,defect,major,avneesh-singh,2008-08-29T12:21:32Z,11:25:20Z,julien-quint
+Obi Beta3,95,Keep playing after splitting on the fly,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-08-29T09:20:57Z,06:54:31Z,julien-quint
+Obi Beta3,63,JAWS have stopped speaking contents view when keyboard focus lands on contents view,Application,closed,fixed,,defect,minor,avneesh-singh,2008-08-29T08:59:57Z,05:30:47Z,test_team_in
+Obi Beta3,109,using down arrow at last strip moves focus to tree view,Application,closed,fixed,,defect,major,avneesh-singh,2008-08-29T07:42:48Z,07:39:49Z,avneesh-singh
+Obi Beta3,106,Wrong path for audio files when exporting,Application,closed,invalid,,defect,blocker,julien-quint,2008-08-27T11:36:18Z,11:22:38Z,julien-quint
+Obi Beta3,65,"Discussion issue, save as do not provide existing file name as default name",Application,closed,fixed,,defect,trivial,avneesh-singh,2008-08-24T08:23:32Z,05:40:54Z,test_team_in
+Obi Beta3,47,non uniform section creating rules in contentsView?,Application,closed,fixed,,defect,minor,somebody,2008-08-23T12:36:53Z,04:07:25Z,test_team_in
+Obi Beta3,71,Use highlight color scheme for audio selection,Application,closed,fixed,,defect,major,julien-quint,2008-08-23T11:31:46Z,12:41:34Z,julien-quint
+Obi Beta3,6,Playback cursor poorly visible to low vision,Application,closed,fixed,,defect,major,julien-quint,2008-08-23T11:31:12Z,05:41:52Z,avneesh-singh
+Obi Beta3,96,Width of block layout is not updated when block size changes.,Application,closed,fixed,,defect,blocker,julien-quint,2008-08-23T07:06:03Z,13:13:33Z,julien-quint
+Obi Beta3,89,TODO should be a toggle like Used/unused,Application,closed,fixed,,defect,blocker,julien-quint,2008-08-22T13:12:25Z,04:50:55Z,julien-quint
+Obi Beta3,92,Do not stretch waveforms to meet label length,Application,closed,fixed,,defect,blocker,julien-quint,2008-08-22T12:11:10Z,05:14:49Z,julien-quint
+Obi Beta3,93,"When a block is selected, only show the label as selected",Application,closed,fixed,,defect,blocker,julien-quint,2008-08-22T11:35:10Z,05:15:41Z,julien-quint
+Obi Beta3,91,Crop and split audio selection misbehave,Application,closed,fixed,,defect,critical,julien-quint,2008-08-22T11:30:35Z,04:53:37Z,julien-quint
+Obi Beta3,80,Different colors for different roles of blocks,Application,closed,fixed,,enhancement,major,julien-quint,2008-08-21T13:17:04Z,06:52:30Z,julien-quint
+Obi Beta3,79,Local audio zooming,Application,closed,fixed,,defect,major,julien-quint,2008-08-21T12:17:10Z,06:27:29Z,julien-quint
+Obi Beta3,87,Pipeline operations fail if the project was not exported,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-08-21T11:35:31Z,09:39:40Z,julien-quint
+Obi Beta3,77,Obi project xuk file should remender path to primary export directory,Application,closed,fixed,,enhancement,major,avneesh-singh,2008-08-21T11:25:34Z,11:39:12Z,avneesh-singh
+Obi Beta3,81,Width of waveform after merge is not updated,Application,closed,fixed,,defect,blocker,julien-quint,2008-08-21T10:12:34Z,07:11:53Z,julien-quint
+Obi Beta3,78,Prioritize selected phrase when zooming,Application,closed,fixed,,defect,major,julien-quint,2008-08-20T13:51:48Z,06:17:13Z,julien-quint
+Obi Beta3,75,Implement subclassification of pages,Application,closed,fixed,,enhancement,critical,julien-quint,2008-08-20T09:13:35Z,18:06:38Z,avneesh-singh
+Obi Beta3,18,insert position for recording,Application,closed,fixed,,defect,major,somebody,2008-08-19T07:00:03Z,08:51:21Z,avneesh-singh
+Obi Beta3,51,color of empty phrase is similar to hilighted phrase,Application,closed,duplicate,,defect,minor,julien-quint,2008-08-19T06:46:02Z,05:47:54Z,test_team_in
+Obi Beta3,12,Preview won't stop,Application,closed,fixed,,defect,major,somebody,2008-08-08T12:50:05Z,06:16:20Z,avneesh-singh
+Obi Beta 2 candidate,26,vertical and horizontal scroll bars required in contents view,Application,closed,fixed,,defect,major,julien-quint,2008-07-22T09:07:57Z,07:26:10Z,avneesh-singh
+Obi Beta 2 candidate,13,Blocks are too small,Application,closed,fixed,,defect,major,julien-quint,2008-07-22T08:06:32Z,06:19:03Z,avneesh-singh
+Obi Beta 2 candidate,3,Assigning non default custom class poorly accessible,Application,closed,fixed,,defect,major,somebody,2008-07-22T08:03:47Z,05:22:07Z,avneesh-singh
+Obi Beta 2 candidate,22,High contrast colors,Application,closed,fixed,,enhancement,major,somebody,2008-07-21T06:00:20Z,14:13:29Z,avneesh-singh
+Obi Beta 2 candidate,39,crop audio in phrase,Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-07-10T18:48:01Z,08:22:41Z,avneesh-singh
+Obi Beta 2 candidate,37,"if next section is empty, Next section while recording records to this section",Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-07-09T14:08:53Z,12:50:30Z,avneesh-singh
+Obi Beta 2 candidate,31,low audio amplitude indication,Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-07-09T14:07:19Z,08:31:15Z,avneesh-singh
+Obi Beta 2 candidate,32,node/project  properties sheet / dialog,Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-07-09T14:06:42Z,08:43:33Z,avneesh-singh
+Obi Beta 2 candidate,38,Import audio file should break large files into number of phrases,Application,closed,fixed,,enhancement,major,avneesh-singh,2008-07-09T14:05:43Z,04:47:42Z,avneesh-singh
+Obi Beta 2 candidate,30,Encoding audio of exported project to mp3 format,Application,closed,fixed,,enhancement,major,avneesh-singh,2008-07-09T14:04:49Z,08:22:15Z,avneesh-singh
+Obi Beta 2 candidate,36,undo for copy paste section crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-03T11:49:36Z,11:18:07Z,avneesh-singh
+Obi Beta 2 candidate,34,Deleting resume recording phrase crash on resume recording,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-26T06:42:29Z,06:22:08Z,avneesh-singh
+Obi Beta 2 candidate,33,Paste before and paste after section node crash on closing project,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-26T06:32:27Z,06:19:13Z,avneesh-singh
+Obi Beta 2 candidate,28,Copy paste section crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-16T04:30:36Z,18:38:36Z,avneesh-singh
+Obi Beta 2 candidate,29,Pasting a copied node after project is closed crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-16T04:27:47Z,04:04:38Z,avneesh-singh
+Obi Beta 2 candidate,27,editing operations while recording crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-16T04:07:59Z,18:33:22Z,avneesh-singh
+Obi Beta 2 candidate,21,NPE when pressing C button in transport bar,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-11T17:56:00Z,09:59:44Z,avneesh-singh
+Obi Beta 2 candidate,23,Some more features required for To_Do phrases,Application,closed,fixed,,enhancement,major,avneesh-singh,2008-06-11T17:50:13Z,14:17:02Z,avneesh-singh
+Obi Beta 2 candidate,15,on the fly custom class assign stops recording,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-11T08:16:59Z,06:24:47Z,avneesh-singh
+Obi Beta 2 candidate,11,Starting recording on empty phrase makes keyboard focus slip,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-11T08:15:40Z,06:13:28Z,avneesh-singh
+Obi Beta 2 candidate,16,show metadata view menu item do not hide metadataview,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-11T06:56:36Z,06:57:03Z,avneesh-singh
+Obi Beta 2 candidate,24,Add section misbehaves in contents view,Application,closed,fixed,,defect,major,avneesh-singh,2008-06-09T15:30:47Z,09:21:03Z,avneesh-singh
+Obi Beta 2 candidate,17,Crash on starting recording while focus is in TOC view,Application,closed,fixed,,defect,critical,somebody,2008-06-08T13:32:02Z,07:02:03Z,avneesh-singh
+Obi Beta 2 candidate,5,selection between blocks,Application,closed,wontfix,,defect,major,julien-quint,2008-06-03T15:50:41Z,05:38:58Z,avneesh-singh
+Obi Beta 2 candidate,1,Overview of trac,Application,closed,fixed,,task,major,daniel-weck,2008-05-28T13:03:03Z,12:56:23Z,avneesh-singh
+Obi Beta 2,52,Strip cursor do not get focus by using keyboard shortcut,Application,closed,fixed,,defect,critical,julien-quint,2008-07-26T08:25:29Z,05:50:39Z,test_team_in
+Obi Beta 2,60,sometimes during audio editting a image with cross appear on phrases,Application,closed,worksforme,,defect,critical,julien-quint,2008-07-25T16:52:00Z,10:11:00Z,test_team_in
+Obi Beta 2,68,crash while zoom in operation,Application,closed,fixed,,defect,critical,julien-quint,2008-07-25T15:49:26Z,13:08:33Z,test_team_in
+Obi Beta 2,61,Ocasionally blackout screen appears in wrapped strips view,Application,closed,wontfix,,defect,critical,julien-quint,2008-07-24T23:34:57Z,10:14:48Z,test_team_in
+Obi Beta 2,50,"After merge phrase, size of phrase do not change",Application,closed,fixed,,defect,critical,julien-quint,2008-07-24T22:24:38Z,05:45:15Z,test_team_in
+Obi Beta 2,69,pasting selected audio on section node crash,Application,closed,fixed,,defect,critical,avneesh-singh,2008-07-24T17:54:49Z,17:43:09Z,test_team_in
+Obi Beta 2,48,an error in xhtml structure import file  triggers a crash,Application,closed,fixed,,defect,critical,julien-quint,2008-07-24T13:52:17Z,04:11:06Z,test_team_in
+Obi Beta 2,7,GUI of Obi is sluggish,Application,closed,worksforme,,defect,critical,julien-quint,2008-07-24T07:35:15Z,05:56:19Z,avneesh-singh
+Obi Beta 2,45,Play all behaviour for empty sections.,Application,closed,fixed,,defect,minor,somebody,2008-07-24T06:42:47Z,18:19:49Z,test_team_in
+Obi Beta 2,67,active project is closed before invoking open project dialog box,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-23T13:05:09Z,12:57:21Z,test_team_in
+Obi Beta 2,64,split section do not split first phrase of section directly,Application,closed,fixed,,defect,minor,avneesh-singh,2008-07-23T11:27:18Z,05:37:36Z,test_team_in
+Obi Beta 2,8,Waveform display triggers crash while working with big filese,Application,closed,fixed,,defect,major,julien-quint,2008-07-23T10:02:40Z,06:06:44Z,avneesh-singh
+Obi Beta 2,62,"when first phrase is in paused state,pressing home do not start playback from start of phrase",Application,closed,fixed,,defect,minor,avneesh-singh,2008-07-23T06:39:35Z,05:26:25Z,test_team_in
+Obi Beta 2,66,Find crashes if project contains nothing,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-23T06:32:35Z,06:11:04Z,test_team_in
+Obi Beta 2,59,undoing add section commands while in rename process triggers crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-22T07:47:02Z,07:05:23Z,test_team_in
+Obi Beta 2,58,Splitting phrase with heading role crash,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-21T18:08:33Z,18:02:13Z,test_team_in
+Obi Beta 2,55,Split section work only when playback is  stopped,Application,closed,fixed,,defect,minor,avneesh-singh,2008-07-21T17:24:21Z,14:10:19Z,test_team_in
+Obi Beta 2,54,Using delete on tree view section while renaming crash,Application,closed,fixed,,defect,major,somebody,2008-07-21T11:51:01Z,11:11:53Z,test_team_in
+Obi Beta 2,53,paste before do not work,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-21T11:15:53Z,11:08:23Z,test_team_in
+Obi Beta 2,46,using control+h during playback triggers crash ocasionally,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-21T05:32:21Z,04:02:52Z,test_team_in
+Obi Beta 2,41,Transport bar record button is not in sync with recording process,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-21T05:31:33Z,09:22:03Z,test_team_in
+Obi Beta 2,40,while recording selection do not follows recording phrase,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-21T05:30:56Z,09:19:42Z,test_team_in
+Obi Beta 2,44,left arrow do not move back to first phrase in a section,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-21T05:28:07Z,18:10:44Z,test_team_in
+Obi Beta 2,43,Copy paste phrase node do not work in contents view,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-19T17:29:32Z,17:26:39Z,test_team_in
+Obi Beta 2,42,Some crashes during add section,Application,closed,fixed,,defect,major,avneesh-singh,2008-07-18T18:05:11Z,17:49:01Z,test_team_in
+Obi 4.6 beta,753,Some rare mp3 formats fail to import,Application,new,,,defect,major,avneesh-singh,2013-12-12T12:07:58Z,05:31:13Z,avneesh-singh
+Obi 4.6 beta,801,Use transaction command for recording,Application,new,,,defect,major,avneesh-singh,2014-04-10T12:05:41Z,12:05:41Z,avneesh-singh
+Obi 4.6 beta,909,Refactor preview playlist to to preview upto at zero position,Application,new,,,task,major,avneesh-singh,2015-12-05T05:53:35Z,05:53:35Z,avneesh-singh
+Obi 4.6 beta,998,Improvements required in metadata view,Application,new,,,enhancement,major,avneesh-singh,2017-08-22T13:28:21Z,13:28:21Z,avneesh-singh
+Obi 4.6 beta,1050,Progress bar should be shown while audio processing is in progress,Application,new,,,enhancement,major,avneesh-singh,2019-08-28T07:10:30Z,07:10:30Z,avneesh-singh
+Obi 4.6 beta,90,TODO should apply to sections as well as phrases.,Application,new,,,enhancement,minor,julien-quint,2008-10-09T10:04:55Z,04:51:51Z,julien-quint
+Obi 4.6 beta,377,Make error messages more user friendly,Application,new,,,defect,minor,avneesh-singh,2009-03-27T18:02:26Z,18:02:26Z,avneesh-singh
+Obi 4.6 beta,387,Language switch should not require application restart,Application,new,,,enhancement,minor,avneesh-singh,2012-05-30T15:26:01Z,05:28:49Z,avneesh-singh
+Obi 4.6 beta,622,Merge multiple sections is disabled when a phrase is selected,Application,new,,2.0,defect,minor,avneesh-singh,2012-06-02T14:11:36Z,13:57:22Z,chhavi-negi
+Obi 4.6 beta,625,"Merge a silence and side bar, it becomes sidebar or silence, whichever is last.",Application,new,,,defect,minor,avneesh-singh,2012-06-02T14:10:23Z,14:08:10Z,chhavi-negi
+Obi 4.6 beta,630,Clear role is disabled for Anchor =? initially.,Application,new,,2.0,defect,minor,avneesh-singh,2012-06-04T08:34:13Z,07:36:23Z,chhavi-negi
+Obi 4.6 beta,736,"When a part of waveform is selected, play on navigate does not stop at the right hand boundary of the selection.",Application,new,,,defect,minor,avneesh-singh,2013-11-27T06:55:06Z,08:38:42Z,rachana-singh
+Obi 4.6 beta,749,Export or Replace Audio in Context menu is disabled for the selection inside a phrase.,Application,new,,,defect,minor,avneesh-singh,2013-10-21T08:12:44Z,04:28:18Z,rohit_tandon
+Obi 4.6 beta,861,"Import EPUB 3 creates improper structure of the project, if the EPUB 3 books do not have IDs in headings and pages",Application,new,,,defect,minor,avneesh-singh,2015-04-10T07:43:30Z,12:47:03Z,avneesh-singh
+Obi 4.6 beta,1029,Importing audio files from a subdirectory placed inside the project directory result in moving files instead of copying,Application,new,,,defect,minor,avneesh-singh,2018-08-27T05:09:32Z,05:09:32Z,avneesh-singh
+Obi 4.6 alpha,1064,Play on navigate stopped working after applying audio processing.,Application,closed,fixed,,defect,major,rohit_tandon,2020-08-12T09:07:44Z,09:06:45Z,avneesh-singh
+Obi 4.6 alpha,1062,FFmpeg.exe audio library should be included in Obi's installer,Application,closed,fixed,,enhancement,major,avneesh-singh,2020-08-11T06:48:58Z,06:44:41Z,avneesh-singh
+Obi 4.6 alpha,1063,Correct hyperlink to Online resources and issue tracker submenu under the Help menu,Application,closed,fixed,,defect,major,rohit_tandon,2020-08-11T06:48:09Z,06:46:40Z,avneesh-singh
+Obi 4.6 alpha,1061,Reference implementation of new W3C audio books specifications,Application,closed,fixed,,enhancement,major,avneesh-singh,2020-08-09T05:28:15Z,05:25:01Z,avneesh-singh
+Obi 4.6 alpha,1060,Support import of cue markers embedded in wav files,Application,closed,fixed,,enhancement,major,rohit_tandon,2020-08-09T05:27:34Z,05:20:13Z,avneesh-singh
+Obi 4.6 alpha,1059,Enhance fade-in and fade-out by adding parameter for start time,Application,closed,fixed,,enhancement,major,rohit_tandon,2020-08-09T05:26:57Z,05:17:11Z,avneesh-singh
+Obi 4.6 alpha,1058,Audio mixer to mix audio from an external file,Application,closed,fixed,,enhancement,major,rohit_tandon,2020-08-09T05:26:27Z,05:14:10Z,avneesh-singh
+Obi 4.6 alpha,1057,Noise reduction feature,Application,closed,fixed,,enhancement,major,rohit_tandon,2020-08-09T05:25:59Z,05:12:11Z,avneesh-singh
+Obi 4.5 beta,1049,Implement initial set of audio processing features,Application,closed,fixed,,enhancement,major,rohit_tandon,2019-08-28T05:15:42Z,07:29:11Z,avneesh-singh
+Obi 4.5 alpha 1,1048,Implement comments for Todo phrases to facilitate editing,Application,closed,fixed,,enhancement,major,rohit_tandon,2019-05-20T01:33:52Z,01:33:35Z,avneesh-singh
+Obi 4.5 alpha 1,1045,"Add a new option to allow only section deletion warning, while warnings for other section commands are not invoked",Application,closed,fixed,,enhancement,minor,rohit_tandon,2019-05-20T01:24:29Z,12:27:19Z,avneesh-singh
+Obi 4.5 alpha 1,1047,Make the comboboxes of first time configuration dialog non-editable,Application,closed,fixed,,defect,minor,rohit_tandon,2019-05-20T01:23:45Z,12:40:23Z,avneesh-singh
+Obi 4.5 alpha 1,1043,"To prevent performance issues, limit the number of screens that the users can scroll through mouse wheel at a time",Application,closed,fixed,,task,major,rohit_tandon,2019-05-20T01:22:51Z,12:09:25Z,avneesh-singh
+Obi 4.5 alpha 1,1046,Provide an optional peak meter in the main Obi window,Application,closed,fixed,,enhancement,major,rohit_tandon,2019-05-20T01:22:17Z,12:37:33Z,avneesh-singh
+Obi 4.5 alpha 1,1044,"When To do is marked, preserved the cursor time also",Application,closed,fixed,,enhancement,major,rohit_tandon,2019-05-20T01:21:32Z,12:22:59Z,avneesh-singh
+Obi 4.5 alpha 1,1042,"For making recording from TOC view simple, provide an option to use single key shortcuts in TOC view",Application,closed,fixed,,enhancement,major,rohit_tandon,2019-05-20T01:20:52Z,12:02:27Z,avneesh-singh
+Obi 4.5 RC,1053,In-built peak meter should be switched on in VA profiles.,Application,closed,fixed,,enhancement,minor,rohit_tandon,2019-10-14T09:02:24Z,08:57:04Z,avneesh-singh
+Obi 4.5 RC,1052,Import French translations update.,Application,closed,fixed,,task,major,rohit_tandon,2019-10-14T09:01:50Z,07:53:13Z,avneesh-singh
+Obi 4.5 RC,1051,Merge the old audio processing features into the new audio processing dialog,Application,closed,fixed,,task,major,rohit_tandon,2019-10-14T09:01:17Z,07:49:02Z,avneesh-singh
+Obi 4.5 RC,1054,Add option to cancel recording in recording information dialog,Application,closed,fixed,,enhancement,major,rohit_tandon,2019-10-14T09:00:46Z,09:00:06Z,avneesh-singh
+Obi 4.5,1056,Existing Files and folders inside Megavoice export folder should be deleted by Obi before starting export,Application,closed,fixed,,defect,minor,rohit_tandon,2020-03-30T07:57:09Z,07:56:15Z,avneesh-singh
+Obi 4.5,1055,Implement export to device MegaVoice Envoy Connect,Application,closed,fixed,,enhancement,major,avneesh-singh,2020-03-27T09:55:13Z,09:53:26Z,avneesh-singh
+Obi 4.3,1041,Apply null reference checks to calculate recording time iterations in transport bar,Application,closed,fixed,,task,major,rohit_tandon,2018-12-18T12:10:22Z,11:40:56Z,avneesh-singh
+Obi 4.3,1032,"If headset is unplugged while play on navigate, an exception is thrown",Application,closed,fixed,,defect,major,rohit_tandon,2018-12-18T12:07:28Z,06:44:36Z,rachana-singh
+Obi 4.3,1033,Save time location of to do mark in a phrase,Application,closed,fixed,,enhancement,minor,rohit_tandon,2018-12-17T11:55:48Z,06:48:32Z,avneesh-singh
+Obi 4.3,1038,Provide shortcut for paste multiple phrases,Application,closed,fixed,,enhancement,minor,rohit_tandon,2018-12-17T11:54:40Z,07:08:57Z,avneesh-singh
+Obi 4.3,1040,Add a message box to inform that skippable structures are not exported to DAISY 2.02.,Application,closed,fixed,,defect,minor,rohit_tandon,2018-12-17T11:54:06Z,07:16:10Z,avneesh-singh
+Obi 4.3,1037,It is not permitted to give consequtive paste commands for multiple phrases.,Application,closed,fixed,,defect,minor,rohit_tandon,2018-12-17T11:53:23Z,07:06:56Z,avneesh-singh
+Obi 4.3,1036,"When a new section is created and multple phrases are copy pasted using multiple phrase operations, the undo does not remove all phases from the section in one go",Application,closed,fixed,,defect,minor,rohit_tandon,2018-12-17T11:52:49Z,07:02:55Z,avneesh-singh
+Obi 4.3,1035,"When keyboard focus is on preserve zoom checkbox in zoomed waveform, the behaviour of space bar changes",Application,closed,fixed,,defect,minor,rohit_tandon,2018-12-17T11:52:15Z,06:57:37Z,avneesh-singh
+Obi 4.3,1027,"In TOC view, copy command copies full name of section even if a part of name is selected",Application,closed,fixed,,defect,minor,rohit_tandon,2018-12-17T11:51:42Z,13:08:08Z,avneesh-singh
+Obi 4.3,1034,"Simplify the list of options in preferences dialog by splitting it in two parts, regular settings and additional settings",Application,closed,fixed,,task,major,rohit_tandon,2018-12-17T11:50:56Z,06:51:41Z,avneesh-singh
+Obi 4.3,1039,Add an option to remove/replace accents in file names when section names are added to audio file names,Application,closed,fixed,,enhancement,major,rohit_tandon,2018-12-17T11:50:18Z,07:11:53Z,avneesh-singh
+Obi 4.3,1031,Add a read only mode that prevents editing of structure of sections.,Application,closed,fixed,,enhancement,major,rohit_tandon,2018-12-17T11:49:12Z,06:30:28Z,avneesh-singh
+Obi 4.3,1030,"Add a dialog for selecting audio drivers and profiles, when Obi is started the first time after installation",Application,closed,fixed,,enhancement,major,rohit_tandon,2018-12-17T11:48:04Z,06:26:39Z,avneesh-singh
+Obi 4.2 beta,1023,Show contents button in Multiple-sections operations dialog selects section in TOC view instead of Content View.,Application,closed,fixed,,defect,minor,rohit_tandon,2018-07-05T06:20:33Z,06:20:12Z,rachana-singh
+Obi 4.2 beta,1019,Add delete multiple phrases feature in the multi phrase operations.,Application,closed,fixed,,enhancement,major,rohit_tandon,2018-07-05T06:17:02Z,11:18:06Z,avneesh-singh
+Obi 4.2 beta,1021,Add a message box to alert that export of custom metadata is not allowed in DAISY 2.02 export.,Application,closed,fixed,,task,minor,avneesh-singh,2018-07-04T13:07:50Z,11:28:15Z,avneesh-singh
+Obi 4.2 beta,1020,If a part of waveform is selected then record over subsequent audio should not delete the following phrases.,Application,closed,fixed,,task,minor,avneesh-singh,2018-07-04T13:07:08Z,11:25:34Z,avneesh-singh
+Obi 4.2 beta,1017,Improve performance of zoom waveform panel,Application,closed,fixed,,task,major,rohit_tandon,2018-07-04T13:06:19Z,11:10:20Z,avneesh-singh
+Obi 4.2 beta,1022,"When strip index is selected, the next/prev phrase  buttons on recording tool bar do not work as expected.",Application,closed,fixed,,defect,major,rohit_tandon,2018-07-04T13:04:37Z,12:15:36Z,rachana-singh
+Obi 4.2 beta,1018,Sometimes French accents are distorted during importing CSV in Import and replace TOC function,Application,closed,fixed,,defect,major,rohit_tandon,2018-07-04T13:02:46Z,11:15:34Z,avneesh-singh
+Obi 4.2 alpha,1013,Enhance multiple section dialog with a button to show contents in content view and highlight for empty sections,Application,closed,fixed,,enhancement,minor,rohit_tandon,2018-05-21T06:51:33Z,06:11:23Z,avneesh-singh
+Obi 4.2 alpha,1014,Add functionality to import TOC from XHTML or CSV file and overwrite the existing TOC with it,Application,closed,fixed,,enhancement,major,rohit_tandon,2018-05-21T06:50:47Z,06:18:42Z,avneesh-singh
+Obi 4.2 alpha,1012,"Add multiple phrase cut, copy, paste and merge",Application,closed,fixed,,enhancement,major,rohit_tandon,2018-05-21T06:50:21Z,06:08:14Z,avneesh-singh
+Obi 4.2 alpha,1015,The force backup must create backup even if project is saved by the user or by regular backup,Application,closed,fixed,,defect,major,rohit_tandon,2018-05-21T06:49:50Z,06:26:45Z,avneesh-singh
+Obi 4.2 alpha,1016,Add more bitrates options to MP3 export,Application,closed,fixed,,enhancement,minor,rohit_tandon,2018-05-21T06:47:23Z,06:27:53Z,avneesh-singh
+Obi 4.2,1025,Improve efficiency of feature that highlights empty sections in TOC view.,Application,closed,fixed,,task,minor,rohit_tandon,2018-08-27T05:12:39Z,12:13:27Z,rohit_tandon
+Obi 4.2,1028,Sometimes status bar of recording toolbar changes the status without any command.,Application,closed,fixed,,defect,minor,rohit_tandon,2018-08-27T05:12:09Z,13:10:40Z,rachana-singh
+Obi 4.2,1026,Import and replace TOC should not work while recording is going on.,Application,closed,fixed,,defect,minor,rohit_tandon,2018-08-27T05:11:37Z,12:15:24Z,rachana-singh
+Obi 4.2,1024,"When multiple audio files are imported, the rename message box should not be shown for each file",Application,closed,fixed,,defect,minor,rohit_tandon,2018-08-27T05:10:58Z,12:09:48Z,rachana-singh
+Obi 4.1,1011,add option to disable the message box asking to move to a phrase in another section,Application,closed,fixed,,enhancement,minor,rohit_tandon,2017-12-11T10:00:12Z,09:59:52Z,avneesh-singh
+Obi 4.1,1010,Multiple sections operation dialog should also indicate that a section does not have audio.,Application,closed,fixed,,enhancement,minor,rohit_tandon,2017-12-11T09:54:18Z,09:53:51Z,avneesh-singh
+Obi 4.1,1009,Enhance renumber pages and audio processing options of multiple phrase operations dialog to work on phrases across multiple sections.,Application,closed,fixed,,enhancement,minor,rohit_tandon,2017-12-11T09:51:50Z,09:51:05Z,avneesh-singh
+Obi 4.1,1008,Add feature to find time gap between two phrases.,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-12-11T09:45:00Z,09:44:41Z,avneesh-singh
+Obi 4.1,1007,Add feature to import one audio file in each existing section,Application,closed,fixed,,enhancement,major,avneesh-singh,2017-12-11T09:42:04Z,09:41:26Z,avneesh-singh
+Obi 4.1,1006,Ingest French and German translations,Application,closed,fixed,,task,major,rohit_tandon,2017-12-11T09:35:47Z,09:35:15Z,avneesh-singh
+Obi 4.1,1005,The prefference dialog is becoming congested with increasing number of settings. It should be made more appealing to visual users.,Application,closed,fixed,,task,major,rachana-singh,2017-12-11T09:33:25Z,09:32:34Z,avneesh-singh
+Obi 4.0 beta,994,Exception thrown by shift+V when playback phrase is not the selected phrase.,Application,closed,fixed,,defect,critical,avneesh-singh,2017-07-14T05:57:13Z,11:52:08Z,rachana-singh
+Obi 4.0 beta,997,Improve performance of Auto generate pages feature,Application,closed,fixed,,defect,major,avneesh-singh,2017-07-12T09:57:47Z,09:57:04Z,rachana-singh
+Obi 4.0 beta,996,"In auto generate pages feature, starting section index was not working properly with sub sections.",Application,closed,fixed,,defect,major,rohit_tandon,2017-07-12T05:36:30Z,05:36:00Z,avneesh-singh
+Obi 4.0 beta,995,If there is an empty section with empty phrases then in multi section operations dialog play button changes to pause and remains in pause state,Application,closed,fixed,,defect,minor,rohit_tandon,2017-07-12T05:34:58Z,05:34:15Z,rachana-singh
+Obi 4.0 beta,987,"In multi sections operations dialog, append the page numbers to section names.",Application,closed,fixed,,enhancement,minor,rohit_tandon,2017-07-11T08:50:58Z,13:04:56Z,avneesh-singh
+Obi 4.0 beta,986,"In auto page creation feature, add option to create only one page, at end of section.",Application,closed,fixed,,enhancement,minor,rohit_tandon,2017-07-11T08:50:21Z,12:04:50Z,avneesh-singh
+Obi 4.0 beta,989,"In some localizations, the name of profile is not shown in the title bar.",Application,closed,fixed,,defect,minor,rohit_tandon,2017-07-11T08:49:25Z,13:11:02Z,avneesh-singh
+Obi 4.0 beta,992,Elapse back misbehave if the playback phrase is different from the selected phrase,Application,closed,fixed,,defect,major,avneesh-singh,2017-07-11T08:48:38Z,07:43:27Z,rachana-singh
+Obi 4.0 beta,985,"In EPUB 3, add Media Overlays to Navigation Document for enabling TOC playback",Application,closed,fixed,,enhancement,major,avneesh-singh,2017-07-11T07:54:48Z,12:01:04Z,avneesh-singh
+Obi 4.0 beta,991,Sometimes the audio cursor keeps on moving in a single phrase while he playback has reached the following phrases.,Application,closed,fixed,,defect,major,rohit_tandon,2017-07-11T07:54:09Z,13:22:31Z,avneesh-singh
+Obi 4.0 beta,990,"If duration of book went above 24 hours, the time was corrupted in some regional languages.",Application,closed,fixed,,defect,major,avneesh-singh,2017-07-11T07:53:21Z,13:18:28Z,avneesh-singh
+Obi 4.0 beta,988,Elapse in section gave wrong time if there was an empty phrase before the selected phrase.,Application,closed,fixed,,defect,major,rohit_tandon,2017-07-11T07:52:22Z,13:08:11Z,avneesh-singh
+Obi 4.0 beta,993,Backup file should be created every 2 hours even if the user does not select auto-back at time interval specified in project preferences.,Application,closed,fixed,,task,major,rohit_tandon,2017-07-11T07:51:06Z,07:50:24Z,avneesh-singh
+Obi 4.0 alpha,180,Installer: give a choice for application menu and desktop shortcuts,Application,closed,wontfix,,enhancement,minor,avneesh-singh,2017-04-28T06:08:51Z,05:41:24Z,julien-quint
+Obi 4.0 alpha,670,Ocasional Crash in VS when we do merge all sections.,Application,closed,fixed,,defect,minor,avneesh-singh,2017-04-28T06:04:09Z,07:06:50Z,rachana-singh
+Obi 4.0 alpha,345,pipeline jobs fail if path contain non western characters,Application,closed,wontfix,,defect,major,avneesh-singh,2017-04-28T06:02:52Z,06:48:59Z,avneesh-singh
+Obi 4.0 alpha,984,Incorporate the German translations in Obi,Application,closed,fixed,,task,major,rohit_tandon,2017-04-26T14:03:53Z,14:03:20Z,avneesh-singh
+Obi 4.0 alpha,979,"The state of ""Preserve zoom in"" check box should be saved on closing zoom panel",Application,closed,fixed,,enhancement,minor,rohit_tandon,2017-04-26T14:01:14Z,12:47:23Z,avneesh-singh
+Obi 4.0 alpha,981,Update Chinese culture codes for .net 4,Application,closed,fixed,,task,major,rohit_tandon,2017-04-26T14:00:33Z,13:32:47Z,rohit_tandon
+Obi 4.0 alpha,982,User should not need to select specific language-country combination for changing the language of UI,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-04-26T13:59:38Z,13:36:33Z,rachana-singh
+Obi 4.0 alpha,980,Add predefined keyboard shortcuts profile for Vision Australia,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-04-26T13:58:14Z,12:48:28Z,avneesh-singh
+Obi 4.0 alpha,978,"In DAISY 2.02 export, Add padding if time in audioclips has less than 3 decimal places",Application,closed,fixed,,enhancement,major,avneesh-singh,2017-04-26T13:57:19Z,12:46:14Z,avneesh-singh
+Obi 4.0 alpha,977,Add option to merge 1st two phrases after recording with phrase detection,Application,closed,fixed,,enhancement,major,avneesh-singh,2017-04-26T13:55:47Z,12:44:04Z,avneesh-singh
+Obi 4.0 alpha,976,Add option to import old NCC files with windows 1252 encoding,Application,closed,fixed,,enhancement,major,avneesh-singh,2017-04-26T13:54:51Z,12:41:31Z,avneesh-singh
+Obi 4.0 alpha,974,Add option to auto play the recorded phrase when recording stops,Application,closed,fixed,,enhancement,major,avneesh-singh,2017-04-26T13:53:32Z,12:34:42Z,avneesh-singh
+Obi 4.0 alpha,975,"On high resolution screens, zoom resets when recording starts.",Application,closed,fixed,,defect,major,rohit_tandon,2017-04-26T13:52:13Z,12:38:25Z,avneesh-singh
+Obi 4.0 alpha,973,List box in collect special phrases should expand when dialog box is expanded,Application,closed,fixed,,enhancement,minor,rachana-singh,2017-04-26T13:51:26Z,12:27:48Z,avneesh-singh
+Obi 4.0 alpha,954,The waveform in zoom waveform panel scrolls when undo command is executed,Application,closed,fixed,,defect,major,rohit_tandon,2017-04-26T13:49:44Z,10:50:12Z,avneesh-singh
+Obi 4.0 alpha,983,Add new feature to create pages automatically.,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-04-26T13:48:51Z,13:47:39Z,avneesh-singh
+Obi 4.0,1004,XML files created for profiles in .NET 4/VS 2010 cannot be loaded in Windows XP and Windows 7 SP1,Application,closed,fixed,,defect,major,rohit_tandon,2017-08-31T15:43:36Z,15:42:00Z,avneesh-singh
+Obi 4.0,1000,Improved error messages for input and output audio drivers in Audio Preferences.,Application,closed,fixed,,task,major,rohit_tandon,2017-08-29T06:05:13Z,05:57:23Z,avneesh-singh
+Obi 4.0,999,Add shortcut Ctrl+F12 for project properties in VA-Shortcuts profile.,Application,closed,fixed,,task,major,rohit_tandon,2017-08-29T06:04:22Z,05:54:51Z,avneesh-singh
+Obi 4.0,1002,Incorporate localization update for French.,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-08-29T06:04:04Z,06:01:15Z,avneesh-singh
+Obi 4.0,1001,Incorporate localization update for German.,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-08-29T06:03:34Z,06:00:03Z,avneesh-singh
+Obi 4.0,1003,Incorporate localization update for Portuguese.,Application,closed,fixed,,enhancement,major,rohit_tandon,2017-08-29T06:03:00Z,06:02:37Z,avneesh-singh
+Obi 3.9.1,972,Names of export directories should be in English even if Obi is switched to non-english language,Application,closed,fixed,,defect,minor,rohit_tandon,2016-12-13T12:49:50Z,12:48:35Z,rachana-singh
+Obi 3.9.1,971,Exception thrown when section properties is opened for last section,Application,closed,fixed,,defect,major,rohit_tandon,2016-12-13T09:19:17Z,09:18:41Z,rachana-singh
+Obi 3.9.1,970,"If the background color of live recording waveform panel was changed, white patches were seen when a part of panel was selected and then deselected.",Application,closed,fixed,,defect,major,rohit_tandon,2016-12-13T09:15:47Z,09:15:18Z,rachana-singh
+Obi 3.9.1,969,Incorporate Portuguese language update,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-12-12T06:14:57Z,06:14:38Z,avneesh-singh
+Obi 3.9.1,968,Incorporate French translation updates,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-12-12T06:11:33Z,10:14:41Z,avneesh-singh
+Obi 3.9.1,967,Incorporate Spanish translation updates,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-12-08T10:13:23Z,10:12:41Z,avneesh-singh
+Obi 3.9.1,966,Incorporate Finnish translation updates,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-12-08T10:08:17Z,10:07:17Z,avneesh-singh
+Obi 3.9.1,965,"In section properties dialog, show the list of page numbers in a section",Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-12-08T10:05:24Z,10:03:38Z,avneesh-singh
+Obi 3.9 beta 2,951,"Add new profile, VA-Editing",Application,closed,fixed,,enhancement,major,rohit_tandon,2016-09-11T11:50:25Z,11:49:43Z,avneesh-singh
+Obi 3.9 beta 2,950,Save as dialog should not allow editing of .obi extension of project file.,Application,closed,fixed,,defect,minor,rohit_tandon,2016-09-10T04:43:46Z,04:43:15Z,rachana-singh
+Obi 3.9 beta 2,938,Add audio preference to Select the last phrase played,Application,closed,fixed,,enhancement,major,avneesh-singh,2016-09-07T09:38:58Z,07:26:53Z,avneesh-singh
+Obi 3.9 beta 2,948,Add cancel button also to new project dialog,Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-09-07T09:37:43Z,08:44:57Z,rachana-singh
+Obi 3.9 beta 2,939,Active audio profile should be displayed on UI,Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-09-07T09:36:45Z,07:30:19Z,avneesh-singh
+Obi 3.9 beta 2,931,Save the width of TOC view in settings,Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-09-07T09:36:14Z,06:48:07Z,avneesh-singh
+Obi 3.9 beta 2,947,Some inconsistency in behaviour of metadata view while undo,Application,closed,fixed,,defect,minor,rohit_tandon,2016-09-07T09:35:22Z,08:43:02Z,rachana-singh
+Obi 3.9 beta 2,944,Setting for play on navigate was not loaded from profiles,Application,closed,fixed,,defect,minor,rohit_tandon,2016-09-07T09:34:18Z,07:51:13Z,rohit_tandon
+Obi 3.9 beta 2,941,Size of preferences dialog should be stored in settings,Application,closed,fixed,,defect,minor,rohit_tandon,2016-09-07T09:33:06Z,07:42:25Z,avneesh-singh
+Obi 3.9 beta 2,943,Add new profile VA-Editing,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-09-07T09:32:20Z,07:49:31Z,avneesh-singh
+Obi 3.9 beta 2,937,Improve visibility of small page phrases,Application,closed,fixed,,enhancement,major,avneesh-singh,2016-09-07T09:30:59Z,07:24:13Z,avneesh-singh
+Obi 3.9 beta 2,936,Add shortcut to switch play on navigate,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-09-07T09:30:29Z,07:22:24Z,avneesh-singh
+Obi 3.9 beta 2,935,Ad audio preference for showing selection cursor time in transport bar in stop state,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-09-07T09:29:32Z,07:20:33Z,avneesh-singh
+Obi 3.9 beta 2,949,"On changing the language, the font should change to default font",Application,closed,fixed,,defect,major,rohit_tandon,2016-09-07T09:28:07Z,08:47:05Z,rachana-singh
+Obi 3.9 beta 2,946,"Ocasional crash from recording waveform, when recording is stopped",Application,closed,fixed,,defect,major,rohit_tandon,2016-09-07T09:27:36Z,08:09:02Z,rachana-singh
+Obi 3.9 beta 2,945,"In some regional settings, Smil dur attribute in export had comma instead of decimal dots",Application,closed,fixed,,defect,major,avneesh-singh,2016-09-07T09:26:57Z,07:59:12Z,avneesh-singh
+Obi 3.9 beta 2,940,"After record in VA-overwrite profile, the last phrase of section is selected even if the last phrase is empty page",Application,closed,fixed,,defect,major,avneesh-singh,2016-09-07T09:25:21Z,07:40:35Z,avneesh-singh
+Obi 3.9 beta 2,942,"If peak meter and TOC view are hidden, zoom panel throws  exception while navigating phrases.",Application,closed,fixed,,defect,critical,rohit_tandon,2016-09-07T07:53:51Z,07:47:51Z,avneesh-singh
+Obi 3.9 beta,934,"When preferences profile is deleted, the recording toolbar profile combobox is not assigned to default profile",Application,closed,fixed,,defect,minor,rohit_tandon,2016-07-13T11:33:03Z,09:06:20Z,avneesh-singh
+Obi 3.9 beta,933,"In zoom panel, use the same shortcuts for next-phrase and prev-phrase, as are there in content view",Application,closed,fixed,,task,minor,rohit_tandon,2016-07-12T07:48:17Z,07:47:44Z,avneesh-singh
+Obi 3.9 beta,932,Move the log file to users settings directory from program files,Application,closed,fixed,,defect,major,avneesh-singh,2016-07-12T06:59:47Z,06:58:21Z,avneesh-singh
+Obi 3.9 beta,930,Refactor phrase detection code to align with the missed notification fixe applied in recorder backend,Application,closed,fixed,,task,major,avneesh-singh,2016-07-09T05:55:16Z,05:54:25Z,avneesh-singh
+Obi 3.9 beta,925,Some rare glitches observed in recorded audio,Application,closed,fixed,,defect,major,daniel-weck,2016-07-09T05:49:23Z,12:17:50Z,avneesh-singh
+Obi 3.9 beta,929,"On hard reset, font combo box becomes NULL",Application,closed,fixed,,defect,minor,rohit_tandon,2016-06-14T06:48:21Z,06:06:02Z,rachana-singh
+Obi 3.9 beta,928,"If focus is moved to another phrase while recording, the Color of recording phrase also moves to newly selected phrase",Application,closed,fixed,,defect,major,rohit_tandon,2016-06-14T06:47:30Z,06:04:06Z,rachana-singh
+Obi 3.9 beta,927,Crash from zoom waveform panel if it is invoked on empty page,Application,closed,fixed,,defect,major,rohit_tandon,2016-06-14T06:46:45Z,05:59:26Z,rachana-singh
+Obi 3.9 beta,926,Maintain efficiency of UI even if the resolution of screen is high,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-06-14T05:55:26Z,05:54:35Z,avneesh-singh
+Obi 3.9 alpha,924,"If preview before recording is stopped before recording starts, then recording from record button is not possible.",Application,closed,fixed,,defect,major,avneesh-singh,2016-04-28T11:43:59Z,11:40:14Z,rachana-singh
+Obi 3.9 alpha,919,The value of Audio Zoom should also be saved in settings,Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-04-25T09:08:08Z,06:43:36Z,avneesh-singh
+Obi 3.9 alpha,918,While DAISY 2.02 import the creator metadata should be assigned dummy name if it is empty,Application,closed,fixed,,defect,minor,avneesh-singh,2016-04-25T09:07:33Z,06:42:22Z,avneesh-singh
+Obi 3.9 alpha,916,Some metadata values are required at the top of exported XHTML file,Application,closed,fixed,,enhancement,major,avneesh-singh,2016-04-25T09:06:52Z,06:32:41Z,avneesh-singh
+Obi 3.9 alpha,915,"Option to merge the first phrase that is created by live phrase detection, with the next phrase",Application,closed,fixed,,enhancement,major,avneesh-singh,2016-04-25T09:06:24Z,06:28:47Z,avneesh-singh
+Obi 3.9 alpha,914,Live phrase detection should also work on page roles,Application,closed,fixed,,enhancement,major,avneesh-singh,2016-04-25T09:05:55Z,06:25:14Z,avneesh-singh
+Obi 3.9 alpha,923,the new check box for disabling creating of headings/pages fail to work in some cases,Application,closed,fixed,,defect,major,avneesh-singh,2016-04-25T09:05:28Z,06:55:10Z,avneesh-singh
+Obi 3.9 alpha,922,Profile is not removed from recording toolbar preferences even after it is deleted from the profiles list in advance settings,Application,closed,fixed,,defect,major,rohit_tandon,2016-04-25T09:04:53Z,06:52:59Z,rachana-singh
+Obi 3.9 alpha,921,Implement clean up roll back work flow,Application,closed,fixed,,enhancement,critical,avneesh-singh,2016-04-25T09:04:11Z,06:47:56Z,avneesh-singh
+Obi 3.9 alpha,920,Implement cleanup roll back in SDK,Application,closed,fixed,,enhancement,critical,daniel-weck,2016-04-25T09:03:43Z,06:46:54Z,avneesh-singh
+Obi 3.9 alpha,917,Smil timing spoiled by some system languages,Application,closed,fixed,,defect,critical,avneesh-singh,2016-04-25T09:03:07Z,06:38:01Z,avneesh-singh
+Obi 3.9 alpha,913,"Changing the path/name of XHTML export, does not export",Application,closed,fixed,,defect,minor,avneesh-singh,2016-03-30T06:21:27Z,07:22:57Z,rachana-singh
+Obi 3.9,964,"If section rename is cancelled after warning, the old name of section does not come back immediately",Application,closed,fixed,,defect,minor,rohit_tandon,2016-10-26T18:00:11Z,17:59:37Z,rachana-singh
+Obi 3.9,963,Section manipulation warnings disturb in import audio files functionality,Application,closed,fixed,,defect,major,rohit_tandon,2016-10-26T17:54:50Z,17:54:25Z,rachana-singh
+Obi 3.9,962,Sometimes audio cursor could not be seen in zoom panel while loading phrases along with playback,Application,closed,fixed,,defect,major,rohit_tandon,2016-10-26T17:45:53Z,17:45:23Z,rachana-singh
+Obi 3.9,961,TransportBar and recording toolbar switch profile should switch both audio and color preferences.,Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-10-25T06:54:32Z,06:49:43Z,avneesh-singh
+Obi 3.9,960,Profile status in title is not visible if the project name is long,Application,closed,fixed,,defect,minor,rohit_tandon,2016-10-25T06:53:49Z,06:42:15Z,avneesh-singh
+Obi 3.9,959,Improve auto scroll of zoom waveform,Application,closed,fixed,,defect,minor,rohit_tandon,2016-10-25T06:52:22Z,06:40:15Z,rachana-singh
+Obi 3.9,681,Ocasional message box when recording is started after selecting section in TOC view,Application,closed,wontfix,,defect,minor,avneesh-singh,2016-10-25T06:16:37Z,07:59:30Z,rohit_tandon
+Obi 3.9,953,waveform channel colors should be made configurable from color preferences.,Application,closed,fixed,,enhancement,minor,rohit_tandon,2016-10-25T06:12:08Z,10:47:35Z,avneesh-singh
+Obi 3.9,958,"If a heading contains the letters ‘aud’, this is truncated in audio file name by append section names option of DAISY export",Application,closed,fixed,,defect,minor,avneesh-singh,2016-10-25T05:51:10Z,07:56:51Z,avneesh-singh
+Obi 3.9,957,Add feature to preserve the audio scale across zoom waveform sessions,Application,closed,fixed,,enhancement,major,rohit_tandon,2016-10-25T05:49:49Z,11:00:41Z,avneesh-singh
+Obi 3.9,956,Add option to show information for advance users in project properties and phrase properties dialog,Application,closed,fixed,,enhancement,major,rachana-singh,2016-10-25T05:49:12Z,10:57:37Z,avneesh-singh
+Obi 3.9,955,"Add option to give warning on section cut, delete and rename",Application,closed,fixed,,enhancement,major,rohit_tandon,2016-10-25T05:48:42Z,10:52:47Z,avneesh-singh
+Obi 3.9,952,Add option to start recording from the first empty phrase of the section,Application,closed,fixed,,enhancement,major,avneesh-singh,2016-10-25T05:48:08Z,10:45:21Z,avneesh-singh
+Obi 3.8 beta,898,"- Increment & decrement levels of multiple sections could not be undone with single undo command, in the multiple-sections operations dialog",Application,closed,fixed,,defect,major,avneesh-singh,2015-10-31T11:40:14Z,11:39:48Z,avneesh-singh
+Obi 3.8 beta,896,"If preview upto operation is paused before completion, the next play section operation misbehaves",Application,closed,fixed,,defect,major,avneesh-singh,2015-10-30T11:41:07Z,11:40:15Z,rachana-singh
+Obi 3.8 beta,895,"When play on navigate is active, preview before recording starts with delay.",Application,closed,fixed,,defect,major,avneesh-singh,2015-10-30T11:35:03Z,11:34:40Z,rohit_tandon
+Obi 3.8 beta,309,Option for following playback cursor,Application,closed,fixed,,defect,major,avneesh-singh,2015-10-30T09:25:26Z,15:23:46Z,julien-quint
+Obi 3.8 beta,884,Add Section Time Position in Section Properties and Current cursor position w.r.t. the project in Phrase Properties,Application,closed,fixed,,enhancement,minor,rachana-singh,2015-10-28T11:00:30Z,09:48:05Z,avneesh-singh
+Obi 3.8 beta,877,Enable adding empty phrases and pages from the TOC view,Application,closed,fixed,,enhancement,minor,rohit_tandon,2015-10-28T10:59:39Z,08:45:54Z,avneesh-singh
+Obi 3.8 beta,872,Add option to disable mouse wheel scroll in Content View,Application,closed,fixed,,enhancement,minor,rohit_tandon,2015-10-28T10:59:03Z,08:37:07Z,avneesh-singh
+Obi 3.8 beta,893,"When zoom selection is used in zoom panel, audio cursor position is misleading sometimes",Application,closed,fixed,,defect,minor,rohit_tandon,2015-10-28T10:58:16Z,17:17:29Z,avneesh-singh
+Obi 3.8 beta,882,Remove special characters from the name of the file for audio export,Application,closed,fixed,,defect,minor,avneesh-singh,2015-10-28T10:57:01Z,09:44:36Z,avneesh-singh
+Obi 3.8 beta,879,Add filter for carriage return in DTBook import,Application,closed,fixed,,defect,minor,avneesh-singh,2015-10-28T10:56:16Z,08:49:08Z,avneesh-singh
+Obi 3.8 beta,889,Implement Xhtml structure export,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-10-28T10:54:54Z,17:09:48Z,avneesh-singh
+Obi 3.8 beta,886,Ability to configure play button for play section,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-10-28T10:52:25Z,09:51:32Z,avneesh-singh
+Obi 3.8 beta,885,"Wile preview before recording, phrase should blink",Application,closed,fixed,,enhancement,major,rohit_tandon,2015-10-28T10:51:16Z,09:50:13Z,avneesh-singh
+Obi 3.8 beta,878,"Enable record from playback, whenever overwrite recording is enabled",Application,closed,fixed,,enhancement,major,avneesh-singh,2015-10-28T10:50:25Z,08:47:20Z,avneesh-singh
+Obi 3.8 beta,871,Preview before recording should preview the previous phrase if the cursor is very close to the beginning of the current phrase,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-10-28T10:49:24Z,08:35:32Z,avneesh-singh
+Obi 3.8 beta,890,Copy paste in zoom panel resulted in reset of audio zoom,Application,closed,fixed,,defect,major,rohit_tandon,2015-10-28T10:48:15Z,17:11:07Z,avneesh-singh
+Obi 3.8 beta,894,New shortcuts for placing cursor at beginning of phrase and end of phrase,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-10-28T10:47:14Z,10:41:49Z,avneesh-singh
+Obi 3.8 beta,892,Duplicate profiles can be imported,Application,closed,fixed,,defect,minor,rohit_tandon,2015-09-23T05:39:37Z,17:14:11Z,rachana-singh
+Obi 3.8 beta,888,Add feature to create empty pages between non-consecutive pages,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-09-23T05:38:50Z,09:54:19Z,avneesh-singh
+Obi 3.8 beta,887,Switch audio profiles on the fly,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-09-23T05:38:19Z,09:53:14Z,avneesh-singh
+Obi 3.8 beta,876,Map space bar behaviour to the play button behaviour,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-09-23T05:37:42Z,08:44:35Z,avneesh-singh
+Obi 3.8 beta,874,Enable audio processing in Multiple phrases,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-09-23T05:37:01Z,08:41:30Z,avneesh-singh
+Obi 3.8 beta,873,"Add option to record to the file in the local drive, which is copied to the project directory when recording is stopped",Application,closed,fixed,,enhancement,major,avneesh-singh,2015-09-23T05:36:33Z,08:40:15Z,avneesh-singh
+Obi 3.8 beta,891,Sometimes Obi windows stealed the focus from the recording toolbar,Application,closed,fixed,,defect,major,rohit_tandon,2015-09-23T05:35:55Z,17:12:17Z,avneesh-singh
+Obi 3.8 beta,883,split recording could not start when the pause position was at zero seconds.,Application,closed,fixed,,defect,major,avneesh-singh,2015-09-23T05:35:27Z,09:46:11Z,avneesh-singh
+Obi 3.8 beta,881,"When ensure single cursore is enabled, blue cursor does not disappear on starting playback",Application,closed,fixed,,defect,major,avneesh-singh,2015-09-23T05:34:46Z,09:43:08Z,avneesh-singh
+Obi 3.8 beta,880,Copy paste from one instance of Obi to another throws exception.,Application,closed,fixed,,defect,major,avneesh-singh,2015-09-23T05:33:35Z,08:50:10Z,avneesh-singh
+Obi 3.8 beta,875,Play section does not start from the cursor position,Application,closed,fixed,,defect,major,avneesh-singh,2015-09-23T05:33:01Z,08:43:19Z,avneesh-singh
+Obi 3.8 beta,870,Conflict between the system copy paste and Obi copy paste,Application,closed,fixed,,defect,major,avneesh-singh,2015-09-23T05:32:29Z,08:33:44Z,avneesh-singh
+Obi 3.8,912,Add profiles provided by Vision Australia in Default profiles,Application,closed,fixed,,task,major,rohit_tandon,2015-12-09T07:31:40Z,07:31:07Z,avneesh-singh
+Obi 3.8,868,Elapse back does not move to the previous page when playback is on,Application,closed,fixed,,defect,major,avneesh-singh,2015-12-05T07:08:02Z,07:46:14Z,rohit_tandon
+Obi 3.8,911,Selection change behaviour of playback and recording is changed after preview before recording command,Application,closed,fixed,,defect,major,avneesh-singh,2015-12-05T06:06:39Z,06:06:08Z,rachana-singh
+Obi 3.8,910,Sometimes the flickering red color of preview before recording is also visible after the recording is finished,Application,closed,fixed,,defect,major,avneesh-singh,2015-12-05T06:03:20Z,06:02:47Z,rachana-singh
+Obi 3.8,900,Preview before recording could not start when the pause position is at zero seconds.,Application,closed,fixed,,defect,major,avneesh-singh,2015-12-05T05:50:55Z,08:08:18Z,rohit_tandon
+Obi 3.8,897,Current preferences text box does not indicate that color preferences are loaded,Application,closed,fixed,,defect,minor,rohit_tandon,2015-12-03T06:07:03Z,11:43:45Z,rohit_tandon
+Obi 3.8,908,Cursor should be more frequently visible in stages of preview recording undo,Application,closed,fixed,,task,major,avneesh-singh,2015-12-03T06:03:23Z,06:02:48Z,avneesh-singh
+Obi 3.8,907,Strip cursor drag and drop sometimes moves wrong strip cursor,Application,closed,fixed,,defect,major,rohit_tandon,2015-12-03T05:57:44Z,05:56:59Z,avneesh-singh
+Obi 3.8,906,Implement efficient cleanup for network based deployment,Application,closed,fixed,,enhancement,critical,daniel-weck,2015-12-02T14:14:14Z,14:13:21Z,avneesh-singh
+Obi 3.8,905,Add project preferences option to disable the collapsing of TOC view,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-12-02T14:09:16Z,14:08:26Z,avneesh-singh
+Obi 3.8,904,Add project preference option to open Obi in maximized state,Application,closed,fixed,,enhancement,minor,rohit_tandon,2015-12-02T14:04:52Z,14:04:01Z,avneesh-singh
+Obi 3.8,903,"If there are consecutive pages, DAISY 2.02 export have wrong mapping of IDs.",Application,closed,fixed,,defect,critical,avneesh-singh,2015-12-02T14:01:26Z,14:00:54Z,avneesh-singh
+Obi 3.8,902,Add new option to prevent next page and next section command from creating new page or heading while recording,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-12-02T13:53:00Z,13:52:02Z,avneesh-singh
+Obi 3.8,901,- Obi replaced the default profiles if the profiles with same name were imported,Application,closed,fixed,,defect,critical,rohit_tandon,2015-12-02T13:47:20Z,13:46:39Z,avneesh-singh
+Obi 3.8,899,"On opening multi phrase operation dialog, playback continues.",Application,closed,fixed,,defect,minor,rohit_tandon,2015-12-02T13:40:38Z,07:52:13Z,rachana-singh
+Obi 3.8,790,"Sometimes, a few phrases with label ""Recording.."" is shown after live phrase detection",Application,closed,fixed,,defect,minor,rohit_tandon,2015-12-02T13:38:49Z,05:41:46Z,avneesh-singh
+Obi 3.7 Beta,860,Merge projects command increased the size of the destination project many times,Application,closed,fixed,,defect,critical,avneesh-singh,2015-03-07T11:36:35Z,11:35:13Z,avneesh-singh
+Obi 3.7 Beta,854,Show the phrase index in the tool tip of the phrase in the content view,Application,closed,fixed,,enhancement,minor,avneesh-singh,2015-03-07T11:21:40Z,09:46:09Z,avneesh-singh
+Obi 3.7 Beta,851,Add save file dialog in export audio command,Application,closed,fixed,,enhancement,minor,avneesh-singh,2015-03-07T11:20:54Z,09:34:28Z,avneesh-singh
+Obi 3.7 Beta,849,Show the maximum depth of the sections in the project in the project properties dialog,Application,closed,fixed,,enhancement,minor,rachana-singh,2015-03-07T11:20:26Z,09:28:43Z,avneesh-singh
+Obi 3.7 Beta,846,Some enhancements for Recording toolbar,Application,closed,fixed,,enhancement,minor,rohit_tandon,2015-03-07T11:19:45Z,09:08:43Z,avneesh-singh
+Obi 3.7 Beta,842,Update the Export UI to support multiple kind of export simultaneously,Application,closed,duplicate,,enhancement,minor,rohit_tandon,2015-03-07T11:18:41Z,05:30:40Z,avneesh-singh
+Obi 3.7 Beta,850,"Hiding TOC, displaying it again and then selecting next section in the content view forces unwantedly the metadata view to appear",Application,closed,fixed,,defect,minor,rohit_tandon,2015-03-07T11:17:33Z,09:30:30Z,avneesh-singh
+Obi 3.7 Beta,847,Record over subsequent audio should not transfer the properties of current phrase to the new phrase,Application,closed,fixed,,task,major,avneesh-singh,2015-03-07T11:16:59Z,09:17:21Z,avneesh-singh
+Obi 3.7 Beta,856,Choose export standard dialog should have checkboxes to allow export in multiple formats.,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-03-07T11:16:33Z,06:27:14Z,avneesh-singh
+Obi 3.7 Beta,853,The TOC view highlight color for the section shown in the content view should be added to the color preferences,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-03-07T11:15:59Z,09:43:43Z,avneesh-singh
+Obi 3.7 Beta,852,TOC view should auto scroll when the section shown in content view is not visible in the TOC view,Application,closed,fixed,,enhancement,major,rohit_tandon,2015-03-07T11:14:35Z,09:38:42Z,avneesh-singh
+Obi 3.7 Beta,845,"On using option of preserve pages while recording on subsequent audio, the audio of the preserved pages should be removed",Application,closed,fixed,,enhancement,major,avneesh-singh,2015-03-07T11:13:55Z,09:00:16Z,avneesh-singh
+Obi 3.7 Beta,844,"Add ""elapse back"" and ""go to end of section"" buttons in the recording toolbar",Application,closed,fixed,,enhancement,major,rohit_tandon,2015-03-07T11:13:15Z,08:54:45Z,avneesh-singh
+Obi 3.7 Beta,843,"Feature to save the preferences in an user defined file, and load it whenever required",Application,closed,fixed,,enhancement,major,avneesh-singh,2015-03-07T11:12:31Z,05:46:07Z,avneesh-singh
+Obi 3.7 Beta,841,Extend the configuration file based export to export in multiple formats with single command,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-03-07T11:11:50Z,05:25:28Z,avneesh-singh
+Obi 3.7 Beta,859,EPUB3 Media Overlays import was not able to handle the pagebreaks placed between the section element and the corresponding heading element,Application,closed,fixed,,defect,major,avneesh-singh,2015-03-07T11:11:06Z,07:38:06Z,rohit_tandon
+Obi 3.7 Beta,857,Improve stability of multiple sections operations dialog,Application,closed,fixed,,defect,major,rohit_tandon,2015-03-07T11:10:35Z,07:41:01Z,rachana-singh
+Obi 3.7 Beta,855,M4A file format fails in audio file import,Application,closed,fixed,,defect,major,avneesh-singh,2015-03-07T11:09:57Z,09:52:37Z,rohit_tandon
+Obi 3.7 Beta,848,"Play section option should play only the selected section, when selection is in content view",Application,closed,fixed,,defect,major,avneesh-singh,2015-03-07T11:09:23Z,09:24:27Z,avneesh-singh
+Obi 3.7 Beta,840,Unable to change the bitrate of MP4 encoding during export,Application,closed,fixed,,defect,major,avneesh-singh,2015-03-07T11:08:48Z,05:21:31Z,rohit_tandon
+Obi 3.7 Beta,839,Project failed to load in a rare case in which a metadata value was null,Application,closed,fixed,,defect,major,avneesh-singh,2015-03-07T11:07:50Z,05:18:28Z,avneesh-singh
+Obi 3.7 Beta,838,"In some of full text full audio EPUB 3 books imported, all the audio of the book collects in the first section",Application,closed,fixed,,defect,major,avneesh-singh,2015-03-07T11:05:41Z,08:19:26Z,avneesh-singh
+Obi 3.7 Beta,858,Rapid copy paste in the zoom waveform panel resulted in crash,Application,closed,fixed,,defect,critical,rohit_tandon,2015-03-07T11:04:47Z,06:29:19Z,rachana-singh
+Obi 3.7,869,"exception thrown in Zoom Panel, when copy paste commands are executed on the last phrase of the section, and the next section is empty",Application,closed,fixed,,defect,major,avneesh-singh,2015-04-11T06:16:49Z,06:16:14Z,rachana-singh
+Obi 3.7,867,Import Audio Files: if audio files are added to listbox from different directories then the sorting does not give the intended results.,Application,closed,fixed,,defect,major,rohit_tandon,2015-04-07T08:06:46Z,08:06:06Z,avneesh-singh
+Obi 3.7,866,Monitor continuously related enhancements to recording toolbar,Application,closed,fixed,,enhancement,major,avneesh-singh,2015-04-07T07:59:42Z,07:58:46Z,avneesh-singh
+Obi 3.7,865,Merge projects: if projects from different parent directory are added to listbox then sorting does not give desired results,Application,closed,fixed,,defect,minor,rohit_tandon,2015-04-07T07:54:36Z,07:53:45Z,rohit_tandon
+Obi 3.7,864,Some colors were not loaded from the preferences profiles,Application,closed,fixed,,defect,minor,rohit_tandon,2015-04-07T07:50:42Z,07:48:42Z,rohit_tandon
+Obi 3.7,863,Recording toolbar could not be closed when transportbar is disabled,Application,closed,fixed,,defect,minor,rohit_tandon,2015-04-07T07:45:21Z,07:44:15Z,rachana-singh
+Obi 3.7,862,"If monitor continuously is checked, and recording is stopped, monitor Continuously also stops",Application,closed,fixed,,defect,major,avneesh-singh,2015-04-07T07:35:01Z,07:34:04Z,avneesh-singh
+Obi 3.6,837,"While playing, elapse back and step forward loop on the selected phrase once, before moveing to the previous or next phrase",Application,closed,fixed,,defect,major,avneesh-singh,2014-12-14T10:03:02Z,10:01:49Z,avneesh-singh
+Obi 3.6,836,Elapse back is not able to move to the previous phrase when  play on navigate is active,Application,closed,fixed,,defect,major,avneesh-singh,2014-12-14T09:56:40Z,09:55:47Z,avneesh-singh
+Obi 3.6,835,"If an audio file is added twice to the import audio files list, the ascending & descending arrangement commands makes multiple entries of the file name in the list box.",Application,closed,fixed,,defect,major,rohit_tandon,2014-12-13T10:08:38Z,09:57:29Z,avneesh-singh
+Obi 3.6,834,Enable integration of Obi in the production management systems of the members by enabling interaction between the both through a configuration file,Application,closed,fixed,,enhancement,critical,avneesh-singh,2014-12-10T18:16:31Z,18:15:51Z,avneesh-singh
+Obi 3.6,833,Reduce the project load time by creating small number of audio file with large size while clean-up.,Application,closed,fixed,,defect,critical,daniel-weck,2014-12-10T18:06:45Z,18:05:46Z,avneesh-singh
+Obi 3.6,832,Audio files in the data directory should be created in a serial numeric order,Application,closed,fixed,,enhancement,minor,daniel-weck,2014-12-10T17:59:52Z,17:59:20Z,avneesh-singh
+Obi 3.6,831,Enhance the multiple sections merge dialog for applying increase/decrease level operations to the multiple sections,Application,closed,fixed,,enhancement,major,rohit_tandon,2014-12-10T17:57:18Z,17:56:38Z,avneesh-singh
+Obi 3.6,830,Add an option to preserve page phrases when record over subsequent audio is used,Application,closed,fixed,,enhancement,minor,avneesh-singh,2014-12-10T17:53:11Z,17:52:37Z,avneesh-singh
+Obi 3.6,829,"Export should provide option to export to mp4, 3GPP and AMR also",Application,closed,fixed,,enhancement,major,avneesh-singh,2014-12-10T17:47:36Z,17:46:37Z,avneesh-singh
+Obi 3.5 beta,818,Play section is not able to start playback when empty phrase is selected,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-04T11:31:23Z,11:30:51Z,rachana-singh
+Obi 3.5 beta,539,Make Obi XUK identical to Tobi XUK,Application,closed,wontfix,2.0,enhancement,trivial,avneesh-singh,2014-08-02T10:22:04Z,09:56:25Z,daniel-weck
+Obi 3.5 beta,816,"If transportbar's next phrase button is used on empty phrase, 2 phrases are skipped instead of 1",Application,closed,fixed,,defect,major,avneesh-singh,2014-08-02T10:19:40Z,07:31:53Z,rachana-singh
+Obi 3.5 beta,778,Phrases associated to an anchor are disassociated in some section manipulation operations that require reconstruction of sections,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-02T10:19:06Z,13:46:12Z,rachana-singh
+Obi 3.5 beta,817,Phrase detection should not start on section containing only empty phrases,Application,closed,fixed,,defect,minor,avneesh-singh,2014-08-02T07:33:56Z,07:33:37Z,rachana-singh
+Obi 3.5 beta,815,Generate speech for all empty pages cannot be canceled,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-02T07:30:14Z,07:29:32Z,rachana-singh
+Obi 3.5 beta,813,Import structure from csv file and tab delimited text file,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-07-30T07:33:23Z,07:29:14Z,avneesh-singh
+Obi 3.5 beta,814,"In DAISY 2.02 import, empty pages move to beginning of each section and leave their original place",Application,closed,fixed,,defect,major,avneesh-singh,2014-07-30T07:32:31Z,07:31:41Z,prashant Verma
+Obi 3.5 beta,810,"In zoom panel, expanding and contracting of audio selection with keyboard  does not work at the right edge of the selection",Application,closed,fixed,,defect,major,rohit_tandon,2014-07-30T06:50:48Z,06:44:22Z,avneesh-singh
+Obi 3.5 beta,811,Horizontal scroll bar improvements for zoom panel,Application,closed,fixed,,defect,major,rohit_tandon,2014-07-30T06:50:19Z,06:46:24Z,avneesh-singh
+Obi 3.5 beta,809,allow Empty section color to be changed from color preferences,Application,closed,fixed,,enhancement,major,rohit_tandon,2014-07-30T06:49:49Z,06:42:37Z,avneesh-singh
+Obi 3.5 beta,812,Audio cursor position was not reset in zoom panel when next phrase command was given during playback,Application,closed,fixed,,defect,minor,rohit_tandon,2014-07-30T06:49:00Z,06:47:46Z,rachana-singh
+Obi 3.5 beta,808,Add basic support for audio processing,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-07-30T04:31:38Z,04:30:15Z,avneesh-singh
+Obi 3.5 beta,807,"In EPUB 3 export, add option of creating dummy text in Content Document",Application,closed,fixed,,enhancement,critical,avneesh-singh,2014-07-30T04:26:44Z,04:26:09Z,avneesh-singh
+Obi 3.5 beta,805,Import EPUB 3 publications,Application,closed,fixed,,enhancement,critical,avneesh-singh,2014-07-30T04:20:10Z,18:44:54Z,avneesh-singh
+Obi 3.5 alpha2,806,"While DAISY book or structure import, if new line characters are present in the section names, they are also imported into the Obi's section labels",Application,closed,fixed,,defect,major,avneesh-singh,2014-05-20T18:50:51Z,18:50:20Z,rohit_tandon
+Obi 3.5 alpha2,798,Start recording directly is always enabled but on clicking it during monitoring nothing happens,Application,closed,fixed,,defect,minor,rohit_tandon,2014-05-19T07:26:14Z,11:26:48Z,rachana-singh
+Obi 3.5 alpha2,804,Export as EPUB 3 audio book,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-05-19T05:00:34Z,04:57:02Z,avneesh-singh
+Obi 3.5 alpha2,797,"Start monitor continuously from recording options button, then click select nothing from Edit menu, then there is no option to stop monitoring",Application,closed,fixed,,defect,minor,rohit_tandon,2014-05-19T04:55:33Z,11:24:57Z,rachana-singh
+Obi 3.5 alpha,803,Step forward mis-behaves on phrase boundaries when it is used while playing multiple phrases,Application,closed,fixed,,defect,major,avneesh-singh,2014-04-10T18:33:44Z,18:33:12Z,avneesh-singh
+Obi 3.5 alpha,802,"Audio cursor get stucked when play all is paused and, then play section is started",Application,closed,fixed,,defect,major,avneesh-singh,2014-04-10T15:39:31Z,15:29:13Z,rachana-singh
+Obi 3.5 alpha,799,"Put a marker in between a phrase, do preview before recording, pause it. exception message box is raised.",Application,closed,fixed,,defect,minor,avneesh-singh,2014-04-10T15:38:27Z,11:30:22Z,rachana-singh
+Obi 3.5 alpha,783,Preview before recording should work in conjunction with record over subsequent phrases,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-04-10T15:37:21Z,07:12:10Z,avneesh-singh
+Obi 3.5 alpha,795,Preview before recording works with playback forward and rewind. It should not.,Application,closed,fixed,,defect,major,avneesh-singh,2014-04-10T15:36:24Z,11:05:50Z,rachana-singh
+Obi 3.5 alpha,794,Sometimes playback acts strangely after play section heading operation,Application,closed,fixed,,defect,major,avneesh-singh,2014-04-10T15:35:03Z,11:01:44Z,rachana-singh
+Obi 3.5 alpha,800,Exception thrown while giving play section command when phrase divider is selected,Application,closed,fixed,,defect,critical,avneesh-singh,2014-04-10T15:33:56Z,11:35:33Z,rachana-singh
+Obi 3.5 alpha,793,Implement step forward,Application,closed,fixed,,enhancement,minor,rohit_tandon,2014-04-05T11:20:37Z,11:19:47Z,avneesh-singh
+Obi 3.5 alpha,792,xhtml files having heading or span without ID attribute were not imported,Application,closed,fixed,,defect,major,avneesh-singh,2014-04-05T11:03:08Z,11:02:10Z,avneesh-singh
+Obi 3.5 alpha,780,Zoom panel tool tips need improvements for keyboard shortcut strings,Application,closed,fixed,,defect,minor,rohit_tandon,2014-04-05T07:15:08Z,10:31:29Z,avneesh-singh
+Obi 3.5 alpha,791,Structure import from xhtml file fails if there is no anchor <a> tag inside heading tags,Application,closed,fixed,,defect,critical,avneesh-singh,2014-03-27T12:14:21Z,12:12:47Z,avneesh-singh
+Obi 3.5 alpha,779,DAISY book files created by DAISY 3 export does not have option of removing indentation,Application,closed,fixed,,defect,major,avneesh-singh,2014-03-27T12:05:45Z,16:50:27Z,avneesh-singh
+Obi 3.5 alpha,781,Empty sections should be indicated in TOC view with different background color,Application,closed,fixed,,enhancement,major,rohit_tandon,2014-03-22T05:47:22Z,07:02:36Z,avneesh-singh
+Obi 3.5 alpha,782,"When auto phrase detection is applied after recording, the selection is not at the right phrase",Application,closed,fixed,,defect,major,avneesh-singh,2014-03-22T05:46:03Z,07:09:31Z,avneesh-singh
+Obi 3.5 alpha,789,Pressing stop twice deselects the current selection. Option is required to prevent the same.,Application,closed,fixed,,enhancement,major,rohit_tandon,2014-03-22T05:36:07Z,05:34:01Z,avneesh-singh
+Obi 3.5 alpha,788,Option to enforce single cursor,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-03-22T05:30:52Z,05:30:08Z,avneesh-singh
+Obi 3.5 alpha,787,Preview before recording should be enhanced,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-03-22T05:26:38Z,05:25:49Z,avneesh-singh
+Obi 3.5 alpha,786,Play options button should be added to transport bar,Application,closed,fixed,,enhancement,major,rohit_tandon,2014-03-22T05:22:54Z,05:20:09Z,avneesh-singh
+Obi 3.5 alpha,785,Transport bar buttons should provide navigation independent of the playlist,Application,closed,fixed,,enhancement,major,avneesh-singh,2014-03-22T05:15:14Z,05:13:41Z,avneesh-singh
+Obi 3.5 alpha,784,The recording phrase should be visible more distinctly,Application,closed,fixed,,defect,major,rachana-singh,2014-03-22T05:10:04Z,05:09:29Z,avneesh-singh
+Obi 3.5,828,"When record over subsequent audio is  started while selection is in TOC view, sometimes exception is thrown",Application,closed,fixed,,defect,major,avneesh-singh,2014-08-30T07:36:02Z,07:34:13Z,avneesh-singh
+Obi 3.5,822,There is an anomaly in selection behaviour of merging multiple sections,Application,closed,invalid,,defect,minor,rohit_tandon,2014-08-28T06:38:52Z,07:29:08Z,rohit_tandon
+Obi 3.5,796,"During monitor continuously, sometimes status bar says monitoring audio input phrase 0 of 0",Application,closed,fixed,,defect,minor,avneesh-singh,2014-08-28T06:38:14Z,11:18:20Z,rachana-singh
+Obi 3.5,827,Ocasional exception from go to time dialog,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-28T06:36:19Z,08:00:52Z,rachana-singh
+Obi 3.5,826,Preferences dialog throws exception if TTS is not properly installed,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-28T06:35:48Z,07:58:36Z,avneesh-singh
+Obi 3.5,823,On exporting project to epub (without dummy text) and importing epub in Obi I observed that  all the phrases after page phrase are also converted into page phrases.,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-28T06:35:16Z,07:31:34Z,rohit_tandon
+Obi 3.5,821,Project merge corrupts the project if one project is created and other one is imported,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-28T06:34:46Z,07:25:39Z,rohit_tandon
+Obi 3.5,820,"If the path to the project folder has non-english characters, then MP4 files are not imported",Application,closed,fixed,,defect,major,avneesh-singh,2014-08-28T06:34:12Z,14:05:01Z,rachana-singh
+Obi 3.5,825,Heading role create problems when EPUB 3 is exported without dummy text,Application,closed,fixed,,defect,critical,avneesh-singh,2014-08-28T06:33:19Z,07:55:24Z,rachana-singh
+Obi 3.5,824,"Import EPUB 3 and export to DAISY 2.02, it fails with key not found exception",Application,closed,fixed,,defect,critical,avneesh-singh,2014-08-28T06:32:36Z,07:53:26Z,avneesh-singh
+Obi 3.5,819,Not able to cancel DAISY 2.02 & EPUB 3 export,Application,closed,fixed,,defect,major,avneesh-singh,2014-08-16T14:00:43Z,14:00:14Z,rachana-singh
+Obi 3.0 beta2,759,Synthetic speech is not generated for special pages,Application,closed,fixed,,defect,major,avneesh-singh,2013-11-27T12:42:43Z,12:42:22Z,rachana-singh
+Obi 3.0 beta2,758,Audio preference for mapping Space key to the stop recording command,Application,closed,fixed,,enhancement,minor,avneesh-singh,2013-11-27T06:59:35Z,05:47:10Z,avneesh-singh
+Obi 3.0 beta2,746,Fix content view failed to automatically get checked when Show Waveform in Contentview is checked.,Application,closed,fixed,,defect,minor,rohit_tandon,2013-11-27T06:59:04Z,04:24:38Z,rohit_tandon
+Obi 3.0 beta2,757,options for recording over subsequent phrases in the section,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-11-27T06:58:10Z,05:46:13Z,avneesh-singh
+Obi 3.0 beta2,756,Ability to save metadata for use across projects,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-11-27T06:57:36Z,05:44:32Z,avneesh-singh
+Obi 3.0 beta2,751,Some alignment issues in zoom panel especially on small obi window,Application,closed,fixed,,defect,major,rohit_tandon,2013-11-27T06:57:06Z,05:28:42Z,rachana-singh
+Obi 3.0 beta2,748,Sometimes the phrase divider is not selected on mouse click,Application,closed,invalid,,defect,major,rohit_tandon,2013-11-27T06:46:50Z,04:27:00Z,rohit_tandon
+Obi 3.0 beta2,755,Merge obi projects feature,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-11-27T06:45:18Z,05:37:06Z,avneesh-singh
+Obi 3.0 beta2,754,When generate speech for all pages are done there is no message box,Application,closed,fixed,,defect,minor,rohit_tandon,2013-11-27T06:42:27Z,05:32:22Z,avneesh-singh
+Obi 3.0 beta2,734,Ocasionally audio cursor is stuck while playback on highly magnified waveform in zoom panel.,Application,closed,invalid,,defect,minor,avneesh-singh,2013-11-27T06:41:17Z,08:10:31Z,rachana-singh
+Obi 3.0 beta2,733,"While zoom-in in zoom panel, sometimes the scrolling is not able to bring relevant part of waveform on screen.",Application,closed,fixed,,defect,minor,rohit_tandon,2013-11-27T06:39:47Z,08:08:34Z,rachana-singh
+Obi 3.0 beta2,752,"While fast play in zoom panel, sometimes audio cursor is not in the right place after pressing next/previous phrase",Application,closed,fixed,,defect,major,avneesh-singh,2013-11-27T06:37:56Z,05:30:07Z,rachana-singh
+Obi 3.0 beta2,621,Enable Advance recording in Audio preference.,Application,closed,fixed,,defect,major,avneesh-singh,2013-11-26T06:02:58Z,12:16:43Z,rachana-singh
+Obi 3.0 beta2,750,Select section merge dialog box status bar is not showing section name if it is too big.,Application,closed,fixed,,defect,minor,rohit_tandon,2013-11-26T06:01:32Z,04:29:47Z,rohit_tandon
+Obi 3.0 beta2,747,"When zoom panel is closed while playback, the audio cursor in contentview is not at right place",Application,closed,fixed,,defect,major,avneesh-singh,2013-11-26T05:59:29Z,04:25:41Z,rachana-singh
+Obi 3.0 beta1,745,Occasionally Method Parameter Empty String Exception was thrown on clicking on a phrase,Application,closed,fixed,,defect,major,daniel-weck,2013-10-05T08:15:46Z,08:14:08Z,avneesh-singh
+Obi 3.0 beta1,744,Fast play does not preserve pitch for project with stereo audio format,Application,closed,fixed,,defect,major,avneesh-singh,2013-10-04T18:25:27Z,11:18:57Z,avneesh-singh
+Obi 3.0 beta1,724,Go to time in section fail to move the cursor,Application,closed,duplicate,,defect,major,rohit_tandon,2013-10-04T14:33:11Z,11:33:12Z,avneesh-singh
+Obi 3.0 beta1,741,"If users changed the order in the list box of import file dialog, Obi ignores the changes made by user and used default order.",Application,closed,fixed,,defect,major,avneesh-singh,2013-10-04T09:14:22Z,09:07:28Z,avneesh-singh
+Obi 3.0 beta1,743,Import sections from audio files algorithm should be more tolerant to random postfixes added to filenames,Application,closed,fixed,,defect,major,avneesh-singh,2013-10-04T09:13:47Z,09:09:58Z,avneesh-singh
+Obi 3.0 beta1,742,Page phrases created automatically by import files dialog are too thin.,Application,closed,fixed,,defect,minor,avneesh-singh,2013-10-04T09:13:13Z,09:08:14Z,avneesh-singh
+Obi 3.0 beta1,739,The checkbox Create section for each audio file in import files dialog should be remembered,Application,closed,fixed,,enhancement,minor,rohit_tandon,2013-10-04T09:12:20Z,09:02:44Z,avneesh-singh
+Obi 3.0 beta1,740,Import file dialogs textboxes for section creation parameters should have checkboxs to disable the respective item.,Application,closed,fixed,,enhancement,minor,rohit_tandon,2013-10-04T09:11:56Z,09:06:24Z,avneesh-singh
+Obi 3.0 beta1,728,"Option to disable indentation (line break, tab break etc.) from the DAISY 2.02 export files.",Application,closed,fixed,,enhancement,minor,avneesh-singh,2013-10-03T17:41:15Z,19:07:00Z,avneesh-singh
+Obi 3.0 beta1,632,Implement a way to remove dependency of playlist on selection.,Application,closed,fixed,,defect,major,avneesh-singh,2013-10-03T17:40:21Z,04:58:57Z,rachana-singh
+Obi 3.0 beta1,735,Play all should not play the whole book when zoom panel is active,Application,closed,fixed,,defect,minor,avneesh-singh,2013-10-03T17:39:35Z,08:14:03Z,avneesh-singh
+Obi 3.0 beta1,729,Zoom panel should show audio block in fine navigation color mode,Application,closed,fixed,,defect,minor,avneesh-singh,2013-10-03T17:39:02Z,07:56:09Z,rohit_tandon
+Obi 3.0 beta1,727,Option to disable waveform displayed in content view to improve performance.,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-10-03T17:38:19Z,19:05:19Z,avneesh-singh
+Obi 3.0 beta1,726,Add optional parameters for lame encoder.,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-10-03T17:37:53Z,19:02:11Z,avneesh-singh
+Obi 3.0 beta1,725,Rapid zoom waveform panel,Application,closed,fixed,,enhancement,major,rohit_tandon,2013-10-03T17:37:10Z,19:00:13Z,avneesh-singh
+Obi 3.0 beta1,738,sometimes cut & delete misbehave in zoom panel,Application,closed,fixed,,defect,major,avneesh-singh,2013-10-03T17:36:14Z,17:29:58Z,avneesh-singh
+Obi 3.0 beta1,737,"When we  uncheck show waveform in preference, & selection is in TOC view,  the phrases do not appear.",Application,closed,fixed,,defect,major,avneesh-singh,2013-10-03T17:35:38Z,08:44:06Z,rachana-singh
+Obi 3.0 beta1,732,"when zoom panel is closed, the phrase shown in the zoom panel should receive focus in content view.",Application,closed,fixed,,defect,major,avneesh-singh,2013-10-03T17:34:50Z,08:05:09Z,rachana-singh
+Obi 3.0 beta1,731,Audio cursor is wrongly placed at beginning position when zoom panel is opened in paused state,Application,closed,fixed,,defect,major,avneesh-singh,2013-10-03T17:33:53Z,08:01:40Z,rachana-singh
+Obi 3.0 beta1,730,audio selection of phrase in content view is not retained when zoom panel is opened,Application,closed,fixed,,defect,major,avneesh-singh,2013-10-03T17:33:08Z,07:58:43Z,rachana-singh
+Obi 3.0 beta1,723,Go to time in section fail to move the cursor,Application,closed,duplicate,,defect,major,avneesh-singh,2013-06-19T12:37:45Z,11:32:59Z,avneesh-singh
+Obi 3.0 beta1,722,Occasional bug in importing audio file on the first phrase separator of the section,Application,closed,fixed,,defect,major,avneesh-singh,2013-05-11T18:45:10Z,18:42:55Z,avneesh-singh
+Obi 3.0 beta1,721,Phrase navigation in the content view used to get stuck when the same key was pressed continuously for a large number of  time.,Application,closed,fixed,,defect,major,avneesh-singh,2013-05-11T18:44:25Z,18:38:23Z,avneesh-singh
+Obi 3.0,776,"When saved default metadata is overwritten on metadata of current project, DC:Identifier is added again",Application,closed,fixed,,defect,major,avneesh-singh,2013-12-14T09:47:56Z,09:44:22Z,rachana-singh
+Obi 3.0,777,Assign anchor role cannot be undone,Application,closed,fixed,,defect,major,avneesh-singh,2013-12-14T09:47:03Z,09:45:31Z,rohit_tandon
+Obi 3.0,775,"When all phrases assigned with a skippable role are made plain phrases, the skippable element is removed from assign role submenu also.",Application,closed,fixed,,defect,major,avneesh-singh,2013-12-14T05:39:39Z,14:09:01Z,rachana-singh
+Obi 3.0,774,"When record over subsequent phrases is used after selecting a part of waveform, The unselected part on the right side of waveform is not overwritten",Application,closed,fixed,,defect,major,avneesh-singh,2013-12-14T05:38:47Z,14:05:32Z,rachana-singh
+Obi 3.0,773,"View menu items for audio zoom does not work for zoom panel, it work only for content view.",Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T19:02:29Z,18:56:34Z,rohit_tandon
+Obi 3.0,761,"When renumber pages command is given on a group of phrases, the renumber pages dialog appear even if there are no pages in the selected group of phrases",Application,closed,fixed,,defect,minor,rohit_tandon,2013-12-12T12:06:02Z,17:56:23Z,rachana-singh
+Obi 3.0,771,Generate speech for all pages can be started while recording,Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T12:05:11Z,11:26:07Z,rachana-singh
+Obi 3.0,768,Audio zoom is reset when an audio operation like cut waveform is used in zoom waveform,Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T12:04:18Z,18:28:47Z,rachana-singh
+Obi 3.0,767,"When a section is merged, the anchor reference pointing to a skippable note above the section is lost",Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T12:03:48Z,18:25:49Z,rachana-singh
+Obi 3.0,765,ocasionally a null reference message box appears while undo,Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T12:03:18Z,18:16:19Z,rachana-singh
+Obi 3.0,764,"sometimes null reference message invoked on the fly phrase detection, on starting recording",Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T12:02:04Z,18:12:59Z,rohit_tandon
+Obi 3.0,763,split error when the recording is started by placing cursor near to the end of phrase,Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T12:00:58Z,18:09:30Z,rachana-singh
+Obi 3.0,762,"- After some operations like phrase detection, the Status bar of zoom waveform shows count different than the main Obi window",Application,closed,fixed,,defect,major,rohit_tandon,2013-12-12T12:00:13Z,18:00:37Z,rachana-singh
+Obi 3.0,760,record over subsequent phrases does not overwrite the part of selected phrase which follows the split point,Application,closed,fixed,,defect,major,avneesh-singh,2013-12-12T11:59:37Z,17:50:49Z,avneesh-singh
+Obi 3.0,772,"While uploading users info, null reference was thrown from current culture assignment",Application,closed,fixed,,defect,critical,avneesh-singh,2013-12-12T11:58:51Z,11:28:39Z,avneesh-singh
+Obi 3.0,770,"When audio files are imported with phrase detection, over empty phrase in zoom panel, exception is thrown",Application,closed,fixed,,defect,critical,avneesh-singh,2013-12-12T11:57:49Z,11:21:25Z,avneesh-singh
+Obi 3.0,769,"After undo merge project, deleted node retains in selection",Application,closed,fixed,,defect,critical,avneesh-singh,2013-12-12T11:57:09Z,11:18:14Z,rachana-singh
+Obi 3.0,766,Record over subsequent phrases does not handle the condition in which recording is started over phrase divider,Application,closed,fixed,,defect,critical,avneesh-singh,2013-12-12T11:56:28Z,18:22:07Z,rachana-singh
+Obi 2.6 beta,695,Difference in smill time and audio file length in DAISY 2.02 books causes problem in Clean Unreferenced Audio,Application,closed,fixed,,defect,major,avneesh-singh,2013-03-28T06:21:11Z,05:42:36Z,rohit_tandon
+Obi 2.6 beta,694,Correct the message given when delete all unused phrases command is given,Application,closed,fixed,,defect,minor,avneesh-singh,2013-03-28T04:20:30Z,04:19:33Z,rachana-singh
+Obi 2.6 beta,693,Reference of anchor phrase was not updated if the referred skippable phrase was changed to plain phrase.,Application,closed,fixed,,defect,major,avneesh-singh,2013-03-28T04:13:07Z,04:12:39Z,rachana-singh
+Obi 2.6 beta,680,Import audio Behaviour of ordering of phrases after selecting section is little different from that of recording,Application,closed,fixed,,defect,minor,avneesh-singh,2013-03-26T04:21:11Z,07:57:15Z,rohit_tandon
+Obi 2.6 beta,692,Obi is Crashing if not supported language is selected.,Application,closed,fixed,,defect,critical,avneesh-singh,2013-03-26T04:19:24Z,11:48:36Z,rohit_tandon
+Obi 2.6 beta,686,Provide option to merge first 2 phrases of after phrase detection,Application,closed,fixed,,enhancement,minor,avneesh-singh,2013-03-25T11:11:34Z,10:48:25Z,avneesh-singh
+Obi 2.6 beta,690,Disturbing prompt when recording is paused and then preview before recording is invoked,Application,closed,fixed,,defect,minor,avneesh-singh,2013-03-25T11:11:05Z,10:59:40Z,avneesh-singh
+Obi 2.6 beta,684,Add single key shortcuts in content view for start recording and stop recording,Application,closed,fixed,,defect,minor,avneesh-singh,2013-03-25T11:10:36Z,10:44:04Z,avneesh-singh
+Obi 2.6 beta,687,Provide option to save project whenever recording ends,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-03-25T11:10:02Z,10:49:41Z,avneesh-singh
+Obi 2.6 beta,685,Preserve pitch for fast play,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-03-25T11:09:32Z,10:46:04Z,avneesh-singh
+Obi 2.6 beta,683,Context sensitive help,Application,closed,fixed,,enhancement,major,rachana-singh,2013-03-25T11:08:21Z,10:41:15Z,avneesh-singh
+Obi 2.6 beta,682,Import books created in DAISY 2.02 format,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-03-25T11:07:48Z,10:34:47Z,avneesh-singh
+Obi 2.6 beta,691,null reference was thrown when speak button was pressed after selecting invalid text to speech voice in audio preferences.,Application,closed,fixed,,defect,major,avneesh-singh,2013-03-25T11:07:02Z,11:00:54Z,avneesh-singh
+Obi 2.6 beta,689,Export selected audio command always exported audio files with mono channel,Application,closed,fixed,,defect,major,avneesh-singh,2013-03-25T11:06:27Z,10:56:35Z,avneesh-singh
+Obi 2.6 beta,688,Not able to open the project if header of a wav file is corrupted,Application,closed,fixed,,defect,critical,avneesh-singh,2013-03-25T11:05:48Z,10:54:56Z,avneesh-singh
+Obi 2.6,720,Phrase is TODO check/uncheck during monitoring.,Application,closed,fixed,,defect,minor,avneesh-singh,2013-04-29T04:57:18Z,09:38:52Z,rachana-singh
+Obi 2.6,717,Improve screen reader response of report dialog,Application,closed,fixed,,defect,minor,avneesh-singh,2013-04-28T09:01:37Z,17:29:21Z,avneesh-singh
+Obi 2.6,715,improve shortcuts for select beginning to cursor & cursor to end of phrase,Application,closed,fixed,,defect,minor,avneesh-singh,2013-04-28T09:01:09Z,17:23:11Z,avneesh-singh
+Obi 2.6,711,Invalid cast exception from state changed event in transport bar,Application,closed,fixed,,defect,minor,avneesh-singh,2013-04-28T09:00:18Z,17:08:33Z,rachana-singh
+Obi 2.6,698,Right to left Selection in waveform panel removes part of delete selected waveform.,Application,closed,fixed,,defect,minor,rohit_tandon,2013-04-28T08:59:29Z,10:10:39Z,rachana-singh
+Obi 2.6,714,Obi should check for new release and inform users,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-04-28T08:58:37Z,17:20:37Z,avneesh-singh
+Obi 2.6,709,Feature for checking phrases with corrupt audio,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-04-28T08:58:08Z,16:59:57Z,avneesh-singh
+Obi 2.6,708,Create user registration form that prompt Obi users to register themselves,Application,closed,fixed,,enhancement,major,avneesh-singh,2013-04-28T08:57:40Z,16:57:01Z,avneesh-singh
+Obi 2.6,719,"When monitoring is active and section properties is open, exeption is thrown",Application,closed,fixed,,defect,major,avneesh-singh,2013-04-28T08:57:10Z,17:50:06Z,rachana-singh
+Obi 2.6,713,"If open last project is checked, double click on project.obi file invoked lock file message",Application,closed,fixed,,defect,major,avneesh-singh,2013-04-28T08:56:35Z,17:18:37Z,avneesh-singh
+Obi 2.6,712,Faliure of phrase merge due to length larger than 50 mins disables play on navigate,Application,closed,fixed,,defect,major,avneesh-singh,2013-04-28T08:56:02Z,17:14:33Z,rachana-singh
+Obi 2.6,710,strange response when monitoring is started with nothing selected,Application,closed,fixed,,defect,major,avneesh-singh,2013-04-28T08:55:30Z,17:05:21Z,rachana-singh
+Obi 2.6,706,Unwanted external files e.g. CSS are created with export in some of the imported books,Application,closed,fixed,,defect,major,avneesh-singh,2013-04-28T08:55:02Z,15:54:43Z,rohit_tandan
+Obi 2.6,705,Fine navigation stucks when arrow keys are used continuously on a large phrase,Application,closed,fixed,,defect,major,avneesh-singh,2013-04-28T08:54:23Z,15:46:25Z,rohit_tandan
+Obi 2.6,707,DTB merges issues related to timing & resource file,Application,closed,fixed,,defect,critical,avneesh-singh,2013-04-28T08:53:37Z,16:53:47Z,avneesh-singh
+Obi 2.6,716,Peak meter should have checkbox  always  in front,Application,closed,duplicate,,enhancement,minor,rohit_tandon,2013-04-27T17:43:21Z,17:25:54Z,avneesh-singh
+Obi 2.6,718,Splitting skippable phrase or custom phrase should result in phrases of the same role and custom name,Application,closed,duplicate,,defect,minor,avneesh-singh,2013-04-27T17:41:31Z,17:38:02Z,rachana-singh
+Obi 2.6,702,When i open project then import pages should work in TOC view also.,Application,closed,duplicate,,defect,minor,avneesh-singh,2013-04-06T07:45:30Z,16:19:59Z,rachana-singh
+Obi 2.6,704,Project data folder needs to be renamed and xuk file should get deleted.,Application,closed,fixed,,defect,minor,avneesh-singh,2013-04-06T07:44:11Z,07:22:51Z,rachana-singh
+Obi 2.6,703,Skippable note cannot be applied on a single phrase using begin mark and end mark.,Application,closed,fixed,,defect,minor,avneesh-singh,2013-04-06T07:43:18Z,05:41:10Z,rachana-singh
+Obi 2.6,697,In peak meter there should be a checkbox with label Always in front.,Application,closed,fixed,,defect,minor,rohit_tandon,2013-04-06T07:41:12Z,10:02:19Z,rachana-singh
+Obi 2.6,701,Problem in daisy 2.02 export of  O D T 2 manual book.,Application,closed,fixed,,defect,major,avneesh-singh,2013-04-06T07:39:43Z,16:14:39Z,rachana-singh
+Obi 2.6,700,"when custom role is split, all the phrases formed after split has different role.",Application,closed,fixed,,defect,major,avneesh-singh,2013-04-06T07:36:51Z,16:11:09Z,rachana-singh
+Obi 2.6,699,When i open project then import audio files should work in TOC view also.,Application,closed,fixed,,defect,major,avneesh-singh,2013-04-06T07:35:45Z,10:17:13Z,rachana-singh
+Obi 2.5 alpha,631,Missmatch in indexes of refered phrases in xuk-in & xuk-out,Application,closed,fixed,2.0,defect,critical,avneesh-singh,2012-06-04T17:19:07Z,17:10:53Z,rachana-singh
+Obi 2.5 alpha,628,Deleting the associated node and saving project raises exception.,Application,closed,fixed,2.0,defect,major,avneesh-singh,2012-06-03T12:06:23Z,11:41:46Z,rachana-singh
+Obi 2.5 alpha,627,"On recording when preview before record is checked, the transport bar does not tick, and status bar says Stopped",Application,closed,fixed,2.0,defect,major,avneesh-singh,2012-06-03T12:05:47Z,11:28:24Z,chhavi-negi
+Obi 2.5 alpha,626,"On doing split phrase in a paused phrase when nothing is selected, crash occurs",Application,closed,fixed,2.0,defect,critical,avneesh-singh,2012-06-03T12:03:37Z,11:25:51Z,chhavi-negi
+Obi 2.5 alpha,624,Playback doesnot stop when associate dialog opens.,Application,closed,fixed,,defect,minor,avneesh-singh,2012-06-02T14:13:25Z,14:04:37Z,chhavi-negi
+Obi 2.5 alpha,623,Empty node should not be allowed to be anchor,Application,closed,fixed,,defect,minor,chhavi-negi,2012-06-02T14:12:25Z,14:00:25Z,chhavi-negi
+Obi 2.5 alpha,620,Playback dosent start on clicking through transport menu,Application,closed,fixed,2.0,defect,major,avneesh-singh,2012-06-02T13:40:51Z,12:14:12Z,rachana-singh
+Obi 2.5 alpha,603,Some crashes in skippables,Application,closed,fixed,,defect,critical,chhavi-negi,2012-06-02T10:11:27Z,09:14:10Z,rachana-singh
+Obi 2.5 alpha,599,add support for skippable elements,Application,closed,fixed,,defect,critical,avneesh-singh,2012-06-02T10:09:43Z,06:24:15Z,avneesh-singh
+Obi 2.5 alpha,614,Renumber Pages between begin note and end note mark,Application,closed,fixed,,enhancement,minor,chhavi-negi,2012-05-31T17:35:16Z,15:39:40Z,avneesh-singh
+Obi 2.5 alpha,613,Add options to transport bar time display,Application,closed,fixed,,enhancement,major,chhavi-negi,2012-05-31T17:34:06Z,15:38:38Z,avneesh-singh
+Obi 2.5 alpha,617,DAISY 3 validator fails if playList preceeds navList in NCX,Application,closed,fixed,,defect,critical,avneesh-singh,2012-05-31T16:26:40Z,16:23:29Z,avneesh-singh
+Obi 2.5 alpha,618,Null reference on using go to time on empty section,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-31T16:25:16Z,16:24:48Z,avneesh-singh
+Obi 2.5 alpha,615,Anchor block label not updated in color preference,Application,closed,fixed,,defect,major,chhavi-negi,2012-05-31T16:21:19Z,06:31:47Z,rachana-singh
+Obi 2.5 alpha,612,Foreground & background color become same for TOC view node when selection is null,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-30T15:43:37Z,15:36:28Z,avneesh-singh
+Obi 2.5 alpha,611,Improper order of phrases during merge multiple sections,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-30T15:42:50Z,15:35:29Z,avneesh-singh
+Obi 2.5 alpha,610,Play on navigate fails on Nudge based on selection,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-30T15:42:15Z,15:34:14Z,avneesh-singh
+Obi 2.5 alpha,609,Split during Preview splits at current time instead of revert time,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-30T15:41:41Z,15:32:50Z,avneesh-singh
+Obi 2.5 alpha,607,Permission problem during installation on some win7/vista due to custom actions,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-30T11:00:22Z,10:59:37Z,avneesh-singh
+Obi 2.5 alpha,606,Memory optimization functions create problems on some machines.,Application,closed,fixed,,defect,critical,avneesh-singh,2012-05-30T10:55:34Z,10:54:54Z,avneesh-singh
+Obi 2.5 alpha,103,Have a preference dialogs to choose colors,Application,closed,fixed,,enhancement,minor,chhavi-negi,2012-05-30T10:49:48Z,11:14:58Z,julien-quint
+Obi 2.5 alpha,601,Implement fine navagation mode to allow nudge with arrow,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-05-30T10:48:26Z,13:10:22Z,avneesh-singh
+Obi 2.5 alpha,604,Null reference raised on pasting part of waveform on blank phrase,Application,closed,fixed,,defect,major,avneesh-singh,2012-05-30T10:46:09Z,09:19:14Z,rachana-singh
+Obi 2.5 alpha,600,missing data provider throws root node not found exception,Application,closed,fixed,,defect,blocker,daniel-weck,2012-05-24T13:17:04Z,06:25:46Z,avneesh-singh
+Obi 2.5 alpha,598,Add log file to register exception messages,Application,closed,fixed,2.0,enhancement,major,avneesh-singh,2012-05-24T13:14:47Z,14:01:49Z,rachana-singh
+Obi 2.5 alpha,597,Add section name to the exported wave file.,Application,closed,fixed,2.0,enhancement,major,avneesh-singh,2012-05-24T13:12:31Z,14:21:49Z,rachana-singh
+Obi 2.5 Beta,651,Merge section main menu on Context and TOC menu should not merge section,Application,closed,fixed,,defect,major,avneesh-singh,2012-08-26T17:17:45Z,14:50:44Z,chhavi-negi
+Obi 2.5 Beta,650,Issues in loading sections from range in apply phrase detection in multiple sections,Application,closed,fixed,,defect,major,avneesh-singh,2012-08-26T17:16:42Z,14:48:18Z,chhavi-negi
+Obi 2.5 Beta,649,Duplicate total time metadata inserted when a DAISY 3 book previously imported is exported to DAISY 2.02,Application,closed,fixed,,defect,minor,avneesh-singh,2012-08-25T12:43:00Z,12:42:10Z,avneesh-singh
+Obi 2.5 Beta,639,Live waveform for recording,Application,closed,fixed,,enhancement,major,chhavi-negi,2012-08-25T12:22:59Z,10:32:25Z,avneesh-singh
+Obi 2.5 Beta,648,Pre-Export duplicate page no check miss out duplicacy in empty pages,Application,closed,fixed,,defect,major,avneesh-singh,2012-08-25T12:21:18Z,12:14:52Z,rachana-singh
+Obi 2.5 Beta,647,Wave file name has Stereo name in it after exporting.,Application,closed,fixed,,defect,major,avneesh-singh,2012-08-25T12:19:47Z,11:23:23Z,rachana-singh
+Obi 2.5 Beta,646,"On pressing Key P,K for page and Phrase together,crash in VS",Application,closed,fixed,,defect,major,avneesh-singh,2012-08-25T12:17:05Z,11:17:28Z,rachana-singh
+Obi 2.5 Beta,643,The Undo command on the Edit menu should specify the action which can be,Application,closed,fixed,,defect,minor,avneesh-singh,2012-08-25T11:10:30Z,16:55:56Z,avneesh-singh
+Obi 2.5 Beta,629,Improve the Add reference dialog.,Application,closed,fixed,2.0,defect,major,chhavi-negi,2012-08-25T11:09:14Z,15:26:07Z,rachana-singh
+Obi 2.5 Beta,645,Indicate fine navigation mode by changing color of phrase.,Application,closed,fixed,,enhancement,minor,avneesh-singh,2012-08-22T17:17:11Z,17:16:54Z,avneesh-singh
+Obi 2.5 Beta,644,Add check before deleting unused files after cleanup,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-08-22T17:12:51Z,17:12:32Z,avneesh-singh
+Obi 2.5 Beta,642,"While recording, if next page is empty page, the next page button should fill the recording inside the empty page",Application,closed,fixed,,defect,major,avneesh-singh,2012-08-22T16:52:56Z,16:52:34Z,avneesh-singh
+Obi 2.5 Beta,641,"If the playlist does not have pages and sections, then next page/phrase button and prev page / section button should be disabled.",Application,closed,fixed,,defect,minor,avneesh-singh,2012-08-22T16:47:16Z,16:46:47Z,avneesh-singh
+Obi 2.5 Beta,640,Improve checks for language selection in user profile preferences.,Application,closed,fixed,,defect,major,avneesh-singh,2012-08-22T16:42:09Z,16:41:41Z,avneesh-singh
+Obi 2.5 Beta,605,Add text to speech support,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-08-20T10:27:43Z,17:00:03Z,avneesh-singh
+Obi 2.5 Beta,608,Warning for low disk space,Application,closed,fixed,,enhancement,major,rachana-singh,2012-08-20T10:12:34Z,11:53:26Z,avneesh-singh
+Obi 2.5 Beta,638,Add capability to go to time in project in go to page or phrase dialog,Application,closed,fixed,,defect,major,rachana-singh,2012-07-28T11:10:09Z,10:56:08Z,avneesh-singh
+Obi 2.5 Beta,637,Add capability to collect empty phrases in collect special phrases dialog,Application,closed,fixed,,defect,major,rachana-singh,2012-07-28T11:09:01Z,10:54:48Z,avneesh-singh
+Obi 2.5 Beta,636,Detect phrases in multple sections should have checkboxes in sections lis,Application,closed,fixed,,defect,major,rachana-singh,2012-07-28T11:08:09Z,10:49:08Z,avneesh-singh
+Obi 2.5 Beta,602,Option in preferences to choose font of whole Obi UI,Application,closed,wontfix,,enhancement,minor,rachana-singh,2012-07-21T10:44:31Z,13:22:13Z,avneesh-singh
+Obi 2.5 Beta,619,Remove invalid characters from audio file names while export,Application,closed,fixed,2.0,defect,major,avneesh-singh,2012-07-21T10:43:23Z,12:10:56Z,rachana-singh
+Obi 2.5 Beta,635,Improve nudging of the selection of waveform,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-07-09T10:12:13Z,19:11:49Z,avneesh-singh
+Obi 2.5 Beta,634,Add section name to audio file name gives problem in DAISY 2.02 export,Application,closed,fixed,,defect,critical,avneesh-singh,2012-07-09T10:09:53Z,19:05:34Z,avneesh-singh
+Obi 2.5 Beta,633,Project upgrader is not able to upgrade the sample rate of audio wave files.,Application,closed,fixed,,defect,critical,avneesh-singh,2012-06-16T15:50:51Z,05:11:21Z,rachana-singh
+Obi 2.5,678,Changing level of section from section properties while recording/playback throws exception.,Application,closed,fixed,,defect,major,avneesh-singh,2012-12-14T07:52:57Z,07:25:38Z,rachana-singh
+Obi 2.5,677,Error Encountered from associate node in empty node while saving project after numerous operations.,Application,closed,fixed,,defect,major,avneesh-singh,2012-12-14T07:50:52Z,07:23:18Z,rachana-singh
+Obi 2.5,679,"While performing rapit operations in Edit Role window,Crash in VS.",Application,closed,fixed,,defect,major,avneesh-singh,2012-12-14T07:49:00Z,07:31:30Z,rachana-singh
+Obi 2.5,676,Add ncc:depth & ncc:files metadatas to DAISY 2.02 export,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-13T15:53:18Z,15:52:22Z,avneesh-singh
+Obi 2.5,675,Null reference occurs when begin skippable note and end skippable note is used repeatedly without executing the command,Application,closed,fixed,,defect,critical,avneesh-singh,2012-12-13T15:33:19Z,15:32:51Z,rachana-singh
+Obi 2.5,674,Post recording renumbering of pages should be invoked selectively,Application,closed,fixed,,defect,minor,avneesh-singh,2012-12-13T15:26:42Z,14:08:24Z,rachana-singh
+Obi 2.5,673,"While recording navigate prev section, prev page, prev phrase is enabled",Application,closed,fixed,,defect,major,avneesh-singh,2012-12-13T15:25:09Z,14:04:51Z,rachana-singh
+Obi 2.5,667,Create page in live waveform places the new page always at the last,Application,closed,fixed,,defect,major,avneesh-singh,2012-12-12T09:22:05Z,15:57:29Z,avneesh-singh
+Obi 2.5,672,Undo merge with preceding fails,Application,closed,fixed,,defect,major,avneesh-singh,2012-12-12T09:19:40Z,07:15:00Z,rachana-singh
+Obi 2.5,671,Clear role from Note rises Null reference exception.,Application,closed,fixed,,defect,critical,avneesh-singh,2012-12-12T09:17:51Z,07:06:30Z,rachana-singh
+Obi 2.5,669,Crash in VS while in live Waveform recording.,Application,closed,fixed,,defect,critical,avneesh-singh,2012-12-12T09:16:02Z,06:58:17Z,rachana-singh
+Obi 2.5,668,"Ocasionally some illegal characters from settings corrupted checkbox, limit audio file length in export dialog",Application,closed,fixed,,defect,major,avneesh-singh,2012-12-07T16:03:43Z,16:03:10Z,avneesh-singh
+Obi 2.5,666,Repaint of live waveform out of sync in 2nd pass,Application,closed,fixed,,defect,critical,avneesh-singh,2012-12-07T15:50:36Z,15:49:41Z,rachana-singh
+Obi 2.5,665,Resolve overwriting of text strings in live waveform,Application,closed,fixed,,defect,major,rohit_tandon,2012-12-07T15:45:49Z,15:45:16Z,rachana-singh
+Obi 2.5,664,Deleted patch is at a little offset from corresponding phrase marks in live waveform,Application,closed,fixed,,defect,major,avneesh-singh,2012-12-07T15:42:04Z,15:40:36Z,rachana-singh
+Obi 2.5,663,Recording fills audio in next empty page when next phrase command is given,Application,closed,fixed,,defect,major,avneesh-singh,2012-12-07T15:38:03Z,15:37:35Z,avneesh-singh
+Obi 2.5,654,Option to limit audio filenames length in export dialog,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:51:39Z,14:02:33Z,avneesh-singh
+Obi 2.5,662,Audio format dialog should be placed with create new project dialog,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:47:05Z,14:46:51Z,avneesh-singh
+Obi 2.5,661,Option to export to both DAISY 3 and DAISY 2.02 collectively,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:43:08Z,14:42:51Z,avneesh-singh
+Obi 2.5,660,Replace the audio in a section or a phrase with external audio file,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:41:23Z,14:41:06Z,avneesh-singh
+Obi 2.5,659,Improve magnification of recording toolbar to make it suitable for both touch screen and mouse use.,Application,closed,fixed,,enhancement,major,rohit_tandon,2012-12-06T14:39:37Z,14:38:51Z,avneesh-singh
+Obi 2.5,658,Extract phrase detection threshold from a silence phrase,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:35:46Z,14:35:30Z,avneesh-singh
+Obi 2.5,657,apply phrase detection during recording,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:32:58Z,14:32:38Z,avneesh-singh
+Obi 2.5,656,generate sythetic speech for all empty pages of the project,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:30:26Z,14:30:07Z,avneesh-singh
+Obi 2.5,655,"When pages are marked while recording, the following pages should be renumbered.",Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T14:24:16Z,14:23:56Z,avneesh-singh
+Obi 2.5,653,Enhance import audio file dialog for automated production,Application,closed,fixed,,enhancement,major,avneesh-singh,2012-12-06T13:56:01Z,13:55:30Z,avneesh-singh
+Obi 2.5,652,Synchronize peak meter window with Obi main window,Application,closed,fixed,,defect,major,rohit_tandon,2012-12-06T13:45:49Z,13:45:06Z,avneesh-singh
+Obi 2.0 Beta,564,Arithmetic overflow exception,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-18T18:51:42Z,13:46:58Z,rachana-singh
+Obi 2.0 Beta,565,ocasionally open stream exception encountered when clean up is invoke after major operation,Application,closed,fixed,,defect,major,avneesh-singh,2011-06-29T05:30:41Z,04:32:56Z,rachana-singh
+Obi 2.0 Beta,561,Undo empties content view & raises Null reference on splitting section with empty phrase.,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-06-27T17:32:13Z,12:43:35Z,rachana-singh
+Obi 2.0 Beta,560,Cross thread exception raised on opening project on clicking Restore from back up,Application,closed,fixed,,defect,major,avneesh-singh,2011-06-27T17:30:55Z,12:38:05Z,rachana-singh
+Obi 2.0 Beta,558,Doing preview at almost the end of the phrase causes audio cursor to be lost,Application,closed,fixed,,defect,major,avneesh-singh,2011-06-27T05:13:33Z,10:21:08Z,chhavi-negi
+Obi 2.0 Beta,557,"In a section with section marked as used but phrases are unused, start playback. Exception message comes",Application,closed,fixed,,defect,major,avneesh-singh,2011-06-27T05:12:59Z,10:17:59Z,chhavi-negi
+Obi 2.0 Beta,556,Splitting unused section makes phrases of newly created section unused but the section is still marked used,Application,closed,fixed,,defect,major,avneesh-singh,2011-06-27T05:12:22Z,10:15:58Z,chhavi-negi
+Obi 2.0 Beta,403,provide auto project recovery feature.,Application,closed,fixed,,enhancement,major,chhavi-negi,2011-06-24T10:30:27Z,11:40:49Z,avneesh-singh
+Obi 2.0 Beta,553,"While monitoring is on,press control space.Focus shifts to end phrase",Application,closed,fixed,,defect,major,avneesh-singh,2011-06-24T10:28:33Z,17:17:22Z,chhavi-negi
+Obi 2.0 Beta,554,Undo redo gives stack empty message box,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-06-24T10:27:17Z,05:59:46Z,rachana-singh
+Obi 2.0 Beta,552,Nudge misbehaves while play all,Application,closed,fixed,,defect,major,avneesh-singh,2011-06-21T08:04:07Z,17:11:56Z,chhavi-negi
+Obi 2.0 Beta,110,Reset preferences,Application,closed,fixed,,enhancement,minor,rachana-singh,2011-06-10T04:42:51Z,11:41:06Z,julien-quint
+Obi 2.0 Beta,99,Recovery of audio data,Application,closed,wontfix,,enhancement,minor,somebody,2011-06-10T04:36:42Z,06:49:25Z,julien-quint
+Obi 2.0 Beta,301,Click on playall and play a phrase. Exception thrown (ocasional bug),Application,closed,fixed,,defect,minor,avneesh-singh,2011-06-10T04:19:18Z,12:32:32Z,chhavi-negi
+Obi 2.0 Beta,549,create save option dialog for saving bookmark and project,Application,closed,fixed,,task,major,chhavi-negi,2011-05-30T06:48:54Z,10:46:06Z,avneesh-singh
+Obi 2.0 Beta,550,"Cut paste protion of waveform on phrase label and Undo, exception message comes.",Application,closed,fixed,,defect,major,avneesh-singh,2011-05-30T06:45:47Z,12:01:37Z,chhavi-negi
+Obi 2.0 Beta,547,Reverse arrangement of imported audio files,Application,closed,fixed,,defect,major,avneesh-singh,2011-05-25T11:58:42Z,12:41:07Z,chhavi-negi
+Obi 2.0 Beta,546,Sometimes cross thread exception MessageBox is observed after DAISY 3 book import,Application,closed,fixed,,defect,major,avneesh-singh,2011-05-25T11:58:10Z,16:56:34Z,avneesh-singh
+Obi 2.0 Beta,544,Import DAISY 3 book and Export to DAISY are not cancellable,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-05-25T11:57:34Z,18:53:03Z,rachana-singh
+Obi 2.0 Beta,548,Saving a section as a bookmark is not taking place when a project is reopened.,Application,closed,fixed,,defect,major,avneesh-singh,2011-05-20T10:43:35Z,07:57:09Z,chhavi-negi
+Obi 2.0 Alpha,49,Color of strips do not normalise when switched back from high contrast,Application,closed,wontfix,,defect,minor,julien-quint,2011-04-29T20:27:15Z,05:41:29Z,test_team_in
+Obi 2.0 Alpha,543,Phrases inside an unused section do not become unused.,Application,closed,fixed,,defect,major,avneesh-singh,2011-04-27T18:46:16Z,11:36:01Z,chhavi-negi
+Obi 2.0 Alpha,542,Very rapid left and right arrow keys through 500 - 600 phrases can overload memory,Application,closed,fixed,,defect,major,avneesh-singh,2011-04-25T09:24:02Z,09:23:49Z,avneesh-singh
+Obi 2.0 Alpha,468,Missing page no. Throw xuk out exeption-very very ocasional,Application,closed,wontfix,,defect,minor,avneesh-singh,2011-04-25T05:52:07Z,13:18:54Z,rachana-singh
+Obi 2.0 Alpha,296,Deleting the red rectangle form of waveform throws an exception,Application,closed,worksforme,,defect,minor,avneesh-singh,2011-04-25T05:50:12Z,14:29:45Z,chhavi-negi
+Obi 2.0 Alpha,540,allow automatic bookmark on closing of project,Application,closed,fixed,,defect,major,chhavi-negi,2011-04-25T05:48:18Z,17:48:16Z,chhavi-negi
+Obi 2.0 Alpha,541,"Mark selection on phrase, do preview.Playback doesn't start from selection",Application,closed,fixed,,defect,major,avneesh-singh,2011-04-22T12:43:40Z,06:59:50Z,chhavi-negi
+Obi 2.0 Alpha,261,Add ctrl+click on waveform/block/section to move playback position instead of selection,Application,closed,wontfix,,enhancement,minor,julien-quint,2011-04-05T10:32:21Z,14:00:26Z,julien-quint
+Obi 2.0 Alpha,513,Cancel button on progress bar should respond quickly in phrase detection,Application,closed,fixed,,defect,minor,avneesh-singh,2011-03-30T04:41:10Z,12:55:54Z,chhavi-negi
+Obi 2.0 Alpha,538,Add option to retain the initial silence after applying phrase detection.,Application,closed,fixed,,enhancement,major,avneesh-singh,2011-03-30T04:40:21Z,09:24:56Z,rachana-singh
+Obi 2.0 Alpha,97,Export audio phrases,Application,closed,fixed,,enhancement,minor,avneesh-singh,2011-03-29T07:59:00Z,06:45:44Z,julien-quint
+Obi 2.0 Alpha,537,"There should be capability to merge multiple cections. It can be done by populating section in a listbox, giving linear view instead of tree view.",Application,closed,fixed,,enhancement,major,chhavi-negi,2011-03-29T07:57:39Z,09:20:19Z,avneesh-singh
+Obi 2.0 Alpha,385,Import structure from DTBook 2005 document,Application,closed,fixed,,enhancement,major,avneesh-singh,2011-03-29T07:56:42Z,06:08:44Z,avneesh-singh
+Obi 2.0 Alpha,383,DTB import,Application,closed,fixed,,enhancement,major,avneesh-singh,2011-03-29T07:55:33Z,05:11:16Z,avneesh-singh
+Obi 2.0 Alpha,384,Page number does not get reassigned automatically while reassigning page no. to an existing page,Application,closed,fixed,,defect,minor,avneesh-singh,2011-02-11T08:00:51Z,06:17:36Z,chhavi-negi
+Obi 2.0 Alpha,535,"In a project with no sections, the message box should not come on deleting unused data",Application,closed,fixed,,defect,minor,chhavi-negi,2010-12-29T09:21:45Z,17:37:41Z,chhavi-negi
+Obi 2.0 Alpha,536,Popup recording bar,Application,closed,fixed,,enhancement,major,chhavi-negi,2010-12-29T09:13:03Z,10:55:36Z,avneesh-singh
+Obi 2.0 Alpha,397,NO and CANCEL button perform the same function for Select Directory  Dialogue box.,Application,closed,fixed,,defect,minor,chhavi-negi,2010-12-11T17:24:44Z,06:29:31Z,rachana-singh
+Obi 2.0 Alpha,14,Audio selection shortcuts and some keyboard layouts: configurable shortcuts,Application,closed,fixed,,defect,major,avneesh-singh,2010-12-11T17:22:50Z,06:22:49Z,avneesh-singh
+Obi 2.0,596,presence of Null metadata blocked upgradation of old obi projects to Obi 2.0,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-19T17:01:20Z,16:55:51Z,rachana-singh
+Obi 2.0,424,DAISY 2.02 export Workaround for adjusting first page phrase in section,Application,closed,fixed,,enhancement,major,avneesh-singh,2011-10-18T18:49:34Z,05:26:37Z,avneesh-singh
+Obi 2.0,545,Obi form keeps shrinking as and when obi form is closed when recording tool bar is opened.,Application,closed,fixed,,defect,major,avneesh-singh,2011-10-18T18:48:18Z,19:17:28Z,chhavi-negi
+Obi 2.0,595,"Do preview, nudge and then elapse, elapse fails",Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-18T18:46:52Z,18:40:16Z,chhavi-negi
+Obi 2.0,594,"Do merge preceding with empty first page, all the phrases in section are deleted",Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-18T18:44:40Z,18:38:13Z,chhavi-negi
+Obi 2.0,593,Crash in VS on selecting part of waveform and press down arrow,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-18T18:43:00Z,19:02:33Z,rachana-singh
+Obi 2.0,592,Ensure control is visible for scrolling according to audio cursor.,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-18T18:41:48Z,18:46:09Z,chhavi-negi
+Obi 2.0,591,After preview is over elapse does not work,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-18T18:40:32Z,18:25:37Z,chhavi-negi
+Obi 2.0,590,"Do elapse after preview, crash",Application,closed,fixed,2.0,defect,critical,avneesh-singh,2011-10-18T18:39:31Z,18:22:54Z,chhavi-negi
+Obi 2.0,578,Show peak meter with obi startup when it was open while closing,Application,closed,duplicate,,enhancement,minor,avneesh-singh,2011-10-15T02:49:06Z,17:45:57Z,avneesh-singh
+Obi 2.0,589,Clicking record button nothing happens when preview before recording is checked,Application,closed,fixed,,defect,major,avneesh-singh,2011-10-15T02:42:16Z,18:27:04Z,rachana-singh
+Obi 2.0,588,Crash when rewind operation done when nothing is selected,Application,closed,fixed,2.0,defect,major,chhavi-negi,2011-10-14T14:07:18Z,05:13:55Z,chhavi-negi
+Obi 2.0,583,Play back does not stop when FastForward / Rewind is pressed when playlist has zero phrases,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-14T14:04:42Z,06:46:55Z,chhavi-negi
+Obi 2.0,587,Delete unused a phrases in a section that has unused phrases only and undo it. Exception message comes.,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-13T11:10:57Z,04:50:36Z,chhavi-negi
+Obi 2.0,586,Audio format is not updated in the project through preferences,Application,closed,fixed,2.0,defect,major,avneesh-singh,2011-10-13T11:09:51Z,04:48:28Z,chhavi-negi
+Obi 2.0,585,Undo of Continues merge with next section fails at a point,Application,closed,fixed,,defect,major,avneesh-singh,2011-10-13T11:08:18Z,12:57:46Z,rachana-singh
+Obi 2.0,584,Exception message on clicking record button.,Application,closed,fixed,,defect,major,avneesh-singh,2011-10-12T10:16:16Z,04:40:36Z,rachana-singh
+Obi 2.0,582,graphical Peak Meter should open with Obi in case it was open while closing Obi,Application,closed,fixed,,enhancement,minor,avneesh-singh,2011-10-11T04:47:58Z,04:47:41Z,avneesh-singh
+Obi 2.0,581,Import audio file while creating section missed out first empty section,Application,closed,fixed,,defect,major,avneesh-singh,2011-10-11T04:45:53Z,04:45:12Z,avneesh-singh
+Obi 2.0,580,On rapid merging clean up assertion window occurs,Application,closed,fixed,2.0,defect,critical,avneesh-singh,2011-10-11T04:40:29Z,11:56:21Z,rachana-singh
+Obi 2.0,579,Handle empty section & sorting in audio import,Application,closed,fixed,,defect,major,avneesh-singh,2011-10-06T17:50:53Z,17:50:33Z,avneesh-singh
+Obi 2.0,575,Metadata Null reference exception on empty name textbox.,Application,closed,fixed,2.0,defect,major,rachana-singh,2011-10-06T17:41:55Z,17:11:55Z,rachana-singh
+Obi 2.0,576,"On marking an unused section as used, the silence phrases in it also become used.",Application,closed,fixed,2.0,defect,minor,avneesh-singh,2011-10-06T17:40:38Z,06:28:04Z,chhavi-negi
+Obi 2.0,577,Preferences dialog bugs,Application,closed,fixed,2.0,defect,major,chhavi-negi,2011-10-06T17:39:26Z,09:17:36Z,chhavi-negi
+Obi 2.0,570,Playback misbehaves when play on navigate is checked and navigation takes place between strip cursors,Application,closed,fixed,,defect,major,avneesh-singh,2011-08-25T09:50:21Z,05:47:43Z,chhavi-negi
+Obi 2.0,573,"Do nudge after preview, play and press forward. Crash occurs",Application,closed,fixed,,defect,major,avneesh-singh,2011-08-25T09:48:38Z,05:53:28Z,chhavi-negi
+Obi 2.0,571,Paused phrase can't be rewinded.,Application,closed,fixed,,defect,major,rachana-singh,2011-08-25T09:46:50Z,05:48:38Z,chhavi-negi
+Obi 2.0,572,Forward doesn't work after preview but status updates.,Application,closed,fixed,,defect,major,avneesh-singh,2011-08-25T09:36:03Z,05:51:07Z,chhavi-negi
+Obi 2.0,574,Content view is empty when undo recording when nothing is selected.,Application,closed,fixed,,defect,major,avneesh-singh,2011-08-25T09:29:18Z,09:07:02Z,chhavi-negi
+Obi 2.0,569,Implement go to time in phrase/section just go to phrase index / page,Application,closed,fixed,,enhancement,minor,chhavi-negi,2011-08-23T11:39:40Z,07:25:56Z,avneesh-singh
+Obi 2.0,462,Small Phrases becomes invisible when large phrases are imported/merged,Application,closed,fixed,,defect,minor,avneesh-singh,2011-08-23T11:38:34Z,10:35:12Z,rachana-singh
+Obi 2.0,568,Checked status of 'Section is used' in section menu is different from TOC view context menu.,Application,closed,fixed,2.0,defect,minor,chhavi-negi,2011-08-10T07:21:12Z,09:29:11Z,chhavi-negi
+Obi 2.0,527,Section out of view on maximizing the obi window.,Application,closed,fixed,,defect,minor,avneesh-singh,2011-08-03T08:16:36Z,11:29:31Z,rachana-singh
+Obi 2.0,555,Hierarchy is lost when Merge section with next is undo,Application,closed,fixed,,defect,major,avneesh-singh,2011-08-03T08:15:16Z,10:13:04Z,chhavi-negi
+Obi 2.0,567,On zooming while recording is taking place Recording label hides behind phrase label,Application,closed,fixed,,defect,minor,chhavi-negi,2011-07-14T07:13:55Z,11:26:10Z,chhavi-negi
+Obi 2.0,566,Section is used is different in Section menu and TOC view context menu,Application,closed,fixed,,defect,minor,chhavi-negi,2011-07-07T06:34:34Z,11:19:34Z,chhavi-negi
+Obi 1.2-RC2,465,status bar message is not meaningful,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-21T18:46:32Z,12:40:55Z,rachana-singh
+Obi 1.2-RC2,514,"On some machines, installer failed to repair Obi installation",Application,closed,fixed,,defect,major,avneesh-singh,2010-10-21T17:12:29Z,17:12:17Z,avneesh-singh
+Obi 1.2-RC2,466,Recorded phrase invisible on zooming: Occasional,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-20T12:21:02Z,12:44:17Z,rachana-singh
+Obi 1.2-RC2,511,DAISY 2.02 validator ignores time tolerance,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-20T08:48:09Z,08:07:24Z,rachana-singh
+Obi 1.2-RC2,483,implement a better universal way to manage post command selection,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-20T07:16:51Z,05:06:58Z,avneesh-singh
+Obi 1.2-RC2,510,Exception message comes while renaming a section when monitoring is on.,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-20T07:13:57Z,06:23:20Z,chhavi-negi
+Obi 1.2-RC2,509,Recorded phrase gets invisible when recording is doen in TOC view,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-20T07:13:21Z,06:20:45Z,chhavi-negi
+Obi 1.2-RC2,507,Status bar shows Monitoring 0 of 0 phrase in some conditions,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-20T07:10:40Z,11:02:34Z,chhavi-negi
+Obi 1.2-RC2,506,synchronize recording section in toc view with that in content view for recording,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-18T18:42:15Z,18:42:02Z,Rachana Singh
+Obi 1.2-RC2,505,Toc view context menu / double click should show section contents,Application,closed,fixed,,enhancement,major,avneesh-singh,2010-10-18T18:37:14Z,18:34:36Z,avneesh-singh
+Obi 1.2-RC2,502,Exception raised on  continuous splitting when playback is on.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-18T18:15:27Z,11:40:17Z,rachana-singh
+Obi 1.2-RC2,100,Warning for duplicate page numbers,Application,closed,wontfix,,enhancement,minor,somebody,2010-10-17T15:38:59Z,06:51:15Z,julien-quint
+Obi 1.2-RC2,471,When nothing is selected then the section should stop being in rename mode.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-17T15:36:27Z,18:53:44Z,chhavi-negi
+Obi 1.2-RC2,470,Title of section in renaming mode appears partially on strip panel when focus is at end of section.,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2010-10-17T15:34:24Z,18:51:44Z,chhavi-negi
+Obi 1.2-RC2,504,Add metadata help in tooltip,Application,closed,fixed,,enhancement,minor,chhavi-negi,2010-10-16T17:54:47Z,17:54:34Z,avneesh-singh
+Obi 1.2-RC2,484,Auto Save Xuk exception occurs while phrase detection,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-15T12:30:12Z,07:00:16Z,chhavi-negi
+Obi 1.2-RC2,485,Playback of first phrase starts with some commands.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-15T12:29:21Z,08:25:26Z,rachana-singh
+Obi 1.2-RC2,503,Handle loss of selection when dynamic loading,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-14T06:38:43Z,15:06:57Z,avneesh-singh
+Obi 1.2-RC2,474,TOC view selection lost when play button clicked in transport bar,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-14T06:38:12Z,05:04:00Z,chhavi-negi
+Obi 1.2-RC2,495,"After cleaning unreferenced audio,empty recording takes place.",Application,closed,invalid,,defect,minor,avneesh-singh,2010-10-12T14:31:24Z,12:54:55Z,rachana-singh
+Obi 1.2-RC2,494,Null Reference Exception raised during navigation with Vscroll Keys,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-12T14:23:37Z,12:53:04Z,rachana-singh
+Obi 1.2-RC2,500,"undo recording on first strip cursor selects the section, also multiple refresh of screen taking place",Application,closed,fixed,,defect,major,avneesh-singh,2010-10-12T14:21:52Z,13:29:14Z,chhavi-negi
+Obi 1.2-RC2,501,Exception raised on go to end and deleting the playback phrase.,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-12T14:21:09Z,17:09:25Z,rachana-singh
+Obi 1.2-RC2,488,Audio selection doesn't update after preview.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-07T17:50:54Z,09:00:53Z,chhavi-negi
+Obi 1.2-RC2,492,Strip panel is not drawn completely when resizing of form is done.,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-07T17:49:38Z,12:59:12Z,chhavi-negi
+Obi 1.2-RC2,497,CV becomes empty on audio zoom in and back to normal state.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-10-06T14:35:50Z,12:58:41Z,rachana-singh
+Obi 1.2-RC2,499,PageUp key doesn't work after a certain phrase,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-06T14:31:01Z,13:23:29Z,chhavi-negi
+Obi 1.2-RC2,498,Focus lands on incorrect index after deleting 251st phrase and undoing it,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-06T14:30:15Z,13:21:43Z,chhavi-negi
+Obi 1.2-RC2,496,Splitting on waveform during monitoring raises exception.,Application,closed,fixed,,defect,major,chhavi-negi,2010-10-06T14:26:46Z,12:56:57Z,rachana-singh
+Obi 1.2-RC2,493,Total elapsed time is shown in days for very large books.,Application,closed,fixed,,defect,major,avneesh-singh,2010-10-06T14:25:29Z,07:57:20Z,rachana-singh
+Obi 1.2-RC2,473,Audio cursor issues- audio cursor position lost if playing in TOC view,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-27T17:43:28Z,04:57:34Z,chhavi-negi
+Obi 1.2-RC2,479,Abnormal behavior on rapid scrolling,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-27T17:42:14Z,12:25:49Z,chhavi-negi
+Obi 1.2-RC2,491,Crash when navigating up after Delete following phrases.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-27T13:17:27Z,11:11:00Z,chhavi-negi
+Obi 1.2-RC2,490,"Undo split section, the last row of phrases is cropped from bottom.",Application,closed,fixed,,defect,major,avneesh-singh,2010-09-27T13:06:10Z,11:09:25Z,chhavi-negi
+Obi 1.2-RC2,489,Making TODO phrases while recording doesn't update content view.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-09-25T13:51:05Z,09:57:17Z,chhavi-negi
+Obi 1.2-RC2,476,Undo not working properly when section added while recording,Application,closed,fixed,,defect,minor,avneesh-singh,2010-09-25T09:14:10Z,05:16:56Z,chhavi-negi
+Obi 1.2-RC2,486,Escape key should not deselect everything.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-09-25T09:12:24Z,12:46:52Z,rachana-singh
+Obi 1.2 RC,487,Playback pauses when any other portion of waveform is clicked while playback is on.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-09-22T19:01:55Z,13:46:09Z,chhavi-negi
+Obi 1.2 RC,263,Multiple phrase detection is taking place in the same phrase Occasional behavior.,Application,closed,wontfix,,defect,minor,avneesh-singh,2010-09-22T08:38:06Z,06:34:00Z,chhavi-negi
+Obi 1.2 RC,162,Playback cursor is not visible in TODO phrases before the audio is there,Application,closed,wontfix,,defect,minor,julien-quint,2010-09-22T08:35:32Z,07:08:34Z,julien-quint
+Obi 1.2 RC,350,"sometimes, some section is selected when all sections of project is deleted",Application,closed,fixed,,defect,major,avneesh-singh,2010-09-22T07:35:26Z,08:54:26Z,avneesh-singh
+Obi 1.2 RC,389,"add audio clue  confirming deletion of prase, section",Application,closed,wontfix,,enhancement,major,avneesh-singh,2010-09-22T07:30:40Z,06:38:10Z,avneesh-singh
+Obi 1.2 RC,478,First  pharse gets played while using go to distant phrase in large section.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-22T07:29:38Z,05:41:49Z,rachana-singh
+Obi 1.2 RC,418,Clicking on Goto previous phrase button on the transport bar when there is nothing in the content view raises exception,Application,closed,fixed,1.0,defect,major,avneesh-singh,2010-09-22T07:27:33Z,07:46:51Z,chhavi-negi
+Obi 1.2 RC,455,Section label seen on merging with following phrases for large section.,Application,closed,fixed,1.0,defect,major,avneesh-singh,2010-09-22T06:58:29Z,05:52:26Z,rachana-singh
+Obi 1.2 RC,144,Output directory names are too generic,Application,closed,wontfix,,defect,trivial,somebody,2010-09-20T18:24:53Z,15:02:02Z,julien-quint
+Obi 1.2 RC,482,MethodOutOfBoundsException raised during playback while navigating in sections,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-20T18:16:09Z,08:36:21Z,rachana-singh
+Obi 1.2 RC,475,Focus lands on last phrase when left arrow pressed.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-09-19T06:02:57Z,05:05:53Z,chhavi-negi
+Obi 1.2 RC,481,"Cut a phrase near the end of the section, the screen repositions and the new phrase is out of focus",Application,closed,fixed,,defect,major,avneesh-singh,2010-09-19T06:01:53Z,18:31:05Z,chhavi-negi
+Obi 1.2 RC,472,Null Reference Exception raised during monitoring.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-19T06:01:26Z,05:44:56Z,rachana-singh
+Obi 1.2 RC,218,Some of the submenu items should be disabled in Empty project,Application,closed,wontfix,,defect,trivial,avneesh-singh,2010-09-19T05:58:43Z,11:04:45Z,rachana-singh
+Obi 1.2 RC,458,On going to end of section the whole sections comes into focus and the transport bar buttons except stop are disabled,Application,closed,fixed,,defect,major,chhavi-negi,2010-09-19T05:55:32Z,08:27:47Z,chhavi-negi
+Obi 1.2 RC,480,Delete following phrases need to be disabled when there is just one phrase in section,Application,closed,fixed,,defect,minor,avneesh-singh,2010-09-18T15:55:15Z,12:26:55Z,chhavi-negi
+Obi 1.2 RC,477,InvalidCastException while resizing strip panel,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-18T06:45:17Z,05:36:50Z,rachana-singh
+Obi 1.2 RC,469,Press control end when an empty section in content view is selected.,Application,closed,fixed,1.0,defect,major,avneesh-singh,2010-09-16T18:38:20Z,16:56:23Z,chhavi-negi
+Obi 1.2 RC,467,Horizontal bar struck on audio Zoom in.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-16T18:37:10Z,12:49:00Z,rachana-singh
+Obi 1.2 RC,464,Cross thread exception from Content View Label,Application,closed,fixed,1.0,defect,major,avneesh-singh,2010-09-16T18:30:41Z,03:53:01Z,rachana-singh
+Obi 1.2 RC,453,Navigation in Content View should highlight the same section in TOC view,Application,closed,fixed,,enhancement,minor,avneesh-singh,2010-09-14T17:19:16Z,14:09:26Z,rachana-singh
+Obi 1.2 RC,452,content view shows only 3 phrases on merging with empty section.,Application,closed,fixed,2.0,defect,minor,avneesh-singh,2010-09-14T17:18:35Z,07:58:39Z,rachana-singh
+Obi 1.2 RC,443,Undo not working after inserting 4-5 sections.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-12T18:06:46Z,05:55:11Z,chhavi-negi
+Obi 1.2 RC,461,Selected phrase moves out of screen with zoom,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2010-09-12T17:52:55Z,10:24:48Z,rachana-singh
+Obi 1.2 RC,460,"On pressing down arrow to navigate between phrases that are at the end in a section, it circulates between last visible rows in section",Application,closed,fixed,,defect,major,avneesh-singh,2010-09-09T09:45:55Z,08:36:46Z,chhavi-negi
+Obi 1.2 RC,459,Giving command split phrase sometimes gives wrong message that contents not visible.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-09T09:45:24Z,08:31:30Z,chhavi-negi
+Obi 1.2 RC,457,Assertion fail window pops up when split section is tried on a phrase.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-09T08:30:17Z,08:23:46Z,chhavi-negi
+Obi 1.2 RC,454,Color mismatch on phrase detection in section,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2010-09-09T08:29:16Z,05:46:18Z,rachana-singh
+Obi 1.2 RC,456,Exception raised on monitoring and then navigating.,Application,closed,fixed,,defect,major,avneesh-singh,2010-09-09T08:02:30Z,05:55:58Z,rachana-singh
+Obi 1.2 RC,224,GO to Next / Previous TODO Phrases should be unclikable when there is no TODO phrase,Application,closed,wontfix,,defect,trivial,avneesh-singh,2010-09-09T07:56:30Z,06:08:59Z,rachana-singh
+Obi 1.2 RC,160,discussion issue. preview from/preview to should only work when transport is not in playing state,Application,closed,fixed,,defect,trivial,somebody,2010-09-09T07:55:44Z,18:52:30Z,test_team_in
+Obi 1.2 RC,449,Add delete following phrases operation,Application,closed,fixed,,enhancement,major,avneesh-singh,2010-08-29T12:04:34Z,18:07:36Z,chhavi-negi
+Obi 1.2 RC,448,Add new operations for merge,Application,closed,fixed,,enhancement,major,avneesh-singh,2010-08-29T12:03:09Z,18:06:03Z,chhavi-negi
+Obi 1.2 RC,360,Object reference not set to an instance of the object Debugger window raised occasionally,Application,closed,invalid,,defect,minor,avneesh-singh,2010-08-27T18:09:17Z,09:48:30Z,rachana-singh
+Obi 1.2 RC,308,"While playing all split a portion of phrase, exception thrown. Occasional behavior",Application,closed,invalid,,defect,minor,avneesh-singh,2010-08-27T18:08:31Z,10:46:47Z,chhavi-negi
+Obi 1.2 RC,438,date metadata should accept only year also,Application,closed,fixed,,enhancement,minor,avneesh-singh,2010-08-27T18:06:04Z,05:56:14Z,avneesh-singh
+Obi 1.2 RC,352,Abnormal behaviour of Strip in Content view  for large number of phrases,Application,closed,fixed,,defect,major,avneesh-singh,2010-08-27T18:04:18Z,11:33:08Z,rachana-singh
+Obi 1.2 RC,351,Import from XHTML fails to make all imported headings visible,Application,closed,fixed,,defect,major,avneesh-singh,2010-08-27T18:03:12Z,00:14:32Z,marisa-demeglio
+Obi 1.2 RC,445,"""Find"" should work in TOC View",Application,closed,duplicate,2.0,enhancement,major,avneesh-singh,2010-08-24T04:54:26Z,11:07:00Z,rachana-singh
+Obi 1.2 RC,447,Audio cursor  on phrase doesn't update while navigating with right arrow.,Application,closed,fixed,,defect,major,avneesh-singh,2010-08-24T04:53:42Z,10:48:32Z,chhavi-negi
+Obi 1.2 RC,408,"Audio Zoom in, Zoom out  throws Null Reference",Application,closed,fixed,,defect,minor,avneesh-singh,2010-08-15T17:23:40Z,06:55:36Z,rachana-singh
+Obi 1.2 RC,444,Find should work in TOC view,Application,closed,fixed,,enhancement,major,avneesh-singh,2010-08-15T17:22:42Z,07:27:55Z,rachana-singh
+Obi 1.2 RC,442,Import audio files of different format like mp3 etc.,Application,closed,fixed,,enhancement,major,chhavi-negi,2010-06-25T06:07:10Z,06:03:20Z,avneesh-singh
+Obi 1.2 RC,439,auto creation of sections from audio file import,Application,closed,fixed,,enhancement,minor,avneesh-singh,2010-06-03T16:58:58Z,05:10:22Z,avneesh-singh
+Obi 1.2 RC,111,Nudge time should be adjustable through preferences,Application,closed,fixed,,enhancement,minor,julien-quint,2010-06-03T16:57:49Z,08:19:51Z,julien-quint
+Obi 1.2 RC,441,Compatibility with windows 7,Application,closed,fixed,,enhancement,major,avneesh-singh,2010-06-03T16:49:33Z,18:14:04Z,avneesh-singh
+Obi 1.2 RC,440,add another metadata ncc:multimediaType to DAISY 2.02 export,Application,closed,fixed,,enhancement,major,chhavi-negi,2010-06-03T16:48:58Z,07:57:20Z,avneesh-singh
+Obi 1.2 RC,437,book is not exported when revision metadata is added without revision date,Application,closed,fixed,,defect,major,avneesh-singh,2010-06-03T16:48:06Z,05:43:49Z,avneesh-singh
+Obi 1.2,534,On some specific machines divide by zero error is thrown,Application,closed,fixed,,defect,major,chhavi-negi,2010-11-28T13:04:15Z,13:01:21Z,avneesh-singh
+Obi 1.2,533,Implement save with temp backup,Application,closed,fixed,,task,major,avneesh-singh,2010-11-28T04:50:54Z,04:48:20Z,avneesh-singh
+Obi 1.2,532,Audio reset not working properly after audio zoom in or zoom out.,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-28T04:50:11Z,04:47:45Z,chhavi-negi
+Obi 1.2,531,Main view of Hindi Obi needs alignment,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-28T04:49:36Z,04:45:01Z,chhavi-negi
+Obi 1.2,530,Tool strip gets disabled in some edge cases like operations done on large phrases.,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-26T13:14:44Z,13:06:39Z,chhavi-negi
+Obi 1.2,529,"In projects with very large phrase lots, Split large phrase, the second phrase failed to appear on screen",Application,closed,fixed,,defect,major,avneesh-singh,2010-11-26T13:05:08Z,13:00:06Z,chhavi-negi
+Obi 1.2,528,Issues with long phrases,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-26T12:57:40Z,07:26:53Z,chhavi-negi
+Obi 1.2,520,Importing an audio file(check create section) when focus is on waveform causes the newly added section to be the subsection and not sibling,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-26T05:49:52Z,05:24:51Z,chhavi-negi
+Obi 1.2,221,Occasional behavior of DTB Audio Encoder showing Security Authorization Exception on Windows Vista,Application,closed,wontfix,,defect,trivial,avneesh-singh,2010-11-23T18:46:18Z,12:25:20Z,rachana-singh
+Obi 1.2,512,After zoom out during recording lower part of CV is empty,Application,closed,fixed,,defect,minor,avneesh-singh,2010-11-23T18:45:17Z,12:33:34Z,rachana-singh
+Obi 1.2,463,Stackoverflow exception raised on undo in metadata,Application,closed,fixed,1.0,defect,major,avneesh-singh,2010-11-23T10:44:15Z,10:46:52Z,rachana-singh
+Obi 1.2,526,Problem in cleanup,Application,closed,fixed,,defect,blocker,avneesh-singh,2010-11-23T10:20:15Z,10:20:02Z,avneesh-singh
+Obi 1.2,525,Section phrases getting hidden when opening the project,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-23T10:15:30Z,13:37:03Z,rachana-singh
+Obi 1.2,524,"On pressing page down button when focus is on last phrase, the focus lands on first phrase in the lot.",Application,closed,fixed,,defect,major,avneesh-singh,2010-11-22T06:49:25Z,06:39:49Z,chhavi-negi
+Obi 1.2,523,Win 32 exception:Not enough storage area.,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-22T06:30:56Z,06:21:50Z,rachana-singh
+Obi 1.2,522,Finding text when there is nothing on content view results in crash.,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-22T06:30:22Z,05:53:33Z,chhavi-negi
+Obi 1.2,521,"On merging of phrases, the playback misbehaves in some cases",Application,closed,fixed,,defect,major,avneesh-singh,2010-11-22T06:29:47Z,05:47:11Z,chhavi-negi
+Obi 1.2,519,Deleting an edge phrase and undoing it results in overlapping of waveform,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-22T06:29:11Z,05:21:57Z,chhavi-negi
+Obi 1.2,515,Stackoverflow exception raised on nultiple undo,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-18T08:09:08Z,19:37:13Z,rachana-singh
+Obi 1.2,518,Strip cursors gets highlighted when Goto beginning button is pressed while playback is on at the end.,Application,closed,fixed,,defect,major,chhavi-negi,2010-11-16T12:04:15Z,10:24:54Z,chhavi-negi
+Obi 1.2,517,"Add sections vigorously and stop recording, the recording label is stil there on the phrase",Application,closed,fixed,,defect,major,avneesh-singh,2010-11-16T12:02:56Z,10:23:03Z,chhavi-negi
+Obi 1.2,516,"Undo Deleting of following phrase, the assertion fail window appears.",Application,closed,fixed,,defect,major,avneesh-singh,2010-11-16T12:01:57Z,10:18:49Z,chhavi-negi
+Obi 1.2,126,Empty strip too small when wrapping,Application,closed,wontfix,,defect,minor,julien-quint,2010-11-10T07:14:36Z,10:45:19Z,julien-quint
+Obi 1.2,257,Different behaviour when cliking on label and waveform of a unused TODO phrase.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-11-10T07:02:10Z,11:06:32Z,rachana-singh
+Obi 1.2,432,The colour of read only metadata should be different(grey),Application,closed,fixed,1.0,task,major,chhavi-negi,2010-11-10T07:01:14Z,12:16:25Z,chhavi-negi
+Obi 1.2,238,Silence TODO Phrases gets splitted into 3 TODO  phrases in which 2 are in Silence.,Application,closed,fixed,,defect,minor,avneesh-singh,2010-11-01T08:15:39Z,10:17:18Z,rachana-singh
+Obi 1.2,508,Delete unused section in content view. Screen is empty.,Application,closed,fixed,,defect,major,avneesh-singh,2010-11-01T08:14:36Z,11:04:09Z,chhavi-negi
+Obi 1.1-RC,416,Recomendation to have a message after merge is complete,Application,closed,fixed,,enhancement,minor,rachana-singh,2009-07-25T03:01:43Z,19:02:26Z,test_team_in
+Obi 1.1-RC,413,Create default directory for DAISY 2.02 export,Application,closed,fixed,,enhancement,major,avneesh-singh,2009-07-25T02:59:42Z,18:54:01Z,test_team_in
+Obi 1.1-RC,417,Some ncc.html nodes do not have anchor,Application,closed,fixed,,defect,major,avneesh-singh,2009-07-25T02:59:07Z,19:07:35Z,test_team_in
+Obi 1.1-RC,415,exception from merger on pressing validate input,Application,closed,fixed,,defect,major,avneesh-singh,2009-07-25T02:58:26Z,19:00:00Z,test_team_in
+Obi 1.1-RC,414,"In merger, validate DAISY 3 output throws exception",Application,closed,fixed,,defect,critical,avneesh-singh,2009-07-25T02:57:22Z,18:56:35Z,test_team_in
+Obi 1.1-RC,391,Fileset Renamer GUI not in proper way.,Application,closed,fixed,,defect,critical,avneesh-singh,2009-07-25T02:56:33Z,11:19:32Z,rachana-singh
+Obi 1.1-RC,399,Fileset renamer deleting the complete project directory,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-22T18:14:08Z,07:32:45Z,chhavi-negi
+Obi 1.1-RC,398,Exception raised on merging large number of files.,Application,closed,fixed,,defect,major,avneesh-singh,2009-07-22T18:13:19Z,06:37:36Z,rachana-singh
+Obi 1.1-RC,395,Ocasional bug: Exception thrown when publish channel already exist.,Application,closed,fixed,,defect,major,avneesh-singh,2009-07-22T18:10:25Z,07:42:04Z,rachana-singh
+Obi 1.1-RC,412,Occasional exception message on trying to open locked project with corrupt audio file,Application,closed,fixed,,defect,minor,avneesh-singh,2009-07-22T09:14:37Z,09:13:54Z,rachana-singh
+Obi 1.1-RC,411,The record button in the transport bar does not get disabled while playing is on,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-22T07:55:33Z,07:27:52Z,chhavi-negi
+Obi 1.1-RC,404,Contents hidden label is not updated with undo and redo,Application,closed,fixed,,defect,minor,avneesh-singh,2009-07-21T18:00:14Z,12:59:04Z,avneesh-singh
+Obi 1.1-RC,406,Project.obi.file remains locked if tried to save it in diffrent location with file name changed,Application,closed,fixed,,defect,minor,avneesh-singh,2009-07-20T10:08:53Z,08:40:05Z,rachana-singh
+Obi 1.1-RC,407,"Press F4 on a section that has invisble phrases, exception occured",Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-20T10:05:50Z,05:36:04Z,chhavi-negi
+Obi 1.1-RC,405,Obi crashes on deleting the project.obi file.,Application,closed,fixed,,defect,major,avneesh-singh,2009-07-16T14:41:38Z,13:25:47Z,rachana-singh
+Obi 1.1-RC,401,Preview upto does not work with the help of main menu,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-16T11:35:53Z,11:35:33Z,chhavi-negi
+Obi 1.1-RC,98,Autosave,Application,closed,fixed,,enhancement,minor,somebody,2009-07-16T11:34:05Z,06:47:23Z,julien-quint
+Obi 1.1-RC,400,Transport bar freezes when Choose Daisy 3 or Daisy 2.02 form is cancelled,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-16T11:33:22Z,11:33:12Z,chhavi-negi
+Obi 1.1-RC,394,Goto page does not find special page,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-16T11:32:05Z,05:12:32Z,chhavi-negi
+Obi 1.1-RC,388,Make JRE installation more transparent in complete installer,Application,closed,fixed,,defect,critical,avneesh-singh,2009-07-16T11:31:01Z,05:33:27Z,avneesh-singh
+Obi 1.1-RC,386,Create front end for Merger,Application,closed,fixed,,task,blocker,chhavi-negi,2009-07-16T11:30:22Z,04:50:02Z,avneesh-singh
+Obi 1.1-RC,396,Merger does not merge if first DTB does not have pages,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-07-13T12:32:00Z,12:29:43Z,chhavi-negi
+Obi 1.1-RC,200,"Remember export directory as metadata, not attribute on root node",Application,closed,fixed,,task,minor,julien-quint,2009-07-07T08:43:07Z,12:57:08Z,julien-quint
+Obi 1.1-RC,393,manage two export paths for common pipeline tasks,Application,closed,fixed,,task,critical,chhavi-negi,2009-07-07T08:42:13Z,06:50:04Z,avneesh-singh
+Obi 1.1-RC,390,Add go to phrase index in a section,Application,closed,fixed,,enhancement,major,avneesh-singh,2009-07-03T06:44:27Z,06:40:52Z,avneesh-singh
+Obi 1.1-RC,382,Project merger,Application,closed,fixed,,enhancement,major,avneesh-singh,2009-07-03T06:43:16Z,05:38:57Z,avneesh-singh
+Obi 1.1-RC,392,Driver settings are lost when users select a driver when we restart Obi,Application,closed,fixed,1.0,defect,critical,avneesh-singh,2009-07-03T06:41:50Z,08:03:09Z,chhavi-negi
+Obi 1.1-RC,118,Language switch,Application,closed,fixed,,enhancement,minor,avneesh-singh,2009-06-19T05:14:54Z,13:48:41Z,julien-quint
+Obi 1.1-RC,76,DAISY 2.02 export,Application,closed,fixed,,enhancement,critical,avneesh-singh,2009-06-19T05:07:59Z,11:34:09Z,avneesh-singh
+Obi 1.1-RC,346,item in Metadata list view loose keyboard focus when it is updated,Application,closed,fixed,,defect,major,avneesh-singh,2009-06-11T06:13:33Z,06:54:37Z,avneesh-singh
+Obi 1.1-RC,239,Page properties should give the type and number of page,Application,closed,fixed,,enhancement,minor,avneesh-singh,2009-06-11T06:10:41Z,10:56:38Z,chhavi-negi
+Obi 1.1-RC,371,Bug while seeing the properties of a phrase,Application,closed,fixed,,defect,minor,avneesh-singh,2009-05-19T11:02:13Z,07:21:17Z,chhavi-negi
+Obi 1.1-RC,88,Maximum section depth for audio files,Application,closed,fixed,,enhancement,minor,avneesh-singh,2009-05-15T09:38:32Z,09:42:39Z,julien-quint
+Obi 1.1-RC,235,Goto page,Application,closed,fixed,,enhancement,major,avneesh-singh,2009-05-15T09:35:13Z,09:07:31Z,julien-quint
+Obi 1.1-RC,379,preview after nudge  can report wrong position for split,Application,closed,fixed,,defect,critical,avneesh-singh,2009-05-15T09:34:03Z,06:20:31Z,avneesh-singh
+Obi 1.1-RC,189,empty section name should not be allowed,Application,closed,fixed,,enhancement,minor,avneesh-singh,2009-05-06T09:26:27Z,07:37:48Z,chhavi-negi
+Obi 1.1-RC,380,space bar sometimes slips after  normalize with elapse back,Application,closed,fixed,,defect,major,avneesh-singh,2009-05-05T12:31:10Z,12:23:28Z,avneesh-singh
+Obi 1.1-RC,378,Validator fails on entering single digit date  in metadata.,Application,closed,fixed,,defect,major,avneesh-singh,2009-05-05T12:00:18Z,11:44:51Z,rachana-singh
+Obi 1.1-RC,163,Have an option to not split phrases on import,Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-10-17T06:46:45Z,09:17:54Z,julien-quint
+Obi 1.1,436,Fileset renamer is not renaming DAISY 3.0 books exported by Obi in required pattern.,Application,closed,fixed,1.0,defect,major,test_team_in,2009-09-12T05:09:39Z,06:49:44Z,rachana-singh
+Obi 1.1,435,Duplicate playOrders in DAISY 3.0 DTB throws error during merging.,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-09-11T06:45:13Z,06:44:53Z,rachana-singh
+Obi 1.1,434,DTB Merger page entry in metadata report wrong values,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-09-11T06:39:54Z,06:39:40Z,rachana-singh
+Obi 1.1,433,Metadata renaming behaviour,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2009-09-09T16:25:55Z,16:25:30Z,rachana-singh
+Obi 1.1,431,Starting playback from audio cursor in large phrase make phrase to scroll,Application,closed,fixed,,defect,major,avneesh-singh,2009-09-08T19:14:11Z,19:13:17Z,avneesh-singh
+Obi 1.1,419,Update xuk metadata version,Application,closed,fixed,,task,major,avneesh-singh,2009-09-07T14:31:25Z,19:40:28Z,avneesh-singh
+Obi 1.1,430,Default language set to English(India).,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2009-09-07T10:57:59Z,10:57:35Z,rachana-singh
+Obi 1.1,429,Trying to find Phrase index in empty section throws Exception,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2009-09-07T10:55:19Z,10:54:50Z,rachana-singh
+Obi 1.1,428,Error in recording when recording started again when goto following phrase button clicked in a new project,Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-09-05T07:22:39Z,07:22:25Z,chhavi-negi
+Obi 1.1,427,"After pausing the recording close the project and open a new project, pause recording related message coming",Application,closed,fixed,1.0,defect,major,avneesh-singh,2009-09-05T07:14:05Z,07:13:45Z,chhavi-negi
+Obi 1.1,426,Obi crashes on preview from and  preview upto commands with peak meter on,Application,closed,fixed,,defect,major,avneesh-singh,2009-09-04T09:28:44Z,09:28:12Z,rachana-singh
+Obi 1.1,425,Null reference exception on select Nothing & merging.,Application,closed,fixed,,defect,major,avneesh-singh,2009-09-04T09:25:50Z,09:25:18Z,rachana-singh
+Obi 1.1,373,Extremely occasional bug while recording in minimized state.,Application,closed,fixed,,defect,minor,avneesh-singh,2009-08-31T15:57:41Z,05:59:11Z,rachana-singh
+Obi 1.1,423,Problem in restarting recording after exception is thrown by start recording,Application,closed,fixed,,defect,major,avneesh-singh,2009-08-19T17:33:08Z,17:32:21Z,avneesh-singh
+Obi 1.1,409,1 hour long single phrase disappears and give Exception .,Application,closed,fixed,,defect,major,avneesh-singh,2009-08-19T17:26:38Z,07:03:27Z,rachana-singh
+Obi 1.1,410,Peak meter do not display amplitude for phrases below 0.6 sec,Application,closed,fixed,,defect,minor,avneesh-singh,2009-08-14T10:54:24Z,18:05:01Z,avneesh-singh
+Obi 1.1,422,victor reader (CD drive) do navigate pages in DAISY 2.02,Application,closed,fixed,,defect,major,avneesh-singh,2009-08-14T10:53:14Z,11:50:55Z,test_team_in
+Obi 1.1,421,rounding off errors in total time in merger,Application,closed,fixed,,defect,major,avneesh-singh,2009-08-13T04:25:11Z,18:15:18Z,avneesh-singh
+Obi 1.1,420,Applying Ph detector on long phrase result in mis-alignment of phrases detected in later part,Application,closed,fixed,,defect,major,avneesh-singh,2009-08-11T12:01:26Z,19:43:54Z,avneesh-singh
+Obi 1.1,402,Message box needs to be changed for assigning page number as numerics in special pages,Application,closed,fixed,1.0,defect,minor,avneesh-singh,2009-08-03T11:30:09Z,11:40:29Z,chhavi-negi
+Obi 1.0,376,Refactor GUI to overcome win32 handle exceptions,Application,closed,fixed,,defect,blocker,avneesh-singh,2009-03-27T17:53:40Z,17:53:09Z,avneesh-singh
+Obi 1.0,132,Proofread manual,Application,closed,fixed,,task,blocker,,2009-03-26T10:49:40Z,17:00:40Z,julien-quint
+Obi 1.0,357,Error in export,Application,closed,fixed,,defect,minor,avneesh-singh,2009-03-15T18:38:43Z,09:35:58Z,chhavi-negi
+Obi 1.0,375,"Delete unused section in the content view, exception raised",Application,closed,fixed,,defect,major,avneesh-singh,2009-03-13T10:45:54Z,06:36:39Z,chhavi-negi
+Obi 1.0,349,"Cut all the sections and their subsections and press play selection, result crash",Application,closed,fixed,,defect,major,avneesh-singh,2009-03-05T17:41:39Z,05:25:22Z,chhavi-negi
+Obi 1.0,374,"Making Undo and Redo and then clean unreferenced audio, bug produced",Application,closed,fixed,,defect,major,avneesh-singh,2009-03-05T17:41:07Z,08:43:29Z,chhavi-negi
+Obi 1.0,353,Out of memory exception is thrown while exporting a large project,Application,closed,fixed,,defect,critical,daniel-weck,2009-03-02T06:49:26Z,11:18:35Z,avneesh-singh
+Obi 1.0,356,Stack overflow exception is thrown while traversing a large project,Application,closed,fixed,,defect,critical,avneesh-singh,2009-03-02T06:32:35Z,15:00:32Z,avneesh-singh
+Obi 1.0,368,NullReferenceException raised on splitting the phrases.Occasional behaviour.,Application,closed,fixed,,defect,minor,avneesh-singh,2009-02-13T10:54:24Z,12:48:06Z,rachana-singh
+Obi 1.0,365,Occasional crash when cropping a phrase while recording is on,Application,closed,fixed,,defect,minor,avneesh-singh,2009-02-09T06:54:01Z,13:35:07Z,chhavi-negi
+Obi 1.0,363,Error in export regarding obi_dtf.opf file,Application,closed,duplicate,,defect,minor,avneesh-singh,2009-02-09T06:51:00Z,10:17:36Z,chhavi-negi
+Obi 1.0,372,Occasional  bug on peak meter overload while recording for more then a hour.,Application,closed,fixed,,defect,minor,avneesh-singh,2009-02-06T07:41:28Z,07:15:36Z,rachana-singh
+Obi 1.0,370,Split on import when uncheckd throws a window to enter a value,Application,closed,fixed,,defect,minor,avneesh-singh,2009-02-05T09:03:17Z,09:10:54Z,rachana-singh
+Obi 1.0,369,Applying phrase detection on a large phrase throws exception,Application,closed,duplicate,,defect,major,avneesh-singh,2009-02-05T08:59:27Z,09:06:07Z,chhavi-negi
+Obi 1.0,358,Ocasional cross thread operation in metadata while you export.,Application,closed,fixed,,defect,minor,avneesh-singh,2009-02-04T09:05:12Z,09:40:05Z,rachana-singh
+Obi 1.0,367,The Obi crash at the time of phrase auto detection.,Application,closed,fixed,,defect,critical,avneesh-singh,2009-02-02T18:13:05Z,15:25:00Z,test_team_in
+Obi 1.0,366,Confusion Splitting Phrase Hidden,Application,closed,fixed,,defect,major,avneesh-singh,2009-02-02T18:11:59Z,15:22:39Z,test_team_in
+Obi 1.0,361,System.outofMemoryException thrown on exporting the 1.5 GB project.,Application,closed,duplicate,,defect,minor,avneesh-singh,2009-02-02T17:49:41Z,10:00:13Z,rachana-singh
+Obi 1.0,359,StackOverflow Exception raised on exporting,Application,closed,duplicate,,defect,minor,avneesh-singh,2009-02-02T17:47:44Z,09:44:36Z,rachana-singh
+Obi 1.0,362,No message in the text box,Application,closed,fixed,,defect,minor,avneesh-singh,2009-02-02T10:14:01Z,10:13:21Z,chhavi-negi
+Obi 1.0,355,NullReferenceException raised on splitting the phrases.,Application,closed,fixed,,defect,major,avneesh-singh,2009-01-29T11:49:19Z,08:01:19Z,rachana-singh
+Obi 1.0,354,a handled exception window pops up that does not go when phrases are made visible in a section,Application,closed,fixed,,defect,major,avneesh-singh,2009-01-28T09:40:10Z,09:15:22Z,chhavi-negi
+Obi 1.0,348,"At the time of recording, peak meter active:",Application,closed,fixed,,defect,critical,avneesh-singh,2008-12-15T12:27:27Z,17:40:22Z,test_team_in
+Obi 1.0,347,"Appending  a string in find next box after a label on a phrase and section and then find, result Obi hangs",Application,closed,fixed,,defect,critical,avneesh-singh,2008-12-12T10:59:42Z,10:59:11Z,chhavi-negi
+Obi 1.0,341,file location not Export folder,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-12-11T13:55:24Z,15:43:18Z,paul@nuevaluz.org
+Obi 1.0,317,Focus on Content view always hidden whenever we try to change the view from Menu.,Application,closed,fixed,,defect,trivial,avneesh-singh,2008-12-11T06:20:57Z,13:42:11Z,rachana-singh
+Obi 1.0,204,"Page,Heading,Silence gets transformed into Phrases while doing Allow Overwrite.",Application,closed,fixed,,defect,minor,julien-quint,2008-12-10T11:08:17Z,06:09:03Z,rachana-singh
+Obi 1.0,318,Play  above section is always clikable if we are playing the first section of the Project.,Application,closed,wontfix,,defect,minor,avneesh-singh,2008-12-10T08:18:10Z,13:49:50Z,rachana-singh
+Obi 1.0,334,Ocasional Crash when multiple sections and pages are added while recording,Application,closed,fixed,,defect,major,avneesh-singh,2008-12-10T06:50:53Z,10:31:46Z,chhavi-negi
+Obi 1.0,310,Invalid paths for audio file on export of newly created file,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-12-09T11:05:10Z,16:06:39Z,julien-quint
+Obi 1.0,344,"Recording while Metadata view is open, result crash",Application,closed,fixed,,defect,major,avneesh-singh,2008-12-09T08:07:54Z,19:17:50Z,chhavi-negi
+Obi 1.0,335,While peak view is showing a part of Obi is not visible,Application,closed,wontfix,,defect,minor,avneesh-singh,2008-12-09T06:57:31Z,07:51:48Z,chhavi-negi
+Obi 1.0,225,Occasional problem in Clean unreferenced audio.,Application,closed,fixed,,defect,major,julien-quint,2008-12-09T00:03:07Z,07:05:06Z,chhavi-negi
+Obi 1.0,343,"Delete unused section, result crash",Application,closed,fixed,,defect,major,avneesh-singh,2008-12-08T12:21:05Z,06:54:42Z,chhavi-negi
+Obi 1.0,342,"Click two times update for some entry in metadata, exception raised",Application,closed,fixed,,defect,major,avneesh-singh,2008-12-08T05:25:38Z,05:57:33Z,chhavi-negi
+Obi 1.0,336,Place file lock to prevent deleting of project files while that project is active,Application,closed,fixed,,task,critical,avneesh-singh,2008-12-07T06:48:51Z,08:26:55Z,chhavi-negi
+Obi 1.0,290,"improve installer, include pipeline installation in it.",Application,closed,fixed,,enhancement,major,avneesh-singh,2008-12-07T06:44:15Z,05:36:00Z,avneesh-singh
+Obi 1.0,246,Occasional exception when pressing control+space bar multiple times,Application,closed,duplicate,,defect,major,avneesh-singh,2008-12-04T10:26:35Z,11:47:28Z,chhavi-negi
+Obi 1.0,339,Occasional bug while overwriting,Application,closed,fixed,,defect,minor,avneesh-singh,2008-12-03T12:14:31Z,10:14:31Z,chhavi-negi
+Obi 1.0,252,Date is not formatted in metadata view,Application,closed,fixed,,defect,minor,avneesh-singh,2008-12-03T12:13:12Z,07:09:34Z,test_team_in
+Obi 1.0,340,"While recording in mid of two phrases press TODO, the phrase does not get marked as TODO",Application,closed,fixed,,defect,major,avneesh-singh,2008-12-03T12:12:23Z,07:09:00Z,chhavi-negi
+Obi 1.0,337,Add audio element to docTitle in DAISY export,Application,closed,fixed,,defect,major,avneesh-singh,2008-12-03T12:11:50Z,07:54:51Z,avneesh-singh
+Obi 1.0,338,Press cut command on re-name field. [[br]],Application,closed,fixed,,defect,critical,avneesh-singh,2008-11-29T07:02:30Z,13:45:40Z,test_team_in
+Obi 1.0,328,using X and V after preview selection play from different positions,Application,closed,fixed,,defect,major,avneesh-singh,2008-11-26T11:15:30Z,18:45:09Z,avneesh-singh
+Obi 1.0,245,Many Front pages and Special pages can be created one after another in a single section.,Application,closed,invalid,,task,minor,avneesh-singh,2008-11-21T19:45:45Z,11:00:55Z,rachana-singh
+Obi 1.0,331,Phrase property not disabled,Application,closed,fixed,,enhancement,minor,avneesh-singh,2008-11-20T18:27:51Z,07:20:04Z,pr_verma@hotmail.com
+,696,Rename xuk_data to data folder and xuk project file has to be deleted.,Application,closed,duplicate,,defect,major,avneesh-singh,2013-04-06T07:33:52Z,09:59:44Z,rachana-singh
+,616,Enable go to time in a phrase/section,Application,closed,invalid,2.0,enhancement,major,chhavi-negi,2012-05-31T16:20:43Z,09:30:19Z,chhavi-negi
+,562,Undo merge multiple sections Exception raised.,Application,closed,fixed,2.0,defect,minor,avneesh-singh,2011-06-27T17:32:50Z,12:47:09Z,rachana-singh
+,563,Status message needs to be updated for Find Textbox.,Application,closed,fixed,2.0,defect,minor,chhavi-negi,2011-06-27T12:50:01Z,12:49:41Z,rachana-singh
+,551,"Cut paste protion of waveform on phrase label and Undo, exception message comes.",Application,closed,duplicate,,defect,major,avneesh-singh,2011-05-30T06:47:04Z,12:01:38Z,chhavi-negi
+,446,Goto following phrase lands the focus on second phrase in a section.,Application,closed,invalid,1.0,defect,major,avneesh-singh,2010-08-29T12:06:54Z,06:05:50Z,chhavi-negi
+,451,Phrase detection should be allowed in whole project,Application,closed,duplicate,,enhancement,major,avneesh-singh,2010-08-29T12:06:12Z,18:08:56Z,chhavi-negi
+,450,Phrase detection should be allowed in whole project,Application,closed,fixed,,enhancement,major,avneesh-singh,2010-08-29T12:05:28Z,18:08:53Z,chhavi-negi
+,364,Importing phrase in a section with 699 phrases pops a message that number of phrases exceeded,Application,closed,fixed,,defect,major,avneesh-singh,2009-02-02T13:10:01Z,13:09:24Z,chhavi-negi
+,315,Win2k menubar,Application,closed,wontfix,,defect,blocker,avneesh-singh,2008-11-03T19:43:00Z,11:06:59Z,anonymous
+,302,Problem in find next or previous text option.,Application,closed,fixed,,defect,blocker,avneesh-singh,2008-10-30T19:45:57Z,12:37:44Z,test_team_in
+,292,Noted a problem in navigation using the phrase separator.,Application,closed,fixed,,defect,major,test_team_in,2008-10-29T08:04:52Z,06:11:28Z,test_team_in
+,291,Problem in strip curser.[[br]],Application,closed,fixed,,defect,blocker,avneesh-singh,2008-10-29T07:46:52Z,06:00:01Z,test_team_in
+,287,Keyboard shortcuts for audio selection with certain keyboard layouts,Application,closed,duplicate,,defect,blocker,avneesh-singh,2008-10-26T09:23:16Z,08:53:01Z,ole-holst-andersen
+,84,Search bar size needs to change with zoom level,Application,closed,wontfix,,enhancement,blocker,julien-quint,2008-10-01T21:38:47Z,07:38:28Z,julien-quint
+,9,Time Counter elapsed and elapsed (total),Application,closed,worksforme,,defect,minor,somebody,2008-06-03T15:47:18Z,06:09:04Z,avneesh-singh
+,559,Cross thread exception raised on opening project on clicking Restore from back up,Application,closed,duplicate,,defect,normal,avneesh-singh,2011-07-11T07:23:14Z,12:37:47Z,rachana-singh
