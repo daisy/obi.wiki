@@ -1,0 +1,32 @@
+### Downloads
+<p> Please choose files to download from the table below.</p>
+
+ |File name/ download link| Size| Description |
+| --- | --- | --- |
+| ​[Quick start guide.doc](https://dl.daisy.org/tools/Obi/Quick%20start%20guide.doc) | 44 KB | Step by step guide for creating your first DTB on Obi |
+| Obi 4.1.exe (self extracting zip) | 35 MB | Obi 4.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
+| Obi 4.1.exe (self extracting zip) | 35 MB | Obi 4.1 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
+| ​Obi 4.0.exe (self extracting zip) | 35 MB | Obi 4.0 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
+| Obi 4.0.exe (self extracting zip) | 35 MB | Obi 4.0 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
+| ​Obi 3.9.1.exe (self extracting zip)| 34 MB | Obi 3.9.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet |
+| ​Obi 3.9.1.exe (self extracting zip)| 34 MB | Obi 3.9.1 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
+| ​Obi 3.9.exe (self extracting zip) | 34 MB | Obi 3.9 setup files for online installation (for 64-bit systems)(installs dependencies from internet |
+| ​Obi 3.9.exe (self extracting zip) | 34 MB | Obi 3.9 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
+| ​Obi 3.8.exe (self extracting zip) | 34 MB | Obi 3.8 setup files for online installation (installs dependencies from internet) |
+| ​Obi 3.7.exe (self extracting zip) | 34 MB | Obi 3.7 setup files for online installation (installs dependencies from internet) |
+| ​Obi 3.6.exe (self extracting zip) | 34 MB | Obi 3.6 setup files for online installation (installs dependencies from internet) |
+| ​Obi 3.5.exe (self extracting zip) | 34 MB | Obi 3.5 setup files for online installation (installs dependencies from internet) |
+| ​Obi 3.0.exe (self extracting zip) | 34 MB | Obi 3.0 setup files for online installation (installs dependencies from internet) |
+| ​Obi 2.6.exe (self extracting zip) | 34 MB | Obi 2.6 setup files for online installation (installs dependencies from internet) |
+| ​Obi 2.5.exe (self extracting zip) | 24 MB | Obi 2.5 setup files for online installation (installs dependencies from internet) |
+| ​Obi 2.0.exe (self extracting zip) | 21 MB | Obi 2.0 setup files for online installation (installs dependencies from internet) |
+| ​Obi 1.2.exe (self extracting zip) | 20 MB | Obi 1.2 setup files for online installation (installs dependencies from internet) |
+| ​Obi_JFWScripts122.zip |852 KB | JAWS scripts for Obi 1.2, required only with JAWS 9.0 and above |
+| ​​Obi_JFWScripts1221-Test.zip|8 kb| JAWS Scripts for Obi 1.2, Updated for JAWS 11 and 12 |
+| ​Audio format converter-Beta1.exe|591 KB| Utility to convert the format of audio files |
+| ​​Sample_project1.zip |60 MB | 	Sample project created on Obi |
+| ​DAISY 2.02-Sample-DTB.zip|6.2 MB| DAISY 2.02 sample DTB created on Obi 1.1 |
+| ​Pipeline-lite_Obi-1.1.zip|16.5 MB| Separate download for installing Pipeline-lite ( It is already included in Obi setup files above ) |
+
+
+ 
