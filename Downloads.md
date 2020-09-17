@@ -1,7 +1,7 @@
 ### Downloads
 <p> Please choose files to download from the table below.</p>
 
- |File name/ download link| Size| Description |
+|File name/ download link| Size| Description |
 | --- | --- | --- |
 | ​[Quick start guide.doc](https://dl.daisy.org/tools/Obi/Quick%20start%20guide.doc) | 44 KB | Step by step guide for creating your first DTB on Obi |
 | Obi 4.1.exe (self extracting zip) | 35 MB | Obi 4.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
@@ -28,5 +28,14 @@
 | ​DAISY 2.02-Sample-DTB.zip|6.2 MB| DAISY 2.02 sample DTB created on Obi 1.1 |
 | ​Pipeline-lite_Obi-1.1.zip|16.5 MB| Separate download for installing Pipeline-lite ( It is already included in Obi setup files above ) |
 
+### Downloads for previous versions
 
+|File name/ download link| Size| Description |
+| --- | --- | --- |
+| ​Obi 1.1.exe (self extracting zip) | 19 MB | Obi 1.1 setup files for online installation (installs dependencies from internet) |
+| ​​Obi setup 64 bit.zip) | 19 MB | Test installer for 64 bit windows vista and windows 7 |
+| ​Obi 1.0.exe (self extracting zip) | 14 MB | Obi 1.0 setup files for online installation (installs dependencies from internet) |
+| ​​Obi 1.0_complete_setup.exe (self extracting zip) | 98 MB | Obi setup files for offline installation ( contains all dependencies in itself ) |
+| ​Obi_JFWScripts101.exe | 852 KB | JAWS scripts for Obi 1.0, required only with JAWS 9.0 and above |
+| ​​Plipeline-lite.zip | 12.3 MB | Separate download for installing Pipeline-lite ( It is already included in Obi setup files above ) |
  
