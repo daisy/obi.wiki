@@ -128,23 +128,22 @@ Obi 2.0 uses the upgraded [Urakawa SDK](https://github.com/daisy/urakawa-sdk/wik
 
 
 # Downloads
-To download latest releases, please visit [main download page](http://www.daisy.org/obi/download). Two types of installers have been provided. One that installs all dependencies from internet which requires a good internet connection and another contains all dependencies in itself that can be used for offline installations as well for burning installation CDs.[[br]]
-Also one can find other useful downloads here like screen reader scripts, sample projects etc. [[br]] To download previous version of Obi please visit [wiki:downloads "previous downloads"] [[br]]
-To download source code, you will need svn client like [http://tortoisesvn.net/ "tortoise svn"]. Please use the following URL for downloading Obi source code[[br]]
-[https://daisy-svn.cvsdude.com/obi/trunk/][[br]]
-== Online help documents ==
-To know more about using Obi, please visit our [http://www.daisy.org/obi/documentation "online documentation page"].[[br]]
+To download latest releases, please visit [main download page](http://www.daisy.org/obi/download). Two types of installers have been provided. One that installs all dependencies from internet which requires a good internet connection and another contains all dependencies in itself that can be used for offline installations as well for burning installation CDs.
+Also one can find other useful downloads here like screen reader scripts, sample projects etc. To download previous version of Obi please visit [previous downloads](https://github.com/daisy/obi/wiki/Previous-Downloads).
+
+# Online help documents
+To know more about using Obi, please visit our [online documentation page](http://www.daisy.org/obi/documentation).
 These help documents are additional to documents packaged with Obi and will be updated regularly.
 
 
-== Queries related to Obi ==
-For any queries or feature related discussions, please visit [http://www.daisy.org/forums/obi "Obi forum"], where you can interact with developers and other users of Obi.
+# Queries related to Obi
+For any queries or feature related discussions, please visit [Obi forum](http://www.daisy.org/forums/obi), where you can interact with developers and other users of Obi.
 
-== Known limitations ==
-Obi has some known limitations and the team is working conscientiously towards overcoming them in future releases. Details can be found at [http://www.daisy.org/obi/known-limitations "List of known limitations"]. Please read this before reporting any new bugs. (If you want to report a bug after going through it, then please visit [wiki:documentation/InstructionsForSubmittingBuggReports Instructions for submitting bug reports])
+# Known limitations
+Obi has some known limitations and the team is working conscientiously towards overcoming them in future releases. Details can be found at [List of known limitations](http://www.daisy.org/obi/known-limitations). Please read this before reporting any new bugs. (If you want to report a bug after going through it, then please visit [Instructions for submitting bug reports](https://github.com/daisy/obi/wiki/Instructions-for-submitting-bug-reports).
 
 == Contributing organisations ==
 Following organisations have supported The DAISY Consortium for Obi and Urakawa SDK: (List in alphabetic order )
- * [http://www.cwi.nl/ CWI] from Netherlands
- * [http://www.inria.fr/ INRIA] from France
- * [http://www.rehab.go.jp/ NRCD] from Japan
+ * [CWI](http://www.cwi.nl/) from Netherlands
+ * [INRIA](http://www.inria.fr/) from France
+ * [NRCD](http://www.rehab.go.jp/) from Japan
