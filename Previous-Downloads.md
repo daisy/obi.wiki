@@ -4,11 +4,11 @@
 |File name/ download link| Size| Description |
 | --- | --- | --- |
 | ​[Quick start guide.doc](https://dl.daisy.org/tools/Obi/Quick%20start%20guide.doc) | 44 KB | Step by step guide for creating your first DTB on Obi |
-| Obi 4.1.exe (self extracting zip) | 35 MB | Obi 4.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
+| [Obi 4.1.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.1-64%20bit.exe) | 35 MB | Obi 4.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
 | Obi 4.1.exe (self extracting zip) | 35 MB | Obi 4.1 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
-| ​Obi 4.0.exe (self extracting zip) | 35 MB | Obi 4.0 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
+| [​Obi 4.0.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.0-64%20bit.exe) | 35 MB | Obi 4.0 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
 | Obi 4.0.exe (self extracting zip) | 35 MB | Obi 4.0 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
-| ​Obi 3.9.1.exe (self extracting zip)| 34 MB | Obi 3.9.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet |
+| ​[Obi 3.9.1.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%203.9.1-64%20bit.exe)| 34 MB | Obi 3.9.1 setup files for online installation (for 64-bit systems)(installs dependencies from internet |
 | ​Obi 3.9.1.exe (self extracting zip)| 34 MB | Obi 3.9.1 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
 | ​Obi 3.9.exe (self extracting zip) | 34 MB | Obi 3.9 setup files for online installation (for 64-bit systems)(installs dependencies from internet |
 | ​Obi 3.9.exe (self extracting zip) | 34 MB | Obi 3.9 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
