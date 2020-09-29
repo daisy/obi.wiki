@@ -38,7 +38,7 @@
 
 |File name/ download link| Size| Description |
 | --- | --- | --- |
-| ​[Obi 1.1.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%201.1.exe) | 19 MB | Obi 1.1 setup files for online installation (installs dependencies from internet) |
+| ​[Obi 1.1.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi-1.1.exe) | 19 MB | Obi 1.1 setup files for online installation (installs dependencies from internet) |
 | ​​Obi setup (64 bit.zip) | 19 MB | Test installer for 64 bit windows vista and windows 7 |
 | ​[Obi 1.0.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%201.0.exe) | 14 MB | Obi 1.0 setup files for online installation (installs dependencies from internet) |
 | ​​Obi 1.0_complete_setup.exe (self extracting zip) | 98 MB | Obi setup files for offline installation ( contains all dependencies in itself ) |
