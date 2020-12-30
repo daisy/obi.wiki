@@ -4,6 +4,8 @@
 |File name/ download link| Size| Description |
 | --- | --- | --- |
 | ​[Quick start guide.doc](https://dl.daisy.org/tools/Obi/Quick%20start%20guide.doc) | 44 KB | Step by step guide for creating your first DTB on Obi |
+| [Obi 4.5-64 bit.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.5-64%20bit.exe) | 35 MB | Obi 4.5 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
+| [Obi 4.5-32 bit.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.5-32%20bit.exe) | 35 MB | Obi 4.5 setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
 | [Obi 4.5-RC-64 bit.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.5-RC-64%20bit.exe) | 35 MB | Obi 4.5 RC setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
 | [Obi 4.5-RC-32 bit.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.5-RC-32%20bit.exe) | 35 MB | Obi 4.5 RC setup files for online installation (for 32-bit systems)(installs dependencies from internet) |
 | [Obi 4.3-64 bit.exe (self extracting zip)](https://dl.daisy.org/tools/Obi/Obi%204.3-64%20bit.exe) | 35 MB | Obi 4.3 setup files for online installation (for 64-bit systems)(installs dependencies from internet) |
