@@ -16,7 +16,11 @@ Obi is free software; it is available at no cost, and its source code is availab
 
 # News
 
- * August 12, 2020, Obi 4.6 alpha (test version) is released with first set of features planned for Obi 4.6. It comes with more audio processing features like highly demanded noise reduction functionality, ability to mix audio (like background music) from an external audio file and enhanced fade in and fade out effects. It also adds ability to import cue markers while wav file import and provides a reference implementation for the new Audio Books specification from W3C. To know more, please visit [Obi 4.6 alpha page](https://daisy.org/activities/software/obi/obi-4-6-test-releases/).
+* December 15, 2020, Obi 4.6 beta (test version) is released , it is 2nd test release for Obi 4.6, the consolidated features of alpha & beta includes, highly demanded noise reduction, ability to mix audio (like music) from external file, enhanced normalization and fade-in – fade-out effects. It also adds ability to import cue markers while importing wav files, ability to export To-do markers to CSV file, provides a reference implementation for new Audio Books specification from W3C along with new settings and bug fixes. To know more, please visit [Obi 4.6 beta page](https://daisy.org/activities/software/obi/obi-4-6-test-releases/).
+
+
+ * August 12, 2020, Obi 4.6 alpha (test version) is released with first set of features planned for Obi 4.6. It comes with more audio processing features like highly demanded noise reduction functionality, ability to mix audio (like background music) from an external audio file and enhanced fade in and fade out effects. It also adds ability to import cue markers while wav file import and provides a reference implementation for the new Audio Books specification from W3C.
+
 
  * March 31, 2020, Obi 4.5 is released. It introduces new and enhanced audio processing functionality to increase/decrease the volume, fade in, fade out and normalize audio. Other enhancements include capability of adding comment to a Todo phrase, ability to mark Todo at the exact time point in a phrase, ability to export to MegaVoice Envoy Connect device, option to view peak meter inside the main Obi window, updates to French language pack, along with other improvements and bug fixes. To know more, please visit [Obi 4.5 page](https://daisy.org/activities/software/obi/latest-release-notes/).
 
